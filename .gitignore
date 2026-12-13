@@ -4,6 +4,9 @@
 *.pem
 *.key
 *.p12
+*.pfx
+.netrc
+*.credentials.json
 .venv/
 venv/
 __pycache__/
@@ -21,16 +24,46 @@ node_modules/
 # Large raw experimental inputs: fetch from the original source instead
 *.fastq
 *.fastq.gz
+*.fq
 *.fq.gz
+*.sam
 *.bam
 *.cram
 *.bai
 *.crai
+*.bcf
+*.bcf.csi
+*.vcf
+*.vcf.gz
+*.vcf.bgz
+*.vcf.*.tbi
+*.vcf.*.csi
 *.h5ad
 *.h5
 *.pgen
+*.psam
+*.pvar
+*.pvar.zst
 *.bedGraph
 *.sra
+# Existing public examples only. Keep new variant files out by default.
+!/04-ctga/examples/clinvar_demo.grch38.vcf
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/fn.vcf.gz
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/fn.vcf.gz.tbi
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/fp.vcf.gz
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/fp.vcf.gz.tbi
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/tp.vcf.gz
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/tp.vcf.gz.tbi
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/tp-baseline.vcf.gz
+!/02-germline/results/native-pilot/benchmark/rtg-vcfeval/tp-baseline.vcf.gz.tbi
+!/02-germline/results/native-pilot/calls/calls.filtered.vcf.gz
+!/02-germline/results/native-pilot/calls/calls.filtered.vcf.gz.tbi
+!/02-germline/results/native-pilot/calls/calls.pass.vcf.gz
+!/02-germline/results/native-pilot/calls/calls.pass.vcf.gz.tbi
+!/02-germline/results/native-pilot/calls/calls.raw.vcf.gz
+!/02-germline/results/native-pilot/calls/calls.raw.vcf.gz.tbi
+!/02-germline/results/native-pilot/truth/truth.filtered.vcf.gz
+!/02-germline/results/native-pilot/truth/truth.filtered.vcf.gz.tbi
 # Local/private imports
 private/
 restricted/
