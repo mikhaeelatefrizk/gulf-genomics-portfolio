@@ -38,9 +38,12 @@ fetch "$BED_URL" "$WORK/raw/HG002_GRCh38_v5.0q_smvar.benchmark.bed"
  '58cab2a06e29b74a5bdc190ead079083  HG002_GRCh38_v5.0q_smvar.vcf.gz.tbi' | md5sum -c -)
 
 # Extract a pair-complete BAM, retaining the selected region as a declared pilot boundary.
-samtools view -@ "$THREADS" -b -P -X -o "$WORK/raw/HG002_${REGION//:/_}.paired.bam" \
+pilot="$WORK/raw/HG002_${REGION//:/_}.paired.bam"
+samtools view -@ "$THREADS" -b -P -X -o "${pilot}.part.bam" \
   "$BAM_URL" "$WORK/raw/HG002.GRCh38.2x250.bam.bai" "$REGION"
-samtools index -@ "$THREADS" "$WORK/raw/HG002_${REGION//:/_}.paired.bam"
+samtools quickcheck "${pilot}.part.bam"
+mv "${pilot}.part.bam" "$pilot"
+samtools index -@ "$THREADS" "$pilot"
 
 if [[ ! -x "$WORK/tools/rtg-tools-3.13/rtg" ]]; then
   fetch "$RTG_URL" "$WORK/tools/rtg-tools-3.13.zip"
