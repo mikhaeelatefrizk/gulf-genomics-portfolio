@@ -1,0 +1,4 @@
+study,phenotype_or_flag,observed_n,denominator,per_1000,wilson95_low,wilson95_high,source_row_or_table,estimate_status,qualification
+Emirati 2024,CYP2C19 IM/PM — abstract count only (conditional),119,298,399.32885906040264,345.34393755767,455.87621213806017,Khasawneh et al. 2024 abstract: n=119; Figure 4 prints a conflicting 37.3% aggregate,conditional_source_reading,Conditional Wilson interval only; conflicts with Figure 4; no national inference
+Qatar 2022,CYP2C19 IM+PM — observed phenotype-specific count,1310,6045,216.70802315963604,206.5036513959297,227.27221736890456,Jithesh et al. 2022 Table 1: IM 1197 + PM 113,verified_observed_count,"RM 1804, URM 395 and all-group total 3509 are separate"
+Qatar 2022,VKORC1 rs9923231 AA+GA — observed genotype count,4395,6045,727.0471464019851,715.6757171012041,738.1301924580747,Jithesh et al. 2022 Table 1: AA 1596 + GA 2799,verified_observed_count,Genotype fraction only; not a warfarin-use or dose estimate

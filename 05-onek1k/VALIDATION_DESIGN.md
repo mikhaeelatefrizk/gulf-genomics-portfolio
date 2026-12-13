@@ -1,0 +1,11 @@
+# Independent-donor stress test specification
+
+This follow-up was specified after seeing the 48-donor pilot and before examining outcomes on the new donors. This is a versioned design document, not an externally registered protocol.
+
+**Question.** Does fitting one temperature on separate donors improve probabilistic classification of the four selected reference cell labels? Falsifying outcome: calibrated held-out log loss is higher, or its paired donor-bootstrap interval is consistent with no improvement.
+
+**Cohort and split.** Use the same pinned Census release, OneK1K dataset, four labels and marker set as the pilot. Reconstruct the pilot donor selection using its original seed and exclude all 48 donors. Shuffle the remaining eligible donors with seed 928317; take the first 100. Randomly select up to 12 cells per donor per label. Divide the shuffled donors into five blocks of 20. For fold `i`, test on block `i`, calibrate on block `(i+1) mod 5`, train on the remaining three blocks. Each donor contributes test observations once. No relatives, batches or independent studies are explicitly held out. Labels and approximate class balance are those of this sampling scheme, not natural clinical prevalences.
+
+**Model.** On 39 panel genes, normalize each cell by its *panel* count total, log-transform, fit a scaler and a default L2 logistic classifier on training donors, then fit one temperature by minimizing calibration-donor log loss. The uncalibrated model and the training-label prior are comparators. Do not tune the gene set, penalty, selection seeds or confidence thresholds on test results.
+
+**Primary metric.** Pooled out-of-fold per-cell mean log loss, with paired change (scaled minus unscaled). Resample whole test donors with replacement 2,000 times for a percentile interval, retaining a donor's cells and paired predictions. This describes test-donor variability conditional on the fitted folds; it does not reflect model-refitting or between-study uncertainty. Also report fold-specific deltas, Brier score, 10-bin top-label ECE (secondary, sensitive to binning), accuracy, per-class recall, confusion counts, bin sizes, and risk/coverage at a prespecified 0.95 confidence threshold. Abstention is illustrative, not a clinical decision threshold. No participant-level outputs are distributed.

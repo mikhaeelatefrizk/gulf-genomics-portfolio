@@ -1,0 +1,23 @@
+'select()' returned 1:many mapping between keys and columns
+Selected conventional header shift: 69 labeled samples; mapping validation written to results/mapping_validation.tsv
+Warning message:
+In eval(jsub, SDenv, parent.frame()) : NAs introduced by coercion
+'select()' returned 1:many mapping between keys and columns
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+Warning message:
+Removed 9 rows containing missing values (`geom_point()`). 
+null device 
+          1 
+null device 
+          1 
+'select()' returned 1:many mapping between keys and columns
+null device 
+          1 
+Completed: 69 analyzed samples, 18179 genes after filtering; 694 genes with padj<0.05 and |LFC|>=1.

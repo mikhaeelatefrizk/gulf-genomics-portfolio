@@ -1,0 +1,10 @@
+section	pdftotext_source_line	gene_as_printed	first_allele_token	reason
+S3-a	217	CYP1B1	*6	composite, incomplete or nonstandard row; inspect PDF
+S3-a	225	CYP2B6	*6	composite, incomplete or nonstandard row; inspect PDF
+S3-a	280	CYP3A43	*1B	composite, incomplete or nonstandard row; inspect PDF
+S3-a	322	GSTP1	*2	composite, incomplete or nonstandard row; inspect PDF
+S3-a	323	GSTP1	*3	composite, incomplete or nonstandard row; inspect PDF
+S3-a	355	SLCO1B1	*15	composite, incomplete or nonstandard row; inspect PDF
+S3-a	375	UGT1A1	*28	composite, incomplete or nonstandard row; inspect PDF
+S3-a	377	UGT1A1	*37	composite, incomplete or nonstandard row; inspect PDF
+S3-b	771	SLCO2B1	*S464F/*S464	possible wrapped identifier

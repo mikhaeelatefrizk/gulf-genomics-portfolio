@@ -1,0 +1,289 @@
+"direction"	"go_id"	"ontology"	"term"	"overlap"	"term_genes_in_background"	"query_genes"	"background_genes"	"pvalue"	"padj"
+"up_in_A"	"GO:0062023"	"CC"	"collagen-containing extracellular matrix"	26	269	219	15650	7.73180109812782e-15	6.4311685564264e-12
+"up_in_A"	"GO:0005576"	"CC"	"extracellular region"	50	1054	219	15650	1.10476216408298e-14	6.4311685564264e-12
+"up_in_A"	"GO:0005615"	"CC"	"extracellular space"	45	869	219	15650	1.37320325048251e-14	6.4311685564264e-12
+"up_in_A"	"GO:0005788"	"CC"	"endoplasmic reticulum lumen"	16	240	219	15650	2.73747925349556e-07	9.61539587790315e-05
+"up_in_A"	"GO:0035987"	"BP"	"endodermal cell differentiation"	6	24	219	15650	7.64562690617761e-07	0.000214842116063591
+"up_in_A"	"GO:0007275"	"BP"	"multicellular organism development"	8	59	219	15650	1.55378234083141e-06	0.000363844031478021
+"up_in_A"	"GO:0007155"	"BP"	"cell adhesion"	18	353	219	15650	2.46563237674103e-06	0.000494887641331592
+"up_in_A"	"GO:0031012"	"CC"	"extracellular matrix"	11	137	219	15650	3.5472570402349e-06	0.000622987017691254
+"up_in_A"	"GO:0030020"	"MF"	"extracellular matrix structural constituent conferring tensile strength"	6	36	219	15650	9.61679839079558e-06	0.00150128908211864
+"up_in_A"	"GO:0005201"	"MF"	"extracellular matrix structural constituent"	8	82	219	15650	1.8957589134847e-05	0.002663541273446
+"up_in_A"	"GO:0001525"	"BP"	"angiogenesis"	12	203	219	15650	2.9370347210368e-05	0.00346365183246906
+"up_in_A"	"GO:0030198"	"BP"	"extracellular matrix organization"	9	113	219	15650	2.9582791451693e-05	0.00346365183246906
+"up_in_A"	"GO:0005886"	"CC"	"plasma membrane"	70	3255	219	15650	6.53247091367954e-05	0.00696932969634525
+"up_in_A"	"GO:0043235"	"CC"	"receptor complex"	10	156	219	15650	6.94452781130487e-05	0.00696932969634525
+"up_in_A"	"GO:0008284"	"BP"	"positive regulation of cell population proliferation"	15	334	219	15650	7.48578022137739e-05	0.00701168080735682
+"up_in_A"	"GO:0005604"	"CC"	"basement membrane"	7	76	219	15650	9.20456094864414e-05	0.00808275508302814
+"up_in_A"	"GO:0042531"	"BP"	"positive regulation of tyrosine phosphorylation of STAT protein"	5	38	219	15650	0.000176628222500203	0.014124221541649
+"up_in_A"	"GO:0007160"	"BP"	"cell-matrix adhesion"	7	85	219	15650	0.000186881309497522	0.014124221541649
+"up_in_A"	"GO:0045211"	"CC"	"postsynaptic membrane"	8	114	219	15650	0.000199746247234063	0.014124221541649
+"up_in_A"	"GO:0005125"	"MF"	"cytokine activity"	7	86	219	15650	0.000201056534400698	0.014124221541649
+"up_in_A"	"GO:0005859"	"CC"	"muscle myosin complex"	3	9	219	15650	0.000213355991385112	0.0142745318045754
+"up_in_A"	"GO:0001501"	"BP"	"skeletal system development"	7	89	219	15650	0.000248868275092184	0.0158936330229326
+"up_in_A"	"GO:0001527"	"CC"	"microfibril"	3	10	219	15650	0.000301650934863198	0.0184269375427301
+"up_in_A"	"GO:0030510"	"BP"	"regulation of BMP signaling pathway"	3	11	219	15650	0.000410495340889892	0.0236656061981528
+"up_in_A"	"GO:0001968"	"MF"	"fibronectin binding"	4	26	219	15650	0.000437940043524536	0.0236656061981528
+"up_in_A"	"GO:0050840"	"MF"	"extracellular matrix binding"	4	26	219	15650	0.000437940043524536	0.0236656061981528
+"up_in_A"	"GO:0030949"	"BP"	"positive regulation of vascular endothelial growth factor receptor signaling pathway"	3	12	219	15650	0.000541690003916418	0.0262439467414679
+"up_in_A"	"GO:0031994"	"MF"	"insulin-like growth factor I binding"	3	12	219	15650	0.000541690003916418	0.0262439467414679
+"up_in_A"	"GO:0070848"	"BP"	"response to growth factor"	3	12	219	15650	0.000541690003916418	0.0262439467414679
+"up_in_A"	"GO:0004867"	"MF"	"serine-type endopeptidase inhibitor activity"	5	49	219	15650	0.000592342052629451	0.027741352798146
+"up_in_A"	"GO:0090190"	"BP"	"positive regulation of branching involved in ureteric bud morphogenesis"	3	14	219	15650	0.000877902415473586	0.0397888030238835
+"up_in_A"	"GO:0005882"	"CC"	"intermediate filament"	4	32	219	15650	0.000986484013458363	0.0433128137159063
+"up_in_A"	"GO:0008201"	"MF"	"heparin binding"	7	113	219	15650	0.00105204489118457	0.0434742080033625
+"up_in_A"	"GO:0045766"	"BP"	"positive regulation of angiogenesis"	7	113	219	15650	0.00105204489118457	0.0434742080033625
+"up_in_A"	"GO:0030424"	"CC"	"axon"	11	262	219	15650	0.00118485445600317	0.0475634431624132
+"up_in_A"	"GO:0045109"	"BP"	"intermediate filament organization"	3	17	219	15650	0.00159001606051908	0.0620547934730364
+"up_in_A"	"GO:0052689"	"MF"	"carboxylic ester hydrolase activity"	3	18	219	15650	0.00188844675618826	0.064968747765802
+"up_in_A"	"GO:0007044"	"BP"	"cell-substrate junction assembly"	2	5	219	15650	0.00189588516611949	0.064968747765802
+"up_in_A"	"GO:0048644"	"BP"	"muscle organ morphogenesis"	2	5	219	15650	0.00189588516611949	0.064968747765802
+"up_in_A"	"GO:0060054"	"BP"	"positive regulation of epithelial cell proliferation involved in wound healing"	2	5	219	15650	0.00189588516611949	0.064968747765802
+"up_in_A"	"GO:0071953"	"CC"	"elastic fiber"	2	5	219	15650	0.00189588516611949	0.064968747765802
+"up_in_A"	"GO:0005178"	"MF"	"integrin binding"	7	127	219	15650	0.002066015092461	0.0691131239263738
+"up_in_A"	"GO:0014911"	"BP"	"positive regulation of smooth muscle cell migration"	3	20	219	15650	0.00258447641427426	0.0824742266242318
+"up_in_A"	"GO:0032281"	"CC"	"AMPA glutamate receptor complex"	3	20	219	15650	0.00258447641427426	0.0824742266242318
+"up_in_A"	"GO:0005127"	"MF"	"ciliary neurotrophic factor receptor binding"	2	6	219	15650	0.00281762482417304	0.0824742266242318
+"up_in_A"	"GO:0006029"	"BP"	"proteoglycan metabolic process"	2	6	219	15650	0.00281762482417304	0.0824742266242318
+"up_in_A"	"GO:0043567"	"BP"	"regulation of insulin-like growth factor receptor signaling pathway"	2	6	219	15650	0.00281762482417304	0.0824742266242318
+"up_in_A"	"GO:1903348"	"BP"	"positive regulation of bicellular tight junction assembly"	2	6	219	15650	0.00281762482417304	0.0824742266242318
+"up_in_A"	"GO:0045840"	"BP"	"positive regulation of mitotic nuclear division"	3	21	219	15650	0.00298435530782679	0.0827317851507007
+"up_in_A"	"GO:0002062"	"BP"	"chondrocyte differentiation"	4	43	219	15650	0.00300307547522117	0.0827317851507007
+"up_in_A"	"GO:0048146"	"BP"	"positive regulation of fibroblast proliferation"	4	43	219	15650	0.00300307547522117	0.0827317851507007
+"up_in_A"	"GO:0009986"	"CC"	"cell surface"	14	435	219	15650	0.00332546571976654	0.0898515256975384
+"up_in_A"	"GO:0043236"	"MF"	"laminin binding"	3	22	219	15650	0.00342021846744852	0.0906680555993427
+"up_in_A"	"GO:0030165"	"MF"	"PDZ domain binding"	5	73	219	15650	0.00355984270518185	0.0915209910861831
+"up_in_A"	"GO:0005246"	"MF"	"calcium channel regulator activity"	3	23	219	15650	0.0038930413057963	0.0915209910861831
+"up_in_A"	"GO:0030016"	"CC"	"myofibril"	3	23	219	15650	0.0038930413057963	0.0915209910861831
+"up_in_A"	"GO:0005212"	"MF"	"structural constituent of eye lens"	2	7	219	15650	0.00390836972610035	0.0915209910861831
+"up_in_A"	"GO:0030280"	"MF"	"structural constituent of skin epidermis"	2	7	219	15650	0.00390836972610035	0.0915209910861831
+"up_in_A"	"GO:0031995"	"MF"	"insulin-like growth factor II binding"	2	7	219	15650	0.00390836972610035	0.0915209910861831
+"up_in_A"	"GO:0042562"	"MF"	"hormone binding"	2	7	219	15650	0.00390836972610035	0.0915209910861831
+"up_in_A"	"GO:0033674"	"BP"	"positive regulation of kinase activity"	4	47	219	15650	0.00415587511617926	0.0957213858726535
+"up_in_A"	"GO:0006936"	"BP"	"muscle contraction"	4	48	219	15650	0.00448477706278132	0.10014840219442
+"up_in_A"	"GO:0098609"	"BP"	"cell-cell adhesion"	7	146	219	15650	0.00449064009839748	0.10014840219442
+"up_in_A"	"GO:0007169"	"BP"	"transmembrane receptor protein tyrosine kinase signaling pathway"	5	79	219	15650	0.00499380514613736	0.109629628598797
+"up_in_A"	"GO:0008091"	"CC"	"spectrin"	2	8	219	15650	0.00516325280479277	0.111605695242059
+"up_in_A"	"GO:0010951"	"BP"	"negative regulation of endopeptidase activity"	3	26	219	15650	0.0055420999288455	0.116921219856577
+"up_in_A"	"GO:0030199"	"BP"	"collagen fibril organization"	4	51	219	15650	0.00557560265508234	0.116921219856577
+"up_in_A"	"GO:0009653"	"BP"	"anatomical structure morphogenesis"	5	82	219	15650	0.0058460839808678	0.120215593528749
+"up_in_A"	"GO:0006909"	"BP"	"phagocytosis"	4	52	219	15650	0.00597520395081471	0.120215593528749
+"up_in_A"	"GO:0005911"	"CC"	"cell-cell junction"	7	154	219	15650	0.00598938900143235	0.120215593528749
+"up_in_A"	"GO:0001952"	"BP"	"regulation of cell-matrix adhesion"	2	9	219	15650	0.00657750903719495	0.121597371016565
+"up_in_A"	"GO:0007154"	"BP"	"cell communication"	2	9	219	15650	0.00657750903719495	0.121597371016565
+"up_in_A"	"GO:0031256"	"CC"	"leading edge membrane"	2	9	219	15650	0.00657750903719495	0.121597371016565
+"up_in_A"	"GO:0043184"	"MF"	"vascular endothelial growth factor receptor 2 binding"	2	9	219	15650	0.00657750903719495	0.121597371016565
+"up_in_A"	"GO:0043568"	"BP"	"positive regulation of insulin-like growth factor receptor signaling pathway"	2	9	219	15650	0.00657750903719495	0.121597371016565
+"up_in_A"	"GO:0061042"	"BP"	"vascular wound healing"	2	9	219	15650	0.00657750903719495	0.121597371016565
+"up_in_A"	"GO:0007416"	"BP"	"synapse assembly"	4	54	219	15650	0.00683062912105937	0.123233624454678
+"up_in_A"	"GO:0042472"	"BP"	"inner ear morphogenesis"	3	28	219	15650	0.00684143964944122	0.123233624454678
+"up_in_A"	"GO:0098552"	"CC"	"side of membrane"	4	55	219	15650	0.00728716908998756	0.129600918625728
+"up_in_A"	"GO:0010811"	"BP"	"positive regulation of cell-substrate adhesion"	3	29	219	15650	0.00755315063797949	0.130001895039961
+"up_in_A"	"GO:0050839"	"MF"	"cell adhesion molecule binding"	4	56	219	15650	0.00776339070899312	0.130001895039961
+"up_in_A"	"GO:0071466"	"BP"	"cellular response to xenobiotic stimulus"	4	56	219	15650	0.00776339070899312	0.130001895039961
+"up_in_A"	"GO:0035810"	"BP"	"positive regulation of urine volume"	2	10	219	15650	0.0081464735627779	0.130001895039961
+"up_in_A"	"GO:0036477"	"CC"	"somatodendritic compartment"	2	10	219	15650	0.0081464735627779	0.130001895039961
+"up_in_A"	"GO:0048251"	"BP"	"elastic fiber assembly"	2	10	219	15650	0.0081464735627779	0.130001895039961
+"up_in_A"	"GO:2000178"	"BP"	"negative regulation of neural precursor cell proliferation"	2	10	219	15650	0.0081464735627779	0.130001895039961
+"up_in_A"	"GO:0030672"	"CC"	"synaptic vesicle membrane"	5	89	219	15650	0.00822396883988428	0.130001895039961
+"up_in_A"	"GO:0007268"	"BP"	"chemical synaptic transmission"	6	125	219	15650	0.00828510182233404	0.130001895039961
+"up_in_A"	"GO:0048008"	"BP"	"platelet-derived growth factor receptor signaling pathway"	3	30	219	15650	0.00830701076827544	0.130001895039961
+"up_in_A"	"GO:0016477"	"BP"	"cell migration"	8	205	219	15650	0.00832752352569148	0.130001895039961
+"up_in_A"	"GO:0001618"	"MF"	"virus receptor activity"	4	59	219	15650	0.00931346953777172	0.14144020068575
+"up_in_A"	"GO:0002244"	"BP"	"hematopoietic progenitor cell differentiation"	4	59	219	15650	0.00931346953777172	0.14144020068575
+"up_in_A"	"GO:0008585"	"BP"	"female gonad development"	2	11	219	15650	0.00986557983430856	0.14144020068575
+"up_in_A"	"GO:0016338"	"BP"	"calcium-independent cell-cell adhesion via plasma membrane cell-adhesion molecules"	2	11	219	15650	0.00986557983430856	0.14144020068575
+"up_in_A"	"GO:0032926"	"BP"	"negative regulation of activin receptor signaling pathway"	2	11	219	15650	0.00986557983430856	0.14144020068575
+"up_in_A"	"GO:0033280"	"BP"	"response to vitamin D"	2	11	219	15650	0.00986557983430856	0.14144020068575
+"up_in_A"	"GO:0048185"	"MF"	"activin binding"	2	11	219	15650	0.00986557983430856	0.14144020068575
+"up_in_A"	"GO:1905907"	"BP"	"negative regulation of amyloid fibril formation"	2	11	219	15650	0.00986557983430856	0.14144020068575
+"up_in_A"	"GO:0005198"	"MF"	"structural molecule activity"	5	95	219	15650	0.010736841967284	0.15211280005729
+"up_in_A"	"GO:0043198"	"CC"	"dendritic shaft"	3	33	219	15650	0.0108265338119068	0.15211280005729
+"up_in_A"	"GO:0018149"	"BP"	"peptide cross-linking"	2	12	219	15650	0.011730357800387	0.158472622207151
+"up_in_A"	"GO:0030239"	"BP"	"myofibril assembly"	2	12	219	15650	0.011730357800387	0.158472622207151
+"up_in_A"	"GO:0035909"	"BP"	"aorta morphogenesis"	2	12	219	15650	0.011730357800387	0.158472622207151
+"up_in_A"	"GO:0044342"	"BP"	"type B pancreatic cell proliferation"	2	12	219	15650	0.011730357800387	0.158472622207151
+"up_in_A"	"GO:0005161"	"MF"	"platelet-derived growth factor receptor binding"	2	13	219	15650	0.0137364321192301	0.173936820132507
+"up_in_A"	"GO:0030297"	"MF"	"transmembrane receptor protein tyrosine kinase activator activity"	2	13	219	15650	0.0137364321192301	0.173936820132507
+"up_in_A"	"GO:0042551"	"BP"	"neuron maturation"	2	13	219	15650	0.0137364321192301	0.173936820132507
+"up_in_A"	"GO:0043395"	"MF"	"heparan sulfate proteoglycan binding"	2	13	219	15650	0.0137364321192301	0.173936820132507
+"up_in_A"	"GO:0046512"	"BP"	"sphingosine biosynthetic process"	2	13	219	15650	0.0137364321192301	0.173936820132507
+"up_in_A"	"GO:2001256"	"BP"	"regulation of store-operated calcium entry"	2	13	219	15650	0.0137364321192301	0.173936820132507
+"up_in_A"	"GO:0045165"	"BP"	"cell fate commitment"	3	36	219	15650	0.0137416277827105	0.173936820132507
+"up_in_A"	"GO:0005200"	"MF"	"structural constituent of cytoskeleton"	4	67	219	15650	0.014390730413043	0.180526573485048
+"up_in_A"	"GO:0002063"	"BP"	"chondrocyte development"	2	14	219	15650	0.0158795204031895	0.186267687275365
+"up_in_A"	"GO:0032982"	"CC"	"myosin filament"	2	14	219	15650	0.0158795204031895	0.186267687275365
+"up_in_A"	"GO:0045095"	"CC"	"keratin filament"	2	14	219	15650	0.0158795204031895	0.186267687275365
+"up_in_A"	"GO:0046928"	"BP"	"regulation of neurotransmitter secretion"	2	14	219	15650	0.0158795204031895	0.186267687275365
+"up_in_A"	"GO:0071625"	"BP"	"vocalization behavior"	2	14	219	15650	0.0158795204031895	0.186267687275365
+"up_in_A"	"GO:2000311"	"BP"	"regulation of AMPA receptor activity"	2	14	219	15650	0.0158795204031895	0.186267687275365
+"up_in_A"	"GO:0009887"	"BP"	"animal organ morphogenesis"	4	69	219	15650	0.0158862552487798	0.186267687275365
+"up_in_A"	"GO:0045668"	"BP"	"negative regulation of osteoblast differentiation"	3	38	219	15650	0.0159089839665792	0.186267687275365
+"up_in_B"	"GO:0005886"	"CC"	"plasma membrane"	138	3255	378	15650	8.0429918835618e-13	1.53058135544181e-09
+"up_in_B"	"GO:0050911"	"BP"	"detection of chemical stimulus involved in sensory perception of smell"	6	9	378	15650	1.50807404387112e-08	1.43493245274337e-05
+"up_in_B"	"GO:0007268"	"BP"	"chemical synaptic transmission"	16	125	378	15650	5.54840293754997e-08	3.51953693005253e-05
+"up_in_B"	"GO:0007186"	"BP"	"G protein-coupled receptor signaling pathway"	23	267	378	15650	1.43058078142589e-07	6.80598806763366e-05
+"up_in_B"	"GO:0004984"	"MF"	"olfactory receptor activity"	5	8	378	15650	4.22362571585927e-07	0.000151421054455201
+"up_in_B"	"GO:0007218"	"BP"	"neuropeptide signaling pathway"	8	31	378	15650	5.21759205203846e-07	0.000151421054455201
+"up_in_B"	"GO:0098982"	"CC"	"GABA-ergic synapse"	10	54	378	15650	5.56987588642357e-07	0.000151421054455201
+"up_in_B"	"GO:0098703"	"BP"	"calcium ion import across plasma membrane"	7	24	378	15650	1.10128124525986e-06	0.00026196727621619
+"up_in_B"	"GO:0016324"	"CC"	"apical plasma membrane"	22	284	378	15650	1.62482255734439e-06	0.000343559702958486
+"up_in_B"	"GO:0004930"	"MF"	"G protein-coupled receptor activity"	14	130	378	15650	3.12364544014699e-06	0.000594429727259972
+"up_in_B"	"GO:0071805"	"BP"	"potassium ion transmembrane transport"	10	79	378	15650	1.96145844065138e-05	0.00339332310232688
+"up_in_B"	"GO:0042734"	"CC"	"presynaptic membrane"	11	97	378	15650	2.18673141026474e-05	0.00346779156144483
+"up_in_B"	"GO:0017046"	"MF"	"peptide hormone binding"	5	16	378	15650	2.80737670031863e-05	0.00410956758515874
+"up_in_B"	"GO:0099505"	"BP"	"regulation of presynaptic membrane potential"	5	18	378	15650	5.2914615585801e-05	0.00719260810426995
+"up_in_B"	"GO:0098978"	"CC"	"glutamatergic synapse"	21	340	378	15650	8.43381611058636e-05	0.0106997013722972
+"up_in_B"	"GO:1904315"	"MF"	"transmitter-gated monoatomic ion channel activity involved in regulation of postsynaptic membrane potential"	5	20	378	15650	9.20105485306696e-05	0.0109435046158665
+"up_in_B"	"GO:0098839"	"CC"	"postsynaptic density membrane"	9	79	378	15650	0.000117826446014728	0.0123838250036103
+"up_in_B"	"GO:0004890"	"MF"	"GABA-A receptor activity"	3	5	378	15650	0.000134839111388954	0.0123838250036103
+"up_in_B"	"GO:0022851"	"MF"	"GABA-gated chloride ion channel activity"	3	5	378	15650	0.000134839111388954	0.0123838250036103
+"up_in_B"	"GO:1902711"	"CC"	"GABA-A receptor complex"	3	5	378	15650	0.000134839111388954	0.0123838250036103
+"up_in_B"	"GO:0005576"	"CC"	"extracellular region"	45	1054	378	15650	0.000137735083480394	0.0123838250036103
+"up_in_B"	"GO:0070588"	"BP"	"calcium ion transmembrane transport"	9	81	378	15650	0.000143165606978154	0.0123838250036103
+"up_in_B"	"GO:0008076"	"CC"	"voltage-gated potassium channel complex"	7	51	378	15650	0.00021020946718923	0.0173925485243958
+"up_in_B"	"GO:0007423"	"BP"	"sensory organ development"	3	6	378	15650	0.000264842202497523	0.0209997796396994
+"up_in_B"	"GO:0034765"	"BP"	"regulation of monoatomic ion transmembrane transport"	8	71	378	15650	0.000303344679057511	0.0230905969698577
+"up_in_B"	"GO:0001975"	"BP"	"response to amphetamine"	5	26	378	15650	0.00034649730789807	0.0235494420332152
+"up_in_B"	"GO:0005245"	"MF"	"voltage-gated calcium channel activity"	5	26	378	15650	0.00034649730789807	0.0235494420332152
+"up_in_B"	"GO:0005891"	"CC"	"voltage-gated calcium channel complex"	5	26	378	15650	0.00034649730789807	0.0235494420332152
+"up_in_B"	"GO:0005267"	"MF"	"potassium channel activity"	4	15	378	15650	0.000370179418602882	0.0242914287448719
+"up_in_B"	"GO:0009986"	"CC"	"cell surface"	23	435	378	15650	0.000387476666147613	0.0245789365226303
+"up_in_B"	"GO:0051480"	"BP"	"regulation of cytosolic calcium ion concentration"	5	27	378	15650	0.000416895543188967	0.0249597675388836
+"up_in_B"	"GO:0005262"	"MF"	"calcium channel activity"	6	41	378	15650	0.000419712328557159	0.0249597675388836
+"up_in_B"	"GO:0042923"	"MF"	"neuropeptide binding"	3	7	378	15650	0.000455172411983915	0.0262482757577391
+"up_in_B"	"GO:0007214"	"BP"	"gamma-aminobutyric acid signaling pathway"	4	16	378	15650	0.000484214635802781	0.0263274414837912
+"up_in_B"	"GO:0007263"	"BP"	"nitric oxide mediated signal transduction"	4	16	378	15650	0.000484214635802781	0.0263274414837912
+"up_in_B"	"GO:0043204"	"CC"	"perikaryon"	9	100	378	15650	0.000698862029402602	0.0349003841490689
+"up_in_B"	"GO:0007613"	"BP"	"memory"	7	62	378	15650	0.000711535335148756	0.0349003841490689
+"up_in_B"	"GO:0008188"	"MF"	"neuropeptide receptor activity"	3	8	378	15650	0.000715246968898416	0.0349003841490689
+"up_in_B"	"GO:0051246"	"BP"	"regulation of protein metabolic process"	3	8	378	15650	0.000715246968898416	0.0349003841490689
+"up_in_B"	"GO:0007605"	"BP"	"sensory perception of sound"	9	102	378	15650	0.000806763762666451	0.0383817860088564
+"up_in_B"	"GO:0005388"	"MF"	"P-type calcium transporter activity"	3	9	378	15650	0.00105369970387806	0.047742631820951
+"up_in_B"	"GO:0045060"	"BP"	"negative thymic T cell selection"	3	9	378	15650	0.00105369970387806	0.047742631820951
+"up_in_B"	"GO:0001658"	"BP"	"branching involved in ureteric bud morphogenesis"	5	33	378	15650	0.00108838255519911	0.0481672558731139
+"up_in_B"	"GO:0005615"	"CC"	"extracellular space"	36	869	378	15650	0.00112869685980136	0.0488161391864089
+"up_in_B"	"GO:0030182"	"BP"	"neuron differentiation"	9	110	378	15650	0.00138220309517625	0.0562686735457901
+"up_in_B"	"GO:0035235"	"BP"	"ionotropic glutamate receptor signaling pathway"	4	21	378	15650	0.00144732923895027	0.0562686735457901
+"up_in_B"	"GO:0007602"	"BP"	"phototransduction"	3	10	378	15650	0.00147842021927982	0.0562686735457901
+"up_in_B"	"GO:0048791"	"BP"	"calcium ion-regulated exocytosis of neurotransmitter"	3	10	378	15650	0.00147842021927982	0.0562686735457901
+"up_in_B"	"GO:0070679"	"MF"	"inositol 1,4,5 trisphosphate binding"	3	10	378	15650	0.00147842021927982	0.0562686735457901
+"up_in_B"	"GO:0099507"	"MF"	"ligand-gated monoatomic ion channel activity involved in regulation of presynaptic membrane potential"	3	10	378	15650	0.00147842021927982	0.0562686735457901
+"up_in_B"	"GO:0042391"	"BP"	"regulation of membrane potential"	5	36	378	15650	0.0016294209791384	0.0607997671235368
+"up_in_B"	"GO:0008201"	"MF"	"heparin binding"	9	113	378	15650	0.00166859579642721	0.0610641884730959
+"up_in_B"	"GO:0050731"	"BP"	"positive regulation of peptidyl-tyrosine phosphorylation"	7	72	378	15650	0.00173513289910843	0.0623010925849686
+"up_in_B"	"GO:0002021"	"BP"	"response to dietary excess"	3	11	378	15650	0.0019965914682894	0.0690820648028134
+"up_in_B"	"GO:0015909"	"BP"	"long-chain fatty acid transport"	3	11	378	15650	0.0019965914682894	0.0690820648028134
+"up_in_B"	"GO:0043005"	"CC"	"neuron projection"	12	188	378	15650	0.00208936875846431	0.0710012276313853
+"up_in_B"	"GO:0005509"	"MF"	"calcium ion binding"	23	497	378	15650	0.00228844510917308	0.0764019481185327
+"up_in_B"	"GO:0007626"	"BP"	"locomotory behavior"	6	59	378	15650	0.0029230476894006	0.0946772631651675
+"up_in_B"	"GO:0031526"	"CC"	"brush border membrane"	5	41	378	15650	0.00293534341920383	0.0946772631651675
+"up_in_B"	"GO:0007166"	"BP"	"cell surface receptor signaling pathway"	10	147	378	15650	0.00304483258753063	0.0965719402345133
+"up_in_B"	"GO:0017158"	"BP"	"regulation of calcium ion-dependent exocytosis"	3	13	378	15650	0.00333869952957104	0.100849923885297
+"up_in_B"	"GO:0042445"	"BP"	"hormone metabolic process"	3	13	378	15650	0.00333869952957104	0.100849923885297
+"up_in_B"	"GO:0043395"	"MF"	"heparan sulfate proteoglycan binding"	3	13	378	15650	0.00333869952957104	0.100849923885297
+"up_in_B"	"GO:0098793"	"CC"	"presynapse"	9	128	378	15650	0.00389084675897658	0.115691896598944
+"up_in_B"	"GO:0001508"	"BP"	"action potential"	3	14	378	15650	0.00417378607656644	0.119892098027166
+"up_in_B"	"GO:0006941"	"BP"	"striated muscle contraction"	3	14	378	15650	0.00417378607656644	0.119892098027166
+"up_in_B"	"GO:0009897"	"CC"	"external side of plasma membrane"	13	234	378	15650	0.00461887736102904	0.119892098027166
+"up_in_B"	"GO:0007204"	"BP"	"positive regulation of cytosolic calcium ion concentration"	7	86	378	15650	0.00475198514403106	0.119892098027166
+"up_in_B"	"GO:0034707"	"CC"	"chloride channel complex"	4	29	378	15650	0.00493407090744911	0.119892098027166
+"up_in_B"	"GO:0002028"	"BP"	"regulation of sodium ion transport"	3	15	378	15650	0.00512468774105733	0.119892098027166
+"up_in_B"	"GO:0019934"	"BP"	"cGMP-mediated signaling"	3	15	378	15650	0.00512468774105733	0.119892098027166
+"up_in_B"	"GO:0042308"	"BP"	"negative regulation of protein import into nucleus"	3	15	378	15650	0.00512468774105733	0.119892098027166
+"up_in_B"	"GO:1903779"	"BP"	"regulation of cardiac conduction"	3	15	378	15650	0.00512468774105733	0.119892098027166
+"up_in_B"	"GO:0050804"	"BP"	"modulation of chemical synaptic transmission"	6	67	378	15650	0.00551308527802514	0.119892098027166
+"up_in_B"	"GO:0002003"	"BP"	"angiotensin maturation"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0007501"	"BP"	"mesodermal cell fate specification"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0009629"	"BP"	"response to gravity"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0015277"	"MF"	"kainate selective glutamate receptor activity"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0015872"	"BP"	"dopamine transport"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0022841"	"MF"	"potassium ion leak channel activity"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0030322"	"BP"	"stabilization of membrane potential"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0032983"	"CC"	"kainate selective glutamate receptor complex"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0042105"	"CC"	"alpha-beta T cell receptor complex"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0042136"	"BP"	"neurotransmitter biosynthetic process"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0051967"	"BP"	"negative regulation of synaptic transmission, glutamatergic"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0060080"	"BP"	"inhibitory postsynaptic potential"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0071735"	"CC"	"IgG immunoglobulin complex"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:1901480"	"MF"	"oleate transmembrane transporter activity"	2	5	378	15650	0.00554414326137184	0.119892098027166
+"up_in_B"	"GO:0006874"	"BP"	"intracellular calcium ion homeostasis"	6	68	378	15650	0.00592664182893046	0.125427259397639
+"up_in_B"	"GO:0043197"	"CC"	"dendritic spine"	9	137	378	15650	0.00605891096850086	0.125427259397639
+"up_in_B"	"GO:0007215"	"BP"	"glutamate receptor signaling pathway"	3	16	378	15650	0.00619556614996222	0.125427259397639
+"up_in_B"	"GO:0008331"	"MF"	"high voltage-gated calcium channel activity"	3	16	378	15650	0.00619556614996222	0.125427259397639
+"up_in_B"	"GO:0045776"	"BP"	"negative regulation of blood pressure"	3	16	378	15650	0.00619556614996222	0.125427259397639
+"up_in_B"	"GO:0050877"	"BP"	"nervous system process"	3	16	378	15650	0.00619556614996222	0.125427259397639
+"up_in_B"	"GO:0005254"	"MF"	"chloride channel activity"	4	31	378	15650	0.00629401007010711	0.126078959614883
+"up_in_B"	"GO:0045211"	"CC"	"postsynaptic membrane"	8	114	378	15650	0.00641984950010556	0.127260141653134
+"up_in_B"	"GO:0035725"	"BP"	"sodium ion transmembrane transport"	6	70	378	15650	0.00682091048927218	0.133816419186443
+"up_in_B"	"GO:0001917"	"CC"	"photoreceptor inner segment"	5	50	378	15650	0.00695686943250797	0.135091046225129
+"up_in_B"	"GO:0007399"	"BP"	"nervous system development"	15	303	378	15650	0.00702952856583814	0.13512316021
+"up_in_B"	"GO:0007608"	"BP"	"sensory perception of smell"	3	17	378	15650	0.00739007143269618	0.135423996381822
+"up_in_B"	"GO:0098688"	"CC"	"parallel fiber to Purkinje cell synapse"	3	17	378	15650	0.00739007143269618	0.135423996381822
+"up_in_B"	"GO:0030154"	"BP"	"cell differentiation"	17	365	378	15650	0.00769953205012689	0.135423996381822
+"up_in_B"	"GO:0005332"	"MF"	"gamma-aminobutyric acid:sodium:chloride symporter activity"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0007270"	"BP"	"neuron-neuron synaptic transmission"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0014816"	"BP"	"skeletal muscle satellite cell differentiation"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0035727"	"MF"	"lysophosphatidic acid binding"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0042698"	"BP"	"ovulation cycle"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0060124"	"BP"	"positive regulation of growth hormone secretion"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0060221"	"BP"	"retinal rod cell differentiation"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0061669"	"BP"	"spontaneous neurotransmitter secretion"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0097186"	"BP"	"amelogenesis"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0099508"	"MF"	"voltage-gated monoatomic ion channel activity involved in regulation of presynaptic membrane potential"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:1901642"	"BP"	"nucleoside transmembrane transport"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:1902514"	"BP"	"regulation of calcium ion transmembrane transport via high voltage-gated calcium channel"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:1904948"	"BP"	"midbrain dopaminergic neuron differentiation"	2	6	378	15650	0.00818379379080901	0.135423996381822
+"up_in_B"	"GO:0005242"	"MF"	"inward rectifier potassium channel activity"	3	18	378	15650	0.00871137016941648	0.137868518570527
+"up_in_B"	"GO:0008528"	"MF"	"G protein-coupled peptide receptor activity"	3	18	378	15650	0.00871137016941648	0.137868518570527
+"up_in_B"	"GO:0014059"	"BP"	"regulation of dopamine secretion"	3	18	378	15650	0.00871137016941648	0.137868518570527
+"up_in_B"	"GO:0048168"	"BP"	"regulation of neuronal synaptic plasticity"	3	18	378	15650	0.00871137016941648	0.137868518570527
+"up_in_B"	"GO:0060078"	"BP"	"regulation of postsynaptic membrane potential"	3	18	378	15650	0.00871137016941648	0.137868518570527
+"up_in_B"	"GO:0033627"	"BP"	"cell adhesion mediated by integrin"	4	34	378	15650	0.00876620638309707	0.137868518570527
+"up_in_B"	"GO:0030669"	"CC"	"clathrin-coated endocytic vesicle membrane"	5	54	378	15650	0.0096041551196629	0.149809075350152
+"up_in_B"	"GO:0021549"	"BP"	"cerebellum development"	4	35	378	15650	0.00971267618793016	0.15027010394822
+"up_in_B"	"GO:0008146"	"MF"	"sulfotransferase activity"	3	19	378	15650	0.010162172157608	0.152272548156913
+"up_in_B"	"GO:0019228"	"BP"	"neuronal action potential"	3	19	378	15650	0.010162172157608	0.152272548156913
+"up_in_B"	"GO:0050778"	"BP"	"positive regulation of immune response"	3	19	378	15650	0.010162172157608	0.152272548156913
+"up_in_B"	"GO:0061001"	"BP"	"regulation of dendritic spine morphogenesis"	3	19	378	15650	0.010162172157608	0.152272548156913
+"up_in_B"	"GO:0042110"	"BP"	"T cell activation"	4	36	378	15650	0.0107230830890291	0.156618877207819
+"up_in_B"	"GO:0010524"	"BP"	"positive regulation of calcium ion transport into cytosol"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:0032835"	"BP"	"glomerulus development"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:0034987"	"MF"	"immunoglobulin receptor binding"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:0046486"	"BP"	"glycerolipid metabolic process"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:0046629"	"BP"	"gamma-delta T cell activation"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:0060081"	"BP"	"membrane hyperpolarization"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:0061303"	"BP"	"cornea development in camera-type eye"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:1990264"	"BP"	"peptidyl-tyrosine dephosphorylation involved in inactivation of protein kinase activity"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:2000177"	"BP"	"regulation of neural precursor cell proliferation"	2	7	378	15650	0.011275242342339	0.156618877207819
+"up_in_B"	"GO:0019731"	"BP"	"antibacterial humoral response"	3	20	378	15650	0.0117447560407103	0.158122452160878
+"up_in_B"	"GO:0043113"	"BP"	"receptor clustering"	3	20	378	15650	0.0117447560407103	0.158122452160878
+"up_in_B"	"GO:0048469"	"BP"	"cell maturation"	3	20	378	15650	0.0117447560407103	0.158122452160878
+"up_in_B"	"GO:0005544"	"MF"	"calcium-dependent phospholipid binding"	4	37	378	15650	0.0117989428307119	0.158122452160878
+"up_in_B"	"GO:0050853"	"BP"	"B cell receptor signaling pathway"	4	37	378	15650	0.0117989428307119	0.158122452160878
+"up_in_B"	"GO:0010468"	"BP"	"regulation of gene expression"	8	128	378	15650	0.0125020930647964	0.166374007708444
+"up_in_B"	"GO:0048018"	"MF"	"receptor ligand activity"	4	38	378	15650	0.0129416858396103	0.171027973283183
+"up_in_B"	"GO:0001656"	"BP"	"metanephros development"	3	21	378	15650	0.0134609938410037	0.176663939858138
+"up_in_B"	"GO:0051209"	"BP"	"release of sequestered calcium ion into cytosol"	4	39	378	15650	0.0141526563070978	0.176922959491917
+"up_in_B"	"GO:0015106"	"MF"	"bicarbonate transmembrane transporter activity"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0019911"	"MF"	"structural constituent of myelin sheath"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0030553"	"MF"	"cGMP binding"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0030594"	"MF"	"neurotransmitter receptor activity"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0033555"	"BP"	"multicellular organismal response to stress"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0034703"	"CC"	"cation channel complex"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0045059"	"BP"	"positive thymic T cell selection"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0045580"	"BP"	"regulation of T cell differentiation"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0045956"	"BP"	"positive regulation of calcium ion-dependent exocytosis"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0071813"	"MF"	"lipoprotein particle binding"	2	8	378	15650	0.0147952408001526	0.176922959491917
+"up_in_B"	"GO:0001954"	"BP"	"positive regulation of cell-matrix adhesion"	3	22	378	15650	0.0153123744375303	0.176922959491917
+"up_in_B"	"GO:0002092"	"BP"	"positive regulation of receptor internalization"	3	22	378	15650	0.0153123744375303	0.176922959491917
+"up_in_B"	"GO:0032870"	"BP"	"cellular response to hormone stimulus"	3	22	378	15650	0.0153123744375303	0.176922959491917
+"up_in_B"	"GO:0040018"	"BP"	"positive regulation of multicellular organism growth"	3	22	378	15650	0.0153123744375303	0.176922959491917
+"up_in_B"	"GO:0045664"	"BP"	"regulation of neuron differentiation"	3	22	378	15650	0.0153123744375303	0.176922959491917
+"up_in_B"	"GO:0061844"	"BP"	"antimicrobial humoral immune response mediated by antimicrobial peptide"	3	22	378	15650	0.0153123744375303	0.176922959491917
+"up_in_B"	"GO:0099171"	"BP"	"presynaptic modulation of chemical synaptic transmission"	3	22	378	15650	0.0153123744375303	0.176922959491917
+"up_in_B"	"GO:0045202"	"CC"	"synapse"	15	332	378	15650	0.0153170822292462	0.176922959491917
+"up_in_B"	"GO:0007338"	"BP"	"single fertilization"	4	40	378	15650	0.0154331115479024	0.176922959491917
+"up_in_B"	"GO:0043525"	"BP"	"positive regulation of neuron apoptotic process"	4	40	378	15650	0.0154331115479024	0.176922959491917
+"up_in_B"	"GO:1902476"	"BP"	"chloride transmembrane transport"	5	62	378	15650	0.0168215931189861	0.191114599086157
+"up_in_B"	"GO:0007160"	"BP"	"cell-matrix adhesion"	6	85	378	15650	0.016871914159997	0.191114599086157

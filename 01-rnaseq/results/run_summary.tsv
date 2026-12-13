@@ -1,0 +1,2 @@
+dataset	analysis_date	input_gene_rows	input_samples	analyzed_samples	excluded_unlabeled_samples	genes_after_count_filter	subtype_A	subtype_B	significant_padj_lt_005_abs_lfc_ge_1	significant_up_in_A	significant_up_in_B	go_terms_padj_lt_02	design	contrast	mapping_background_entrez	up_query_entrez	down_query_entrez
+GSE242992	2026-12-13	61552	72	69	3	18179	36	33	694	248	446	288	~ material_type + Sex + subtype	subtype A - subtype B	15650	219	378

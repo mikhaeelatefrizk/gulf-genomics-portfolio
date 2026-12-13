@@ -1,0 +1,49 @@
+model,reference_label,predicted_label,n,fraction_within_reference
+prior,CD14-positive monocyte,CD14-positive monocyte,0,0.0
+prior,CD14-positive monocyte,"central memory CD4-positive, alpha-beta T cell",975,1.0
+prior,CD14-positive monocyte,naive B cell,0,0.0
+prior,CD14-positive monocyte,natural killer cell,0,0.0
+prior,"central memory CD4-positive, alpha-beta T cell",CD14-positive monocyte,0,0.0
+prior,"central memory CD4-positive, alpha-beta T cell","central memory CD4-positive, alpha-beta T cell",1200,1.0
+prior,"central memory CD4-positive, alpha-beta T cell",naive B cell,0,0.0
+prior,"central memory CD4-positive, alpha-beta T cell",natural killer cell,0,0.0
+prior,naive B cell,CD14-positive monocyte,0,0.0
+prior,naive B cell,"central memory CD4-positive, alpha-beta T cell",1177,1.0
+prior,naive B cell,naive B cell,0,0.0
+prior,naive B cell,natural killer cell,0,0.0
+prior,natural killer cell,CD14-positive monocyte,0,0.0
+prior,natural killer cell,"central memory CD4-positive, alpha-beta T cell",1200,1.0
+prior,natural killer cell,naive B cell,0,0.0
+prior,natural killer cell,natural killer cell,0,0.0
+uncalibrated,CD14-positive monocyte,CD14-positive monocyte,974,0.9989743589743589
+uncalibrated,CD14-positive monocyte,"central memory CD4-positive, alpha-beta T cell",0,0.0
+uncalibrated,CD14-positive monocyte,naive B cell,0,0.0
+uncalibrated,CD14-positive monocyte,natural killer cell,1,0.0010256410256410256
+uncalibrated,"central memory CD4-positive, alpha-beta T cell",CD14-positive monocyte,1,0.0008333333333333334
+uncalibrated,"central memory CD4-positive, alpha-beta T cell","central memory CD4-positive, alpha-beta T cell",1196,0.9966666666666667
+uncalibrated,"central memory CD4-positive, alpha-beta T cell",naive B cell,0,0.0
+uncalibrated,"central memory CD4-positive, alpha-beta T cell",natural killer cell,3,0.0025
+uncalibrated,naive B cell,CD14-positive monocyte,0,0.0
+uncalibrated,naive B cell,"central memory CD4-positive, alpha-beta T cell",2,0.0016992353440951572
+uncalibrated,naive B cell,naive B cell,1174,0.9974511469838573
+uncalibrated,naive B cell,natural killer cell,1,0.0008496176720475786
+uncalibrated,natural killer cell,CD14-positive monocyte,0,0.0
+uncalibrated,natural killer cell,"central memory CD4-positive, alpha-beta T cell",2,0.0016666666666666668
+uncalibrated,natural killer cell,naive B cell,0,0.0
+uncalibrated,natural killer cell,natural killer cell,1198,0.9983333333333333
+temperature_scaled,CD14-positive monocyte,CD14-positive monocyte,974,0.9989743589743589
+temperature_scaled,CD14-positive monocyte,"central memory CD4-positive, alpha-beta T cell",0,0.0
+temperature_scaled,CD14-positive monocyte,naive B cell,0,0.0
+temperature_scaled,CD14-positive monocyte,natural killer cell,1,0.0010256410256410256
+temperature_scaled,"central memory CD4-positive, alpha-beta T cell",CD14-positive monocyte,1,0.0008333333333333334
+temperature_scaled,"central memory CD4-positive, alpha-beta T cell","central memory CD4-positive, alpha-beta T cell",1196,0.9966666666666667
+temperature_scaled,"central memory CD4-positive, alpha-beta T cell",naive B cell,0,0.0
+temperature_scaled,"central memory CD4-positive, alpha-beta T cell",natural killer cell,3,0.0025
+temperature_scaled,naive B cell,CD14-positive monocyte,0,0.0
+temperature_scaled,naive B cell,"central memory CD4-positive, alpha-beta T cell",2,0.0016992353440951572
+temperature_scaled,naive B cell,naive B cell,1174,0.9974511469838573
+temperature_scaled,naive B cell,natural killer cell,1,0.0008496176720475786
+temperature_scaled,natural killer cell,CD14-positive monocyte,0,0.0
+temperature_scaled,natural killer cell,"central memory CD4-positive, alpha-beta T cell",2,0.0016666666666666668
+temperature_scaled,natural killer cell,naive B cell,0,0.0
+temperature_scaled,natural killer cell,natural killer cell,1198,0.9983333333333333

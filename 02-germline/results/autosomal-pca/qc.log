@@ -1,0 +1,38 @@
+PLINK v2.00a6 64-bit (23 Nov 2023)
+Options in effect:
+  --double-id
+  --geno 0.02
+  --maf 0.05
+  --make-pgen
+  --max-alleles 2
+  --out qc
+  --rm-dup exclude-all
+  --set-all-var-ids @:#:$r:$a
+  --threads 2
+  --vcf windows.vcf.gz
+
+Hostname: 65ddc3664806
+Working directory: /home/ubuntu/portfolio-work/02-germline/pca/wide
+Start time: Sun Dec 13 14:09:27 2026
+
+Random number seed: 1797170967
+24413 MiB RAM detected, ~20966 available; reserving 12206 MiB for main
+workspace.
+Using up to 2 compute threads.
+--vcf: 41376 variants scanned.
+--vcf: qc-temporary.pgen + qc-temporary.pvar.zst + qc-temporary.psam written.
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+qc-temporary.psam.
+41376 variants loaded from qc-temporary.pvar.zst.
+Note: No phenotype data present.
+Note: Skipping --rm-dup since no duplicate IDs are present.
+Calculating allele frequencies... done.
+--geno: 0 variants removed due to missing genotype data.
+0 variants removed due to allele frequency threshold(s)
+(--maf/--max-maf/--mac/--max-mac).
+41376 variants remaining after main filters.
+Writing qc.psam ... done.
+Writing qc.pvar ... done.
+Writing qc.pgen ... done.
+
+End time: Sun Dec 13 14:09:29 2026

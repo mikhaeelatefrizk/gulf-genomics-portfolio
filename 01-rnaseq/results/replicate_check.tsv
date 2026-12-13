@@ -1,0 +1,2 @@
+n_rows	n_unique_sp_epn	duplicated_sp_epn	n_A	n_B	n_unlabeled_excluded	all_input_columns_integer
+69	69	0	36	33	3	TRUE

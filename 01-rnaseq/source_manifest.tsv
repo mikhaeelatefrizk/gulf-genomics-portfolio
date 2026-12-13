@@ -1,0 +1,6 @@
+role	accession_or_file	url	local_sha256	access_date_UTC	license_or_access
+GEO processed integer count matrix	GSE242992 supplementary	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE242nnn/GSE242992/suppl/GSE242992_SP-EPN_raw_RNA_countMatrix_72samples.csv.gz	see source_sha256.txt	2026-12-13	NCBI GEO open access; repository terms apply
+GEO family metadata	GSE242992 SOFT	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE242nnn/GSE242992/soft/GSE242992_family.soft.gz	see source_sha256.txt	2026-12-13	NCBI GEO open access; repository terms apply
+Primary paper supplement	401_2023_2668_MOESM2_ESM.xlsx	https://static-content.springer.com/esm/art%3A10.1007%2Fs00401-023-02668-9/MediaObjects/401_2023_2668_MOESM2_ESM.xlsx	see source_sha256.txt	2026-12-13	Springer open-access paper supplementary material; article license applies
+Primary GEO record	GSE242992	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242992	NA	2026-12-13	NCBI GEO open access
+Primary paper	PMID 38265489 / DOI 10.1007/s00401-023-02668-9	https://pmc.ncbi.nlm.nih.gov/articles/PMC10808175/	NA	2026-12-13	CC BY 4.0 per article

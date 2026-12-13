@@ -1,0 +1,3 @@
+variant_id	vep_gene	vep_transcript	vep_hgvsc	gnomad_status	genome_ac	genome_an	exome_ac	exome_an	queue	work_to_do	clinical_classification	acmg_codes_applied
+7-117536663-A-T	CFTR	ENST00000003084	ENST00000003084.11:c.859A>T	present	1	152186	12	1458926	3_review_gene_condition_evidence	check ancestry-specific AF, AN, disease model and gene-specific rules; calibrate one predictor before considering PP3/BP4; do not stack correlated predictors	not assigned	none
+7-117666998-G-A	CFTR	ENST00000003084	ENST00000003084.11:c.4333G>A	present	112	152148	247	1461724	3_review_gene_condition_evidence	check ancestry-specific AF, AN, disease model and gene-specific rules; calibrate one predictor before considering PP3/BP4; do not stack correlated predictors	not assigned	none

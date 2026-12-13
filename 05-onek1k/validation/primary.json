@@ -1,0 +1,17 @@
+{
+  "seed": 928317,
+  "census_release": "2025-11-08",
+  "dataset_uuid": "3faad104-2ab8-4434-816d-474d8d2641db",
+  "n_donors": 100,
+  "n_cells": 4552,
+  "n_markers": 39,
+  "independent_of_pilot_donors": true,
+  "n_folds": 5,
+  "cal_minus_uncal_log_loss": 0.0003531716992585589,
+  "donor_bootstrap_95pct": [
+    -0.00046726653153156305,
+    0.001414837062146253
+  ],
+  "n_boot": 2000,
+  "threshold": 0.95
+}

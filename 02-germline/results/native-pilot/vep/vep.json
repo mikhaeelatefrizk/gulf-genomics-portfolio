@@ -1,0 +1,5089 @@
+{
+  "status": "ok",
+  "endpoint": "https://rest.ensembl.org/vep/human/region",
+  "assembly": "GRCh38",
+  "variant_count": 100,
+  "input": "vep.input.txt",
+  "http_status": 200,
+  "content_type": "application/json",
+  "release": null,
+  "annotations": [
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ]
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "-/A",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "AAAAAAAAAAAA/AAAAAAAAA/AAAAAAAAAA/AAAAAAAAAAA/AAAAAAAAAAAAA/AAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAAAAAAAAA",
+          "id": "rs749406604",
+          "end": 13012252,
+          "seq_region_name": "21",
+          "strand": 1,
+          "start": 13012241,
+          "frequencies": {
+            "A": {
+              "gnomadg_mid": 0.1417,
+              "gnomadg_asj": 0.1765,
+              "gnomadg_afr": 0.1333,
+              "gnomadg_sas": 0.1124,
+              "gnomadg_nfe": 0.1913,
+              "gnomadg_fin": 0.1117,
+              "gnomadg_eas": 0.04689,
+              "gnomadg_ami": 0.2267,
+              "gnomadg": 0.1556,
+              "gnomadg_remaining": 0.1344,
+              "gnomadg_amr": 0.1283
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "intron_variant",
+      "end": 13012240,
+      "start": 13012241,
+      "input": "chr21 13012240 . caaaaaaaaaaaa cAaaaaaaaaaaaa 80.5898 PASS INDEL;IDV=24;IMF=0.252632;DP=95;VDB=0.260032;SGB=-0.689466;RPBZ=-1.88895;MQBZ=0;MQSBZ=0;BQBZ=-1.71238;SCBZ=-1.93766;MQ0F=0;AC=1;AN=2;DP4=27,22,7,9;MQ=60"
+    },
+    {
+      "id": ".",
+      "most_severe_consequence": "intron_variant",
+      "end": 13012242,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13012243,
+          "frequencies": {
+            "AAAAAAAAAAC": {
+              "gnomadg_ami": 0.3991,
+              "gnomadg": 0.3271,
+              "gnomadg_remaining": 0.3377,
+              "gnomadg_amr": 0.3835,
+              "gnomadg_mid": 0.406,
+              "gnomadg_asj": 0.3787,
+              "gnomadg_afr": 0.1702,
+              "gnomadg_sas": 0.3562,
+              "gnomadg_nfe": 0.4052,
+              "gnomadg_fin": 0.377,
+              "gnomadg_eas": 0.3608
+            }
+          },
+          "end": 13012258,
+          "id": "rs58386969",
+          "seq_region_name": "21",
+          "allele_string": "AAAAAAAAAACAAAAA/AAAAAAAAAACAAAAAAAAAACAAAAA"
+        }
+      ],
+      "input": "chr21 13012242 . aaaaaaaaaaacaaaaa aAAAAAAAAAACaaaaaaaaaacaaaaa 182.891 PASS INDEL;IDV=19;IMF=0.197917;DP=96;VDB=0.140266;SGB=-0.691153;RPBZ=-0.620829;MQBZ=0;MQSBZ=0;BQBZ=-1.71238;SCBZ=-0.129054;MQ0F=0;AC=1;AN=2;DP4=23,19,6,12;MQ=60",
+      "start": 13012243,
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "biotype": "lncRNA",
+          "variant_allele": "AAAAAAAAAAC",
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "-/AAAAAAAAAAC",
+      "seq_region_name": "chr21"
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "start": 13012614,
+      "input": "chr21 13012614 . C A 222.374 PASS DP=157;VDB=0.00577206;SGB=-0.693147;RPBZ=-0.470835;MQBZ=0;MQSBZ=0;BQBZ=-0.283734;SCBZ=-0.937437;MQ0F=0;AC=1;AN=2;DP4=24,42,21,37;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13012614,
+          "frequencies": {
+            "A": {
+              "gnomadg_mid": 0.4861,
+              "gnomadg_asj": 0.4956,
+              "gnomadg_sas": 0.4987,
+              "gnomadg_afr": 0.4992,
+              "gnomadg_eas": 0.5,
+              "gnomadg_nfe": 0.4799,
+              "gnomadg_fin": 0.4546,
+              "gnomadg_ami": 0.4435,
+              "gnomadg": 0.4867,
+              "gnomadg_remaining": 0.4881,
+              "gnomadg_amr": 0.494
+            }
+          },
+          "allele_string": "C/A/T",
+          "end": 13012614,
+          "id": "rs468393",
+          "seq_region_name": "21"
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "intron_variant",
+      "end": 13012614
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "variant_allele": "G",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "strand": -1
+        }
+      ],
+      "start": 13012890,
+      "input": "chr21 13012890 . A G 222.403 PASS DP=154;VDB=0.912464;SGB=-0.693147;RPBZ=-0.259919;MQBZ=0;MQSBZ=0;BQBZ=0.48673;SCBZ=0.0858256;MQ0F=0;AC=1;AN=2;DP4=37,24,30,25;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "G": {
+              "gnomadg_mid": 0.5034,
+              "gnomadg_asj": 0.5003,
+              "gnomadg_nfe": 0.5005,
+              "gnomadg_eas": 0.5133,
+              "gnomadg_fin": 0.5003,
+              "gnomadg_afr": 0.5015,
+              "gnomadg_sas": 0.5126,
+              "gnomadg": 0.5016,
+              "gnomadg_ami": 0.5,
+              "gnomadg_amr": 0.5003,
+              "gnomadg_remaining": 0.5009
+            }
+          },
+          "strand": 1,
+          "start": 13012890,
+          "allele_string": "A/G/T",
+          "seq_region_name": "21",
+          "id": "rs460833",
+          "end": 13012890
+        }
+      ],
+      "id": ".",
+      "end": 13012890,
+      "most_severe_consequence": "intron_variant"
+    },
+    {
+      "input": "chr21 13012895 . G T 222.393 PASS DP=154;VDB=0.564499;SGB=-0.693147;RPBZ=-0.404675;MQBZ=0;MQSBZ=0;BQBZ=1.19979;SCBZ=1.21854;MQ0F=0;AC=1;AN=2;DP4=39,24,31,22;MQ=60",
+      "start": 13012895,
+      "id": ".",
+      "end": 13012895,
+      "most_severe_consequence": "intron_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "id": "rs462182",
+          "end": 13012895,
+          "allele_string": "G/T",
+          "frequencies": {
+            "T": {
+              "gnomadg_asj": 0.5003,
+              "gnomadg_mid": 0.5034,
+              "gnomadg_afr": 0.5015,
+              "gnomadg_sas": 0.5126,
+              "gnomadg_nfe": 0.5005,
+              "gnomadg_fin": 0.5003,
+              "gnomadg_eas": 0.5131,
+              "gnomadg_ami": 0.5,
+              "gnomadg": 0.5016,
+              "gnomadg_remaining": 0.5009,
+              "gnomadg_amr": 0.5005
+            }
+          },
+          "strand": 1,
+          "start": 13012895
+        }
+      ],
+      "allele_string": "G/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "G/T",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "most_severe_consequence": "intron_variant",
+      "end": 13013012,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg_sas": 0.5121,
+              "gnomadg_afr": 0.5013,
+              "gnomadg_eas": 0.5124,
+              "gnomadg_nfe": 0.5004,
+              "gnomadg_fin": 0.4998,
+              "gnomadg_mid": 0.5034,
+              "gnomadg_asj": 0.5003,
+              "gnomadg_remaining": 0.5005,
+              "gnomadg_amr": 0.5004,
+              "gnomadg_ami": 0.5,
+              "gnomadg": 0.5014
+            }
+          },
+          "start": 13013012,
+          "strand": 1,
+          "seq_region_name": "21",
+          "end": 13013012,
+          "id": "rs461803",
+          "allele_string": "G/C/T"
+        }
+      ],
+      "input": "chr21 13013012 . G T 222.239 PASS DP=153;VDB=0.602094;SGB=-0.693147;RPBZ=1.08353;MQBZ=0;MQSBZ=0;BQBZ=-1.77745;SCBZ=1.68034;MQ0F=0;AC=1;AN=2;DP4=31,39,24,26;MQ=60",
+      "start": 13013012
+    },
+    {
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/T",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "end": 13013025,
+      "most_severe_consequence": "intron_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "C/T",
+          "id": "rs418199",
+          "end": 13013025,
+          "seq_region_name": "21",
+          "start": 13013025,
+          "strand": 1,
+          "frequencies": {
+            "T": {
+              "gnomadg_amr": 0.4901,
+              "gnomadg_remaining": 0.4833,
+              "gnomadg": 0.4824,
+              "gnomadg_ami": 0.4207,
+              "gnomadg_nfe": 0.4699,
+              "gnomadg_eas": 0.5124,
+              "gnomadg_fin": 0.4372,
+              "gnomadg_afr": 0.4994,
+              "gnomadg_sas": 0.5091,
+              "gnomadg_asj": 0.4935,
+              "gnomadg_mid": 0.4922
+            }
+          }
+        }
+      ],
+      "input": "chr21 13013025 . C T 222.274 PASS DP=152;VDB=0.838852;SGB=-0.693147;RPBZ=2.11913;MQBZ=0;MQSBZ=0;BQBZ=0.0542719;SCBZ=1.16619;MQ0F=0;AC=1;AN=2;DP4=27,41,26,24;MQ=60",
+      "start": 13013025
+    },
+    {
+      "strand": 1,
+      "most_severe_consequence": "intron_variant",
+      "end": 13013299,
+      "id": ".",
+      "start": 13013299,
+      "input": "chr21 13013289 . atttttttttt attttttttt 63.3838 PASS INDEL;IDV=36;IMF=0.24;DP=150;VDB=0.0133935;SGB=-0.692976;RPBZ=-1.4612;MQBZ=0;MQSBZ=0;BQBZ=-1.64823;SCBZ=-0.171058;MQ0F=0;AC=1;AN=2;DP4=48,40,12,14;MQ=60",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "-",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "T/-"
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "-",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "T/-",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "start": 13013529,
+          "strand": 1,
+          "frequencies": {
+            "-": {
+              "gnomadg_eas": 0.4996,
+              "sas": 0.502,
+              "gnomadg_afr": 0.4862,
+              "gnomadg_sas": 0.5008,
+              "amr": 0.4841,
+              "gnomadg_asj": 0.4928,
+              "gnomadg_remaining": 0.4837,
+              "gnomadg": 0.4812,
+              "gnomadg_fin": 0.4487,
+              "gnomadg_nfe": 0.4776,
+              "gnomadg_mid": 0.4852,
+              "eas": 0.4871,
+              "afr": 0.4644,
+              "gnomadg_amr": 0.4913,
+              "eur": 0.4583,
+              "af": 0.4778,
+              "gnomadg_ami": 0.4425
+            }
+          },
+          "end": 13013529,
+          "id": "rs57684097",
+          "seq_region_name": "21",
+          "allele_string": "T/-"
+        }
+      ],
+      "id": ".",
+      "end": 13013529,
+      "most_severe_consequence": "intron_variant",
+      "start": 13013529,
+      "input": "chr21 13013528 . ct c 222.208 PASS INDEL;IDV=76;IMF=0.513514;DP=148;VDB=0.561016;SGB=-0.693147;RPBZ=0.138129;MQBZ=0;MQSBZ=0;BQBZ=0.326875;SCBZ=-1.4579;MQ0F=0;AC=1;AN=2;DP4=32,24,26,37;MQ=60"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ]
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/T",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "end": 13014081,
+      "most_severe_consequence": "intron_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "C/T",
+          "end": 13014081,
+          "id": "rs11088654",
+          "seq_region_name": "21",
+          "strand": 1,
+          "start": 13014081,
+          "frequencies": {
+            "T": {
+              "gnomadg_asj": 0.4197,
+              "gnomadg_mid": 0.3864,
+              "gnomadg_sas": 0.4143,
+              "gnomadg_afr": 0.2472,
+              "gnomadg_nfe": 0.3904,
+              "gnomadg_eas": 0.4714,
+              "gnomadg_fin": 0.3422,
+              "gnomadg_ami": 0.3588,
+              "gnomadg": 0.3548,
+              "gnomadg_remaining": 0.3622,
+              "gnomadg_amr": 0.4236
+            }
+          }
+        }
+      ],
+      "input": "chr21 13014081 . C T 220.905 PASS DP=136;VDB=0.13887;SGB=-0.692717;RPBZ=0.860977;MQBZ=0;MQSBZ=0;BQBZ=0.682379;SCBZ=-0.539573;MQ0F=0;AC=1;AN=2;DP4=41,38,13,10;MQ=60",
+      "start": 13014081
+    },
+    {
+      "colocated_variants": [
+        {
+          "allele_string": "G/C/T",
+          "end": 13014454,
+          "id": "rs419799",
+          "seq_region_name": "21",
+          "start": 13014454,
+          "strand": 1,
+          "frequencies": {
+            "T": {
+              "gnomadg_sas": 0.5414,
+              "gnomadg_afr": 0.6174,
+              "gnomadg_nfe": 0.5023,
+              "gnomadg_fin": 0.5009,
+              "gnomadg_eas": 0.5704,
+              "gnomadg_mid": 0.5103,
+              "gnomadg_asj": 0.502,
+              "gnomadg_remaining": 0.5213,
+              "gnomadg_amr": 0.5106,
+              "gnomadg_ami": 0.5022,
+              "gnomadg": 0.5383
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "intron_variant",
+      "end": 13014454,
+      "id": ".",
+      "start": 13014454,
+      "input": "chr21 13014454 . G T 222.406 PASS DP=116;VDB=0.428697;SGB=-0.693146;RPBZ=-2.00857;MQBZ=0;MQSBZ=0;BQBZ=-0.622081;SCBZ=0.989911;MQ0F=0;AC=1;AN=2;DP4=27,16,24,19;MQ=60",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "G/T"
+    },
+    {
+      "input": "chr21 13014507 . G A 221.547 PASS DP=116;VDB=0.283482;SGB=-0.693021;RPBZ=-0.140298;MQBZ=0;MQSBZ=0;BQBZ=0.512607;SCBZ=-0.207791;MQ0F=0;AC=1;AN=2;DP4=40,28,8,19;MQ=60",
+      "start": 13014507,
+      "most_severe_consequence": "intron_variant",
+      "end": 13014507,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "end": 13014507,
+          "id": "rs56075468",
+          "seq_region_name": "21",
+          "allele_string": "G/A",
+          "start": 13014507,
+          "strand": 1,
+          "frequencies": {
+            "A": {
+              "gnomadg_afr": 0.2456,
+              "gnomadg_sas": 0.4178,
+              "gnomadg_nfe": 0.3911,
+              "gnomadg_fin": 0.3429,
+              "gnomadg_eas": 0.477,
+              "gnomadg_asj": 0.4196,
+              "gnomadg_mid": 0.3864,
+              "gnomadg_remaining": 0.3627,
+              "gnomadg_amr": 0.4246,
+              "gnomadg_ami": 0.3618,
+              "gnomadg": 0.3555
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "allele_string": "G/A",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "start": 13014603,
+      "input": "chr21 13014602 . caaaaaaaaaaaaaaa cAaaaaaaaaaaaaaaa 176.359 PASS INDEL;IDV=42;IMF=0.368421;DP=114;VDB=0.811249;SGB=-0.693079;RPBZ=-2.30021;MQBZ=0;MQSBZ=0;BQBZ=-1.4693;SCBZ=-0.878161;MQ0F=0;AC=1;AN=2;DP4=30,16,14,15;MQ=60",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "A": {
+              "gnomadg_remaining": 0.4033,
+              "gnomadg_amr": 0.4318,
+              "gnomadg_ami": 0.3657,
+              "gnomadg": 0.4072,
+              "gnomadg_sas": 0.4686,
+              "gnomadg_afr": 0.4159,
+              "gnomadg_nfe": 0.3978,
+              "gnomadg_eas": 0.4921,
+              "gnomadg_fin": 0.3255,
+              "gnomadg_mid": 0.4222,
+              "gnomadg_asj": 0.4261
+            }
+          },
+          "start": 13014603,
+          "strand": 1,
+          "seq_region_name": "21",
+          "id": "rs369639984",
+          "end": 13014617,
+          "allele_string": "AAAAAAAAAAAAAAA/AAAAAAAAAA/AAAAAAAAAAA/AAAAAAAAAAAA/AAAAAAAAAAAAA/AAAAAAAAAAAAAA/AAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAAAA"
+        }
+      ],
+      "strand": 1,
+      "end": 13014602,
+      "most_severe_consequence": "intron_variant",
+      "id": ".",
+      "seq_region_name": "chr21",
+      "allele_string": "-/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "G",
+          "biotype": "lncRNA",
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ]
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13015202 . A G 222.37 PASS DP=136;VDB=0.199951;SGB=-0.693146;RPBZ=0.632543;MQBZ=0;MQSBZ=0;BQBZ=0.716047;SCBZ=-0.8577;MQ0F=0;AC=1;AN=2;DP4=30,22,19,25;MQ=60",
+      "start": 13015202,
+      "end": 13015202,
+      "most_severe_consequence": "intron_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "G": {
+              "gnomadg": 0.5018,
+              "gnomadg_ami": 0.5,
+              "gnomadg_amr": 0.5003,
+              "gnomadg_remaining": 0.5,
+              "gnomadg_asj": 0.5,
+              "gnomadg_mid": 0.5034,
+              "gnomadg_nfe": 0.5001,
+              "gnomadg_fin": 0.4983,
+              "gnomadg_eas": 0.5126,
+              "gnomadg_sas": 0.5118,
+              "gnomadg_afr": 0.5036
+            }
+          },
+          "start": 13015202,
+          "strand": 1,
+          "allele_string": "A/G/T",
+          "seq_region_name": "21",
+          "end": 13015202,
+          "id": "rs3114152"
+        }
+      ],
+      "strand": 1
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "start": 13015904,
+      "input": "chr21 13015904 . C T 220.87 PASS DP=153;VDB=0.106137;SGB=-0.692831;RPBZ=1.38973;MQBZ=0;MQSBZ=0;BQBZ=0.687971;SCBZ=3.1874;MQ0F=0;AC=1;AN=2;DP4=38,47,9,15;MQ=60",
+      "colocated_variants": [
+        {
+          "allele_string": "C/T",
+          "id": "rs10439691",
+          "end": 13015904,
+          "seq_region_name": "21",
+          "strand": 1,
+          "start": 13015904,
+          "frequencies": {
+            "T": {
+              "gnomadg_nfe": 0.3631,
+              "gnomadg_fin": 0.3239,
+              "gnomadg_eas": 0.4214,
+              "gnomadg_sas": 0.3405,
+              "gnomadg_afr": 0.1396,
+              "gnomadg_mid": 0.3178,
+              "gnomadg_asj": 0.3838,
+              "gnomadg_amr": 0.3704,
+              "gnomadg_remaining": 0.3117,
+              "gnomadg": 0.299,
+              "gnomadg_ami": 0.357
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "end": 13015904,
+      "most_severe_consequence": "intron_variant",
+      "id": "."
+    },
+    {
+      "colocated_variants": [
+        {
+          "end": 13015942,
+          "id": "rs200392113",
+          "seq_region_name": "21",
+          "allele_string": "AACTTGGCACTCCACTTAGTTAC/-",
+          "strand": 1,
+          "start": 13015920,
+          "frequencies": {
+            "-": {
+              "gnomadg_remaining": 0.2956,
+              "gnomadg_amr": 0.3623,
+              "gnomadg_ami": 0.348,
+              "gnomadg": 0.287,
+              "gnomadg_sas": 0.3315,
+              "gnomadg_afr": 0.1269,
+              "gnomadg_nfe": 0.353,
+              "gnomadg_fin": 0.3129,
+              "gnomadg_eas": 0.416,
+              "gnomadg_asj": 0.3754,
+              "gnomadg_mid": 0.3089
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "intron_variant",
+      "end": 13015942,
+      "id": ".",
+      "start": 13015920,
+      "input": "chr21 13015919 . TAACTTGGCACTCCACTTAGTTAC T 200.034 PASS INDEL;IDV=26;IMF=0.180556;DP=144;VDB=0.0142437;SGB=-0.692976;RPBZ=-0.33246;MQBZ=0;MQSBZ=0;BQBZ=-1.59974;SCBZ=-0.464469;MQ0F=0;AC=1;AN=2;DP4=37,49,9,17;MQ=60",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "variant_allele": "-",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "strand": -1
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "AACTTGGCACTCCACTTAGTTAC/-"
+    },
+    {
+      "input": "chr21 13015933 . A T 221.721 PASS DP=106;VDB=0.044113;SGB=-0.693021;RPBZ=2.47723;MQBZ=0;MQSBZ=0;BQBZ=-0.435271;SCBZ=-0.700649;MQ0F=0;AC=1;AN=2;DP4=21,34,12,15;MQ=60",
+      "start": 13015933,
+      "most_severe_consequence": "intron_variant",
+      "end": 13015933,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "end": 13015933,
+          "id": "rs546232",
+          "allele_string": "A/G/T",
+          "frequencies": {
+            "T": {
+              "gnomadg_amr": 0.5001,
+              "gnomadg_remaining": 0.5008,
+              "gnomadg": 0.5021,
+              "gnomadg_ami": 0.4979,
+              "gnomadg_fin": 0.4991,
+              "gnomadg_nfe": 0.4999,
+              "gnomadg_eas": 0.5039,
+              "gnomadg_afr": 0.5048,
+              "gnomadg_sas": 0.5066,
+              "gnomadg_mid": 0.5,
+              "gnomadg_asj": 0.5007
+            }
+          },
+          "start": 13015933,
+          "strand": 1
+        }
+      ],
+      "strand": 1,
+      "allele_string": "A/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "T",
+          "biotype": "lncRNA"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "allele_string": "T/C",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "C",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13016014 . T C 222.406 PASS DP=149;VDB=0.999722;SGB=-0.693147;RPBZ=0.697701;MQBZ=0;MQSBZ=0;BQBZ=-1.51428;SCBZ=1.97552;MQ0F=0;AC=1;AN=2;DP4=26,33,32,30;MQ=60",
+      "start": 13016014,
+      "most_severe_consequence": "intron_variant",
+      "end": 13016014,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "allele_string": "T/A/C",
+          "id": "rs462876",
+          "end": 13016014,
+          "seq_region_name": "21",
+          "start": 13016014,
+          "strand": 1,
+          "frequencies": {
+            "C": {
+              "gnomadg_remaining": 0.5005,
+              "gnomadg": 0.5012,
+              "gnomadg_eas": 0.5129,
+              "sas": 0.5112,
+              "amr": 0.4755,
+              "gnomadg_sas": 0.512,
+              "gnomadg_afr": 0.5002,
+              "gnomadg_asj": 0.5003,
+              "afr": 0.4743,
+              "gnomadg_amr": 0.5005,
+              "eur": 0.4791,
+              "af": 0.4862,
+              "gnomadg_ami": 0.5,
+              "gnomadg_fin": 0.5002,
+              "gnomadg_nfe": 0.5004,
+              "gnomadg_mid": 0.5034,
+              "eas": 0.4921
+            }
+          }
+        }
+      ],
+      "strand": 1
+    },
+    {
+      "id": ".",
+      "end": 13016292,
+      "most_severe_consequence": "intron_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "end": 13016292,
+          "id": "rs455700",
+          "seq_region_name": "21",
+          "allele_string": "A/G",
+          "start": 13016292,
+          "strand": 1,
+          "frequencies": {
+            "G": {
+              "gnomadg_nfe": 0.4523,
+              "gnomadg_fin": 0.3754,
+              "gnomadg_mid": 0.478,
+              "eas": 0.2044,
+              "gnomadg_amr": 0.4737,
+              "afr": 0.121,
+              "eur": 0.171,
+              "af": 0.1649,
+              "gnomadg_ami": 0.4052,
+              "gnomadg_eas": 0.4944,
+              "gnomadg_sas": 0.4861,
+              "amr": 0.1715,
+              "gnomadg_afr": 0.4806,
+              "sas": 0.1728,
+              "gnomadg_asj": 0.4857,
+              "gnomadg_remaining": 0.4572,
+              "gnomadg": 0.4593
+            }
+          }
+        }
+      ],
+      "input": "chr21 13016292 . A G 118.231 PASS DP=108;VDB=0.105663;SGB=-0.683931;RPBZ=0.674796;MQBZ=0;MQSBZ=0;BQBZ=-2.58273;SCBZ=0.442423;MQ0F=0;AC=1;AN=2;DP4=26,23,8,5;MQ=60",
+      "start": 13016292,
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "G",
+          "biotype": "lncRNA"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "A/G",
+      "seq_region_name": "chr21"
+    },
+    {
+      "input": "chr21 13016293 . G A 221.917 PASS DP=108;VDB=0.335125;SGB=-0.692562;RPBZ=0.173408;MQBZ=0;MQSBZ=0;BQBZ=0.426972;SCBZ=0.483324;MQ0F=0;AC=1;AN=2;DP4=25,18,9,13;MQ=60",
+      "start": 13016293,
+      "id": ".",
+      "end": 13016293,
+      "most_severe_consequence": "intron_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13016293,
+          "frequencies": {
+            "A": {
+              "gnomadg": 0.3314,
+              "gnomadg_remaining": 0.3285,
+              "gnomadg_asj": 0.4018,
+              "gnomadg_eas": 0.419,
+              "sas": 0.498,
+              "gnomadg_sas": 0.337,
+              "amr": 0.4712,
+              "gnomadg_afr": 0.2705,
+              "af": 0.4894,
+              "gnomadg_ami": 0.3345,
+              "afr": 0.4871,
+              "gnomadg_amr": 0.3491,
+              "eur": 0.4602,
+              "gnomadg_mid": 0.3346,
+              "eas": 0.5258,
+              "gnomadg_nfe": 0.3574,
+              "gnomadg_fin": 0.3145
+            }
+          },
+          "end": 13016293,
+          "id": "rs458132",
+          "seq_region_name": "21",
+          "allele_string": "G/A"
+        }
+      ],
+      "allele_string": "G/A",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "variant_allele": "G",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "A/G",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "most_severe_consequence": "intron_variant",
+      "end": 13016373,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "end": 13016373,
+          "id": "rs550041",
+          "seq_region_name": "21",
+          "allele_string": "A/G",
+          "start": 13016373,
+          "strand": 1,
+          "frequencies": {
+            "G": {
+              "gnomadg_ami": 0.4709,
+              "gnomadg": 0.4021,
+              "gnomadg_remaining": 0.4101,
+              "gnomadg_amr": 0.4354,
+              "gnomadg_asj": 0.4533,
+              "gnomadg_mid": 0.4198,
+              "gnomadg_afr": 0.2567,
+              "gnomadg_sas": 0.4118,
+              "gnomadg_nfe": 0.464,
+              "gnomadg_fin": 0.4563,
+              "gnomadg_eas": 0.4711
+            }
+          }
+        }
+      ],
+      "input": "chr21 13016373 . A G 190.196 PASS DP=103;VDB=0.396821;SGB=-0.692717;RPBZ=1.08695;MQBZ=0;MQSBZ=0;BQBZ=1.2199;SCBZ=-0.820991;MQ0F=0;AC=1;AN=2;DP4=27,41,6,17;MQ=60",
+      "start": 13016373
+    },
+    {
+      "input": "chr21 13016422 . G A 222.402 PASS DP=113;VDB=0.000135222;SGB=-0.693147;RPBZ=1.25945;MQBZ=0;MQSBZ=0;BQBZ=-0.825533;SCBZ=-0.225316;MQ0F=0;AC=1;AN=2;DP4=17,31,22,30;MQ=60",
+      "start": 13016422,
+      "id": ".",
+      "end": 13016422,
+      "most_severe_consequence": "intron_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "A": {
+              "gnomadg_mid": 0.534,
+              "gnomadg_asj": 0.5133,
+              "gnomadg_afr": 0.6039,
+              "gnomadg_sas": 0.5127,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_eas": 0.5268,
+              "gnomadg_fin": 0.5016,
+              "gnomadg_ami": 0.5088,
+              "gnomadg": 0.5345,
+              "gnomadg_remaining": 0.528,
+              "gnomadg_amr": 0.516
+            }
+          },
+          "start": 13016422,
+          "strand": 1,
+          "seq_region_name": "21",
+          "end": 13016422,
+          "id": "rs513946",
+          "allele_string": "G/A/T"
+        }
+      ],
+      "allele_string": "G/A",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ]
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "T",
+          "biotype": "lncRNA"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "A/T",
+      "seq_region_name": "chr21",
+      "most_severe_consequence": "intron_variant",
+      "end": 13016437,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg_nfe": 0.505,
+              "gnomadg_fin": 0.5014,
+              "gnomadg_eas": 0.5266,
+              "gnomadg_afr": 0.6039,
+              "gnomadg_sas": 0.5129,
+              "gnomadg_asj": 0.5136,
+              "gnomadg_mid": 0.534,
+              "gnomadg_amr": 0.5159,
+              "gnomadg_remaining": 0.528,
+              "gnomadg": 0.5345,
+              "gnomadg_ami": 0.5089
+            }
+          },
+          "strand": 1,
+          "start": 13016437,
+          "seq_region_name": "21",
+          "end": 13016437,
+          "id": "rs571967",
+          "allele_string": "A/T"
+        }
+      ],
+      "strand": 1,
+      "input": "chr21 13016437 . A T 222.406 PASS DP=124;VDB=0.0332991;SGB=-0.693147;RPBZ=0.0849011;MQBZ=0;MQSBZ=0;BQBZ=0.152465;SCBZ=-0.298506;MQ0F=0;AC=1;AN=2;DP4=23,33,26,27;MQ=60",
+      "start": 13016437
+    },
+    {
+      "start": 13016567,
+      "input": "chr21 13016567 . C T 222.411 PASS DP=146;VDB=0.316677;SGB=-0.693147;RPBZ=-0.419787;MQBZ=0;MQSBZ=0;BQBZ=0.652787;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=36,21,30,29;MQ=60",
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "end": 13016567,
+          "id": "rs573003",
+          "allele_string": "C/G/T",
+          "frequencies": {
+            "T": {
+              "gnomadg": 0.5119,
+              "gnomadg_ami": 0.4482,
+              "gnomadg_amr": 0.5013,
+              "gnomadg_remaining": 0.5025,
+              "gnomadg_mid": 0.4895,
+              "gnomadg_asj": 0.4964,
+              "gnomadg_fin": 0.4575,
+              "gnomadg_nfe": 0.4824,
+              "gnomadg_eas": 0.5266,
+              "gnomadg_afr": 0.5752,
+              "gnomadg_sas": 0.5105
+            }
+          },
+          "start": 13016567,
+          "strand": 1
+        }
+      ],
+      "strand": 1,
+      "end": 13016567,
+      "most_severe_consequence": "intron_variant",
+      "id": ".",
+      "seq_region_name": "chr21",
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "intron_variant",
+            "non_coding_transcript_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565"
+        }
+      ]
+    },
+    {
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "A": {
+              "gnomadg_asj": 0.4124,
+              "gnomadg_mid": 0.3603,
+              "gnomadg_sas": 0.3775,
+              "gnomadg_afr": 0.1611,
+              "gnomadg_nfe": 0.3804,
+              "gnomadg_fin": 0.3341,
+              "gnomadg_eas": 0.453,
+              "gnomadg_ami": 0.3502,
+              "gnomade_remaining": 0,
+              "gnomade": 0,
+              "gnomadg": 0.3178,
+              "gnomadg_remaining": 0.3308,
+              "gnomadg_amr": 0.3808
+            }
+          },
+          "start": 13016631,
+          "strand": 1,
+          "seq_region_name": "21",
+          "id": "rs10432899",
+          "end": 13016631,
+          "allele_string": "G/A/T"
+        }
+      ],
+      "id": ".",
+      "end": 13016631,
+      "most_severe_consequence": "non_coding_transcript_exon_variant",
+      "start": 13016631,
+      "input": "chr21 13016631 . G A 220.239 PASS DP=165;VDB=0.349806;SGB=-0.692831;RPBZ=-0.446565;MQBZ=0;MQSBZ=0;BQBZ=-0.366416;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=63,40,10,14;MQ=60",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "non_coding_transcript_exon_variant"
+          ],
+          "cdna_end": 62,
+          "cdna_start": 62,
+          "impact": "MODIFIER",
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "G/A"
+    },
+    {
+      "id": ".",
+      "end": 13016741,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "input": "chr21 13016733 . CTTTTTTTT CTTTTTTT 207.406 PASS INDEL;IDV=84;IMF=0.488372;DP=172;VDB=0.301689;SGB=-0.693147;RPBZ=-1.32662;MQBZ=0;MQSBZ=0;BQBZ=-1.69161;SCBZ=-0.421032;MQ0F=0;AC=1;AN=2;DP4=29,37,27,29;MQ=60",
+      "start": 13016741,
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "variant_allele": "-",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "distance": 49,
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/-",
+      "seq_region_name": "chr21"
+    },
+    {
+      "input": "chr21 13016915 . G A 221.4 PASS DP=131;VDB=0.930664;SGB=-0.692976;RPBZ=-1.20261;MQBZ=0;MQSBZ=0;BQBZ=1.77588;SCBZ=-0.381328;MQ0F=0;AC=1;AN=2;DP4=36,38,17,9;MQ=60",
+      "start": 13016915,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13016915,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "end": 13016915,
+          "id": "rs10432797",
+          "seq_region_name": "21",
+          "allele_string": "G/A",
+          "strand": 1,
+          "start": 13016915,
+          "frequencies": {
+            "A": {
+              "gnomadg": 0.3137,
+              "gnomadg_ami": 0.3582,
+              "gnomadg_amr": 0.3788,
+              "gnomadg_remaining": 0.3264,
+              "gnomadg_mid": 0.3622,
+              "gnomadg_asj": 0.4138,
+              "gnomadg_fin": 0.3356,
+              "gnomadg_nfe": 0.3806,
+              "gnomadg_eas": 0.4528,
+              "gnomadg_sas": 0.3795,
+              "gnomadg_afr": 0.146
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "allele_string": "G/A",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 223,
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "start": 13016949,
+      "input": "chr21 13016947 . ctatt ctt 222.318 PASS INDEL;IDV=54;IMF=0.4;DP=135;VDB=0.0528464;SGB=-0.693146;RPBZ=-2.25524;MQBZ=0.816497;MQSBZ=-1.44802;BQBZ=-1.58517;SCBZ=-1.12254;MQ0F=0;AC=1;AN=2;DP4=33,21,31,11;MQ=59",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "TAT/T/TATAT",
+          "end": 13016950,
+          "id": "rs57130354",
+          "seq_region_name": "21",
+          "start": 13016948,
+          "strand": 1,
+          "frequencies": {
+            "-": {
+              "gnomadg_nfe": 0.4512,
+              "gnomadg_fin": 0.4276,
+              "eas": 0.4474,
+              "gnomadg_mid": 0.4965,
+              "eur": 0.3748,
+              "afr": 0.6051,
+              "gnomadg_amr": 0.4911,
+              "gnomadg_ami": 0.4127,
+              "af": 0.4722,
+              "sas": 0.4448,
+              "gnomadg_afr": 0.5901,
+              "gnomadg_sas": 0.5044,
+              "amr": 0.4352,
+              "gnomadg_eas": 0.525,
+              "gnomadg_asj": 0.4909,
+              "gnomadg_remaining": 0.4917,
+              "gnomadg": 0.498
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13016950,
+      "seq_region_name": "chr21",
+      "allele_string": "AT/-",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "biotype": "lncRNA",
+          "variant_allele": "-",
+          "strand": -1,
+          "distance": 257,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ]
+    },
+    {
+      "start": 13017133,
+      "input": "chr21 13017133 . T C 222.332 PASS DP=123;VDB=0.0595417;SGB=-0.693145;RPBZ=1.44014;MQBZ=0;MQSBZ=0;BQBZ=-1.39541;SCBZ=0.31589;MQ0F=0;AC=1;AN=2;DP4=25,25,11,30;MQ=60",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "C": {
+              "gnomadg_amr": 0.5053,
+              "gnomadg_remaining": 0.5077,
+              "gnomadg": 0.5182,
+              "gnomadg_ami": 0.4497,
+              "gnomadg_eas": 0.5262,
+              "gnomadg_nfe": 0.4791,
+              "gnomadg_fin": 0.4414,
+              "gnomadg_afr": 0.5979,
+              "gnomadg_sas": 0.5107,
+              "gnomadg_asj": 0.5047,
+              "gnomadg_mid": 0.5073
+            }
+          },
+          "strand": 1,
+          "start": 13017133,
+          "allele_string": "T/C",
+          "seq_region_name": "21",
+          "id": "rs541459",
+          "end": 13017133
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13017133,
+      "id": ".",
+      "seq_region_name": "chr21",
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 441,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "C",
+          "biotype": "lncRNA"
+        }
+      ]
+    },
+    {
+      "start": 13017165,
+      "input": "chr21 13017165 . G A 222.348 PASS DP=118;VDB=0.189719;SGB=-0.693144;RPBZ=1.28909;MQBZ=0;MQSBZ=0;BQBZ=-0.375897;SCBZ=1.03032;MQ0F=0;AC=1;AN=2;DP4=23,25,12,27;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "A": {
+              "gnomadg_afr": 0.5981,
+              "gnomadg_sas": 0.5109,
+              "gnomadg_fin": 0.4464,
+              "gnomadg_nfe": 0.4819,
+              "gnomadg_eas": 0.5267,
+              "gnomadg_mid": 0.5072,
+              "gnomadg_asj": 0.5056,
+              "gnomadg_remaining": 0.5102,
+              "gnomadg_amr": 0.5069,
+              "gnomadg_ami": 0.4456,
+              "gnomadg": 0.52
+            }
+          },
+          "start": 13017165,
+          "strand": 1,
+          "allele_string": "G/A",
+          "seq_region_name": "21",
+          "id": "rs7275408",
+          "end": 13017165
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13017165,
+      "seq_region_name": "chr21",
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "strand": -1,
+          "distance": 473
+        }
+      ]
+    },
+    {
+      "input": "chr21 13017237 . C T 222.208 PASS DP=90;VDB=0.00271981;SGB=-0.693097;RPBZ=2.36244;MQBZ=0;MQSBZ=0;BQBZ=-1.14309;SCBZ=2.12655;MQ0F=0;AC=1;AN=2;DP4=13,31,2,28;MQ=60",
+      "start": 13017237,
+      "id": ".",
+      "end": 13017237,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "C/G/T",
+          "seq_region_name": "21",
+          "id": "rs456911",
+          "end": 13017237,
+          "frequencies": {
+            "T": {
+              "gnomadg_asj": 0.5025,
+              "gnomadg_eas": 0.5263,
+              "sas": 0.5082,
+              "amr": 0.4568,
+              "gnomadg_sas": 0.5097,
+              "gnomadg_afr": 0.6088,
+              "gnomadg": 0.5187,
+              "gnomadg_remaining": 0.5092,
+              "gnomadg_mid": 0.5036,
+              "eas": 0.5546,
+              "gnomadg_nfe": 0.4737,
+              "gnomadg_fin": 0.4282,
+              "af": 0.5228,
+              "gnomadg_ami": 0.4446,
+              "afr": 0.6362,
+              "gnomadg_amr": 0.5034,
+              "eur": 0.4016
+            }
+          },
+          "start": 13017237,
+          "strand": 1
+        }
+      ],
+      "allele_string": "C/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 545,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "input": "chr21 13017238 . A G 222.16 PASS DP=90;VDB=0.00131242;SGB=-0.693097;RPBZ=2.57744;MQBZ=0;MQSBZ=0;BQBZ=-2.37884;SCBZ=2.12655;MQ0F=0;AC=1;AN=2;DP4=13,31,3,27;MQ=60",
+      "start": 13017238,
+      "id": ".",
+      "end": 13017238,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13017238,
+          "frequencies": {
+            "G": {
+              "gnomadg_mid": 0.5374,
+              "eas": 0.5546,
+              "gnomadg_nfe": 0.5071,
+              "gnomadg_fin": 0.5006,
+              "af": 0.5228,
+              "gnomadg_ami": 0.5099,
+              "afr": 0.6362,
+              "gnomadg_amr": 0.5199,
+              "eur": 0.4016,
+              "gnomadg_asj": 0.5182,
+              "gnomadg_eas": 0.571,
+              "sas": 0.5082,
+              "amr": 0.4568,
+              "gnomadg_sas": 0.5448,
+              "gnomadg_afr": 0.6258,
+              "gnomadg": 0.5447,
+              "gnomadg_remaining": 0.5363
+            }
+          },
+          "id": "rs464834",
+          "end": 13017238,
+          "seq_region_name": "21",
+          "allele_string": "A/G/T"
+        }
+      ],
+      "allele_string": "A/G",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 546,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "TATTTTTTT/-",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 610,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "-",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "start": 13017302,
+      "input": "chr21 13017295 . atttttttattttttt atttttt 159.098 PASS INDEL;IDV=17;IMF=0.207317;DP=82;VDB=0.443024;SGB=-0.688148;RPBZ=0.761185;MQBZ=0.511408;MQSBZ=0;BQBZ=-2.37884;SCBZ=1.04805;MQ0F=0;AC=1;AN=2;DP4=14,33,3,12;MQ=59",
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13017310,
+      "id": "."
+    },
+    {
+      "allele_string": "T/C",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "C",
+          "biotype": "lncRNA",
+          "distance": 770,
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13017462 . T C 78.4577 PASS DP=70;VDB=0.639223;SGB=-0.662043;RPBZ=1.20519;MQBZ=0;MQSBZ=0;BQBZ=0.102105;SCBZ=2.34761;MQ0F=0;AC=1;AN=2;DP4=25,22,4,5;MQ=60",
+      "start": 13017462,
+      "end": 13017462,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "allele_string": "T/C",
+          "seq_region_name": "21",
+          "end": 13017462,
+          "id": "rs3875622",
+          "frequencies": {
+            "C": {
+              "gnomadg": 0.2335,
+              "gnomadg_ami": 0.1658,
+              "gnomadg_amr": 0.2103,
+              "gnomadg_remaining": 0.2709,
+              "gnomadg_asj": 0.2037,
+              "gnomadg_mid": 0.3836,
+              "gnomadg_fin": 0.1085,
+              "gnomadg_nfe": 0.1578,
+              "gnomadg_eas": 0.3265,
+              "gnomadg_sas": 0.2239,
+              "gnomadg_afr": 0.3861
+            }
+          },
+          "strand": 1,
+          "start": 13017462
+        }
+      ],
+      "strand": 1
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 787,
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "T",
+          "biotype": "lncRNA"
+        }
+      ],
+      "start": 13017479,
+      "input": "chr21 13017479 . G T 46.8538 PASS DP=77;VDB=0.958733;SGB=-0.651104;RPBZ=0.413663;MQBZ=0;MQSBZ=0;BQBZ=-0.595264;SCBZ=1.66214;MQ0F=0;AC=1;AN=2;DP4=27,22,5,3;MQ=60",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg_ami": 0.0793,
+              "gnomadg": 0.1354,
+              "gnomadg_remaining": 0.1715,
+              "gnomadg_amr": 0.1263,
+              "gnomadg_asj": 0.1109,
+              "gnomadg_mid": 0.2353,
+              "gnomadg_afr": 0.269,
+              "gnomadg_sas": 0.1378,
+              "gnomadg_eas": 0.2239,
+              "gnomadg_nfe": 0.07965,
+              "gnomadg_fin": 0.06754
+            }
+          },
+          "start": 13017479,
+          "strand": 1,
+          "allele_string": "G/A/T",
+          "seq_region_name": "21",
+          "id": "rs75269524",
+          "end": 13017479
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13017479,
+      "id": "."
+    },
+    {
+      "start": 13017525,
+      "input": "chr21 13017525 . A T 55.4591 PASS DP=80;VDB=0.801834;SGB=-0.670168;RPBZ=-2.04619;MQBZ=0;MQSBZ=0;BQBZ=-2.36161;SCBZ=1.18463;MQ0F=0;AC=1;AN=2;DP4=29,18,9,1;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg_amr": 0.0257,
+              "gnomadg_remaining": 0.04072,
+              "gnomadg": 0.04237,
+              "gnomadg_ami": 0,
+              "gnomadg_eas": 0.1839,
+              "gnomadg_nfe": 0.02514,
+              "gnomadg_fin": 0.01902,
+              "gnomadg_afr": 0.06105,
+              "gnomadg_sas": 0.1663,
+              "gnomadg_mid": 0.03719,
+              "gnomadg_asj": 0.03471
+            }
+          },
+          "strand": 1,
+          "start": 13017525,
+          "allele_string": "A/T",
+          "seq_region_name": "21",
+          "id": "rs3865594",
+          "end": 13017525
+        }
+      ],
+      "id": ".",
+      "end": 13017525,
+      "most_severe_consequence": "upstream_gene_variant",
+      "seq_region_name": "chr21",
+      "allele_string": "A/T",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1,
+          "distance": 833,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13017610,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "T/C",
+          "end": 13017610,
+          "id": "rs78767925",
+          "seq_region_name": "21",
+          "start": 13017610,
+          "strand": 1,
+          "frequencies": {
+            "C": {
+              "gnomadg_fin": 0.1357,
+              "gnomadg_nfe": 0.2303,
+              "gnomadg_eas": 0.259,
+              "gnomadg_sas": 0.227,
+              "gnomadg_afr": 0.4159,
+              "gnomadg_mid": 0.2192,
+              "gnomadg_asj": 0.2788,
+              "gnomadg_amr": 0.2368,
+              "gnomadg_remaining": 0.2914,
+              "gnomadg": 0.2827,
+              "gnomadg_ami": 0.2906
+            }
+          }
+        }
+      ],
+      "input": "chr21 13017610 . T C 70.595 PASS DP=76;VDB=0.154586;SGB=-0.670168;RPBZ=-0.445586;MQBZ=0;MQSBZ=0;BQBZ=-0.00953933;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=23,32,9,1;MQ=60",
+      "start": 13017610,
+      "transcript_consequences": [
+        {
+          "variant_allele": "C",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "distance": 918,
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/C",
+      "seq_region_name": "chr21"
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "distance": 1094,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "start": 13017786,
+      "input": "chr21 13017786 . G A 166.709 PASS DP=77;VDB=6.32511e-05;SGB=-0.683931;RPBZ=2.00153;MQBZ=0;MQSBZ=0;BQBZ=0.288796;SCBZ=2.47883;MQ0F=0;AC=1;AN=2;DP4=20,27,2,11;MQ=60",
+      "colocated_variants": [
+        {
+          "end": 13017786,
+          "id": "rs10439693",
+          "seq_region_name": "21",
+          "allele_string": "G/A/T",
+          "start": 13017786,
+          "strand": 1,
+          "frequencies": {
+            "A": {
+              "gnomadg_mid": 0.5206,
+              "gnomadg_asj": 0.5086,
+              "gnomadg_afr": 0.5916,
+              "gnomadg_sas": 0.5033,
+              "gnomadg_nfe": 0.4985,
+              "gnomadg_eas": 0.5191,
+              "gnomadg_fin": 0.4584,
+              "gnomadg_ami": 0.5068,
+              "gnomadg": 0.5232,
+              "gnomadg_remaining": 0.52,
+              "gnomadg_amr": 0.4925
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "end": 13017786,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": "."
+    },
+    {
+      "start": 13017787,
+      "input": "chr21 13017787 . G T 132.376 PASS DP=77;VDB=4.69653e-05;SGB=-0.676189;RPBZ=2.19717;MQBZ=0;MQSBZ=0;BQBZ=-0.13772;SCBZ=3.11159;MQ0F=0;AC=1;AN=2;DP4=17,28,2,9;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "id": "rs10439627",
+          "end": 13017787,
+          "seq_region_name": "21",
+          "allele_string": "G/T",
+          "start": 13017787,
+          "strand": 1,
+          "frequencies": {
+            "T": {
+              "gnomadg_asj": 0.5083,
+              "gnomadg_mid": 0.5202,
+              "gnomadg_fin": 0.4579,
+              "gnomadg_nfe": 0.4984,
+              "gnomadg_eas": 0.5201,
+              "gnomadg_afr": 0.6061,
+              "gnomadg_sas": 0.5033,
+              "gnomadg": 0.5278,
+              "gnomadg_ami": 0.5069,
+              "gnomadg_amr": 0.4936,
+              "gnomadg_remaining": 0.5225
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13017787,
+      "seq_region_name": "chr21",
+      "allele_string": "G/T",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1,
+          "distance": 1095,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ]
+    },
+    {
+      "start": 13017938,
+      "input": "chr21 13017936 . TTGT TT 32.9727 PASS INDEL;IDV=13;IMF=0.240741;DP=54;VDB=0.0287317;SGB=-0.670168;RPBZ=-3.72324;MQBZ=0;MQSBZ=0;BQBZ=-1.67486;SCBZ=0.284338;MQ0F=0;AC=1;AN=2;DP4=26,12,10,0;MQ=59",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "id": "rs149374699",
+          "end": 13017939,
+          "seq_region_name": "21",
+          "allele_string": "TGT/T/TGTGT",
+          "strand": 1,
+          "start": 13017937,
+          "frequencies": {
+            "-": {
+              "gnomadg": 0.4782,
+              "gnomadg_remaining": 0.4701,
+              "gnomadg_asj": 0.5026,
+              "gnomadg_sas": 0.4579,
+              "gnomadg_afr": 0.5254,
+              "amr": 0.5231,
+              "sas": 0.5123,
+              "gnomadg_eas": 0.4721,
+              "gnomadg_ami": 0.4956,
+              "af": 0.5491,
+              "eur": 0.4911,
+              "gnomadg_amr": 0.4,
+              "afr": 0.6505,
+              "eas": 0.5278,
+              "gnomadg_mid": 0.4268,
+              "gnomadg_nfe": 0.4835,
+              "gnomadg_fin": 0.3745
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13017939,
+      "seq_region_name": "chr21",
+      "allele_string": "GT/-",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "variant_allele": "-",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "distance": 1246,
+          "strand": -1
+        }
+      ]
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 1330,
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "G",
+          "biotype": "lncRNA"
+        }
+      ],
+      "start": 13018022,
+      "input": "chr21 13018022 . A G 197.382 PASS DP=70;VDB=0.0867091;SGB=-0.692717;RPBZ=-1.00216;MQBZ=0;MQSBZ=0;BQBZ=0.578014;SCBZ=-3.39256;MQ0F=0;AC=1;AN=2;DP4=11,15,22,1;MQ=60",
+      "colocated_variants": [
+        {
+          "end": 13018022,
+          "id": "rs9305849",
+          "seq_region_name": "21",
+          "allele_string": "A/G/T",
+          "start": 13018022,
+          "strand": 1,
+          "frequencies": {
+            "G": {
+              "gnomadg_mid": 0.5333,
+              "gnomadg_asj": 0.5136,
+              "gnomadg_nfe": 0.5037,
+              "gnomadg_eas": 0.5232,
+              "gnomadg_fin": 0.4992,
+              "gnomadg_sas": 0.5113,
+              "gnomadg_afr": 0.6111,
+              "gnomadg": 0.5352,
+              "gnomadg_ami": 0.5089,
+              "gnomadg_amr": 0.5147,
+              "gnomadg_remaining": 0.5276
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13018022,
+      "id": "."
+    },
+    {
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "id": "rs9305850",
+          "end": 13018029,
+          "allele_string": "A/C/T",
+          "frequencies": {
+            "C": {
+              "gnomadg_mid": 0.5331,
+              "gnomadg_asj": 0.5136,
+              "gnomadg_eas": 0.5233,
+              "gnomadg_nfe": 0.5042,
+              "gnomadg_fin": 0.5002,
+              "gnomadg_sas": 0.5115,
+              "gnomadg_afr": 0.6124,
+              "gnomadg": 0.536,
+              "gnomadg_ami": 0.5078,
+              "gnomadg_amr": 0.5152,
+              "gnomadg_remaining": 0.5286
+            }
+          },
+          "start": 13018029,
+          "strand": 1
+        }
+      ],
+      "strand": 1,
+      "end": 13018029,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "start": 13018029,
+      "input": "chr21 13018029 . A C 213.396 PASS DP=72;VDB=0.0183013;SGB=-0.692717;RPBZ=-1.31106;MQBZ=0;MQSBZ=0;BQBZ=0.593756;SCBZ=-3.1347;MQ0F=0;AC=1;AN=2;DP4=11,14,21,2;MQ=60",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "C",
+          "biotype": "lncRNA",
+          "distance": 1337,
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "A/C"
+    },
+    {
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13018047,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13018047,
+          "frequencies": {
+            "C": {
+              "gnomadg_asj": 0.5184,
+              "gnomadg_mid": 0.5401,
+              "gnomadg_fin": 0.5019,
+              "gnomadg_nfe": 0.5066,
+              "gnomadg_eas": 0.5706,
+              "gnomadg_afr": 0.7532,
+              "gnomadg_sas": 0.544,
+              "gnomadg": 0.5801,
+              "gnomadg_ami": 0.51,
+              "gnomadg_amr": 0.5247,
+              "gnomadg_remaining": 0.5483
+            }
+          },
+          "id": "rs9305852",
+          "end": 13018047,
+          "seq_region_name": "21",
+          "allele_string": "T/A/C/G"
+        }
+      ],
+      "strand": 1,
+      "input": "chr21 13018047 . T C 222.316 PASS DP=79;VDB=0.0797347;SGB=-0.693021;RPBZ=-1.23458;MQBZ=0;MQSBZ=0;BQBZ=0.293339;SCBZ=-2.5723;MQ0F=0;AC=1;AN=2;DP4=18,16,25,2;MQ=60",
+      "start": 13018047,
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 1355,
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "biotype": "lncRNA",
+          "variant_allele": "C"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/C",
+      "seq_region_name": "chr21"
+    },
+    {
+      "end": 13018149,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "G": {
+              "gnomadg_afr": 0.6168,
+              "gnomadg_sas": 0.5127,
+              "gnomadg_nfe": 0.5051,
+              "gnomadg_fin": 0.5019,
+              "gnomadg_eas": 0.5265,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_mid": 0.5342,
+              "gnomadg_remaining": 0.5294,
+              "gnomadg_amr": 0.5162,
+              "gnomadg_ami": 0.5088,
+              "gnomadg": 0.5381
+            }
+          },
+          "start": 13018149,
+          "strand": 1,
+          "seq_region_name": "21",
+          "id": "rs8128666",
+          "end": 13018149,
+          "allele_string": "T/G"
+        }
+      ],
+      "strand": 1,
+      "input": "chr21 13018149 . T G 222.344 PASS DP=107;VDB=0.0420111;SGB=-0.69311;RPBZ=0.840512;MQBZ=0;MQSBZ=0;BQBZ=1.93584;SCBZ=0.540086;MQ0F=0;AC=1;AN=2;DP4=21,24,21,10;MQ=60",
+      "start": 13018149,
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 1457,
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/G",
+      "seq_region_name": "chr21"
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 1503,
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "start": 13018195,
+      "input": "chr21 13018195 . G A 182.157 PASS DP=121;VDB=0.2043;SGB=-0.686358;RPBZ=-1.28196;MQBZ=0.453743;MQSBZ=0.906765;BQBZ=1.46817;SCBZ=2.13597;MQ0F=0;AC=1;AN=2;DP4=36,32,9,5;MQ=59",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "end": 13018195,
+          "id": "rs148630207",
+          "allele_string": "G/A/T",
+          "frequencies": {
+            "A": {
+              "gnomadg_eas": 0.009371,
+              "gnomadg_nfe": 0.1308,
+              "gnomadg_fin": 0.1332,
+              "gnomadg_afr": 0.1729,
+              "gnomadg_sas": 0.1009,
+              "gnomadg_mid": 0.125,
+              "gnomadg_asj": 0.1,
+              "gnomadg_amr": 0.1131,
+              "gnomadg_remaining": 0.1322,
+              "gnomadg": 0.1342,
+              "gnomadg_ami": 0.08394
+            }
+          },
+          "strand": 1,
+          "start": 13018195
+        }
+      ],
+      "id": ".",
+      "end": 13018195,
+      "most_severe_consequence": "upstream_gene_variant"
+    },
+    {
+      "input": "chr21 13018290 . A T 222.41 PASS DP=117;VDB=0.608351;SGB=-0.693147;RPBZ=0.100198;MQBZ=-0.977525;MQSBZ=1.17404;BQBZ=1.4866;SCBZ=-0.256981;MQ0F=0;AC=1;AN=2;DP4=15,28,22,23;MQ=59",
+      "start": 13018290,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13018290,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13018290,
+          "frequencies": {
+            "T": {
+              "gnomadg": 0.5379,
+              "gnomadg_remaining": 0.5294,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_eas": 0.5269,
+              "sas": 0.5235,
+              "gnomadg_afr": 0.6161,
+              "gnomadg_sas": 0.5124,
+              "amr": 0.5202,
+              "af": 0.5633,
+              "gnomadg_ami": 0.5088,
+              "afr": 0.6702,
+              "gnomadg_amr": 0.5161,
+              "eur": 0.506,
+              "gnomadg_mid": 0.534,
+              "eas": 0.5486,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_fin": 0.5021
+            }
+          },
+          "allele_string": "A/C/G/T",
+          "end": 13018290,
+          "id": "rs369889",
+          "seq_region_name": "21"
+        }
+      ],
+      "strand": 1,
+      "allele_string": "A/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "distance": 1598,
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "id": ".",
+      "end": 13018447,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "eur": 0.4652,
+              "afr": 0.6747,
+              "gnomadg_amr": 0.5093,
+              "gnomadg_ami": 0.4589,
+              "af": 0.5577,
+              "gnomadg_nfe": 0.4874,
+              "gnomadg_fin": 0.4619,
+              "eas": 0.5754,
+              "gnomadg_mid": 0.5106,
+              "gnomadg_remaining": 0.5132,
+              "gnomadg": 0.5221,
+              "sas": 0.5204,
+              "amr": 0.4957,
+              "gnomadg_sas": 0.5119,
+              "gnomadg_afr": 0.5989,
+              "gnomadg_eas": 0.5272,
+              "gnomadg_asj": 0.508
+            }
+          },
+          "start": 13018447,
+          "strand": 1,
+          "seq_region_name": "21",
+          "id": "rs377584",
+          "end": 13018447,
+          "allele_string": "C/A/G/T"
+        }
+      ],
+      "input": "chr21 13018447 . C T 222.405 PASS DP=119;VDB=0.379624;SGB=-0.693146;RPBZ=-0.131875;MQBZ=0;MQSBZ=0;BQBZ=-1.05424;SCBZ=-1.07794;MQ0F=0;AC=1;AN=2;DP4=23,19,22,21;MQ=60",
+      "start": 13018447,
+      "transcript_consequences": [
+        {
+          "distance": 1755,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/T",
+      "seq_region_name": "chr21"
+    },
+    {
+      "allele_string": "T/C",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 1775,
+          "biotype": "lncRNA",
+          "variant_allele": "C",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13018467 . T C 222.405 PASS DP=128;VDB=0.820632;SGB=-0.693147;RPBZ=-1.1091;MQBZ=0;MQSBZ=0;BQBZ=0.866752;SCBZ=-0.609085;MQ0F=0;AC=1;AN=2;DP4=27,19,23,23;MQ=60",
+      "start": 13018467,
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13018467,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "C": {
+              "gnomadg_asj": 0.5141,
+              "gnomadg_mid": 0.534,
+              "gnomadg_sas": 0.513,
+              "gnomadg_afr": 0.6053,
+              "gnomadg_eas": 0.5272,
+              "gnomadg_nfe": 0.5052,
+              "gnomadg_fin": 0.503,
+              "gnomadg_ami": 0.5088,
+              "gnomadg": 0.5352,
+              "gnomadg_remaining": 0.5288,
+              "gnomadg_amr": 0.5175
+            }
+          },
+          "strand": 1,
+          "start": 13018467,
+          "allele_string": "T/C",
+          "seq_region_name": "21",
+          "id": "rs448606",
+          "end": 13018467
+        }
+      ]
+    },
+    {
+      "id": ".",
+      "end": 13018536,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg_asj": 0.5138,
+              "gnomadg_mid": 0.534,
+              "gnomadg_fin": 0.5022,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_eas": 0.5268,
+              "gnomadg_afr": 0.6048,
+              "gnomadg_sas": 0.5131,
+              "gnomadg": 0.5348,
+              "gnomadg_ami": 0.5088,
+              "gnomadg_amr": 0.516,
+              "gnomadg_remaining": 0.528
+            }
+          },
+          "strand": 1,
+          "start": 13018536,
+          "allele_string": "C/T",
+          "seq_region_name": "21",
+          "end": 13018536,
+          "id": "rs410637"
+        }
+      ],
+      "input": "chr21 13018536 . C T 222.405 PASS DP=137;VDB=0.827976;SGB=-0.693147;RPBZ=0.310919;MQBZ=0;MQSBZ=0;BQBZ=-1.00612;SCBZ=-0.588489;MQ0F=0;AC=1;AN=2;DP4=27,26,23,29;MQ=60",
+      "start": 13018536,
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 1844,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/T",
+      "seq_region_name": "chr21"
+    },
+    {
+      "input": "chr21 13018878 . G T 222.393 PASS DP=155;VDB=0.0802507;SGB=-0.693147;RPBZ=-2.03273;MQBZ=0;MQSBZ=0;BQBZ=-0.701991;SCBZ=-0.967204;MQ0F=0;AC=1;AN=2;DP4=33,29,31,27;MQ=60",
+      "start": 13018878,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13018878,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "allele_string": "G/A/C/T",
+          "end": 13018878,
+          "id": "rs461839",
+          "seq_region_name": "21",
+          "strand": 1,
+          "start": 13018878,
+          "frequencies": {
+            "T": {
+              "gnomadg_mid": 0.534,
+              "gnomadg_asj": 0.5139,
+              "gnomadg_sas": 0.5127,
+              "gnomadg_afr": 0.6043,
+              "gnomadg_fin": 0.5018,
+              "gnomadg_nfe": 0.5049,
+              "gnomadg_eas": 0.5269,
+              "gnomadg_ami": 0.5088,
+              "gnomadg": 0.5346,
+              "gnomadg_remaining": 0.5276,
+              "gnomadg_amr": 0.5158
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "allele_string": "G/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 2186,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "input": "chr21 13019099 . T C 198.606 PASS DP=136;VDB=0.312449;SGB=-0.692562;RPBZ=-0.020123;MQBZ=0;MQSBZ=0;BQBZ=-0.367028;SCBZ=0.548732;MQ0F=0;AC=1;AN=2;DP4=37,44,8,14;MQ=60",
+      "start": 13019099,
+      "id": ".",
+      "end": 13019099,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "C": {
+              "gnomadg_mid": 0.27,
+              "gnomadg_asj": 0.2799,
+              "gnomadg_sas": 0.2721,
+              "gnomadg_afr": 0.04281,
+              "gnomadg_eas": 0.3787,
+              "gnomadg_nfe": 0.2535,
+              "gnomadg_fin": 0.2173,
+              "gnomadg_ami": 0.2296,
+              "gnomadg": 0.1864,
+              "gnomadg_remaining": 0.2046,
+              "gnomadg_amr": 0.2702
+            }
+          },
+          "start": 13019099,
+          "strand": 1,
+          "allele_string": "T/C",
+          "seq_region_name": "21",
+          "id": "rs10432901",
+          "end": 13019099
+        }
+      ],
+      "allele_string": "T/C",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "distance": 2407,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "C",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13019122,
+      "id": ".",
+      "colocated_variants": [
+        {
+          "allele_string": "G/C/T",
+          "end": 13019122,
+          "id": "rs462774",
+          "seq_region_name": "21",
+          "start": 13019122,
+          "strand": 1,
+          "frequencies": {
+            "C": {
+              "gnomadg_remaining": 0.5337,
+              "gnomadg_amr": 0.5161,
+              "gnomadg_ami": 0.5047,
+              "gnomadg": 0.5448,
+              "gnomadg_afr": 0.6282,
+              "gnomadg_sas": 0.5463,
+              "gnomadg_nfe": 0.4973,
+              "gnomadg_eas": 0.5735,
+              "gnomadg_fin": 0.4697,
+              "gnomadg_asj": 0.5182,
+              "gnomadg_mid": 0.5325
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "input": "chr21 13019122 . G C 222.373 PASS DP=136;VDB=0.142279;SGB=-0.693147;RPBZ=0.201744;MQBZ=0;MQSBZ=0;BQBZ=-2.00339;SCBZ=1.26244;MQ0F=0;AC=1;AN=2;DP4=23,31,20,30;MQ=60",
+      "start": 13019122,
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 2430,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "C",
+          "biotype": "lncRNA"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "G/C",
+      "seq_region_name": "chr21"
+    },
+    {
+      "end": 13019235,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "id": "rs2775563",
+          "end": 13019235,
+          "seq_region_name": "21",
+          "allele_string": "G/A/C",
+          "strand": 1,
+          "start": 13019235,
+          "frequencies": {
+            "A": {
+              "gnomadg_afr": 0.6034,
+              "gnomadg_sas": 0.5089,
+              "gnomadg_nfe": 0.5009,
+              "gnomadg_fin": 0.4854,
+              "gnomadg_eas": 0.5247,
+              "gnomadg_mid": 0.5321,
+              "gnomadg_asj": 0.5086,
+              "gnomadg_remaining": 0.5202,
+              "gnomadg_amr": 0.5111,
+              "gnomadg_ami": 0.5075,
+              "gnomadg": 0.5324
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "input": "chr21 13019235 . G A 221.914 PASS DP=117;VDB=0.635586;SGB=-0.693054;RPBZ=-0.101154;MQBZ=0;MQSBZ=0;BQBZ=0.57979;SCBZ=-0.613892;MQ0F=0;AC=1;AN=2;DP4=26,29,7,21;MQ=60",
+      "start": 13019235,
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 2543,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "G/A",
+      "seq_region_name": "chr21"
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 2799,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "C/T",
+      "colocated_variants": [
+        {
+          "end": 13019491,
+          "id": "rs3132981",
+          "seq_region_name": "21",
+          "allele_string": "C/T",
+          "start": 13019491,
+          "strand": 1,
+          "frequencies": {
+            "T": {
+              "gnomadg_nfe": 0.5044,
+              "gnomadg_fin": 0.4989,
+              "gnomadg_eas": 0.5261,
+              "gnomadg_sas": 0.5127,
+              "gnomadg_afr": 0.6166,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_mid": 0.5347,
+              "gnomadg_amr": 0.5163,
+              "gnomadg_remaining": 0.5303,
+              "gnomadg": 0.538,
+              "gnomadg_ami": 0.5077
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "end": 13019491,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "start": 13019491,
+      "input": "chr21 13019491 . C T 222.261 PASS DP=141;VDB=0.0537352;SGB=-0.693147;RPBZ=0.410745;MQBZ=0;MQSBZ=0;BQBZ=-1.79411;SCBZ=1.18501;MQ0F=0;AC=1;AN=2;DP4=28,38,27,20;MQ=60"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "distance": 2861,
+          "strand": -1,
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/A",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "end": 13019553,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "id": "rs28773023",
+          "end": 13019553,
+          "seq_region_name": "21",
+          "allele_string": "T/A",
+          "strand": 1,
+          "start": 13019553,
+          "frequencies": {
+            "A": {
+              "gnomadg_mid": 0.534,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_fin": 0.5016,
+              "gnomadg_eas": 0.526,
+              "gnomadg_sas": 0.5126,
+              "gnomadg_afr": 0.6041,
+              "gnomadg": 0.5346,
+              "gnomadg_ami": 0.5088,
+              "gnomadg_amr": 0.5159,
+              "gnomadg_remaining": 0.5275
+            }
+          }
+        }
+      ],
+      "input": "chr21 13019553 . T A 222.299 PASS DP=159;VDB=0.937012;SGB=-0.693147;RPBZ=-0.817132;MQBZ=0;MQSBZ=0;BQBZ=-2.8831;SCBZ=1.59353;MQ0F=0;AC=1;AN=2;DP4=29,39,27,27;MQ=60",
+      "start": 13019553
+    },
+    {
+      "input": "chr21 13019685 . t tTC 222.392 PASS INDEL;IDV=54;IMF=0.372414;DP=145;VDB=0.0264325;SGB=-0.693147;RPBZ=-1.07989;MQBZ=0;MQSBZ=0;BQBZ=0.989918;SCBZ=-2.0811;MQ0F=0;AC=1;AN=2;DP4=37,34,26,23;MQ=60",
+      "start": 13019686,
+      "end": 13019685,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "id": "rs1555816979",
+          "end": 13019685,
+          "allele_string": "-/TC/TCA",
+          "start": 13019686,
+          "strand": 1
+        }
+      ],
+      "strand": 1,
+      "allele_string": "-/TC",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 2993,
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "biotype": "lncRNA",
+          "variant_allele": "TC"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "start": 13019686,
+      "input": "chr21 13019686 . C A 221.953 PASS DP=139;VDB=0.00040072;SGB=-0.693139;RPBZ=-0.417221;MQBZ=0;MQSBZ=0;BQBZ=0.18712;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=38,34,18,18;MQ=60",
+      "colocated_variants": [
+        {
+          "start": 13019686,
+          "strand": 1,
+          "seq_region_name": "21",
+          "end": 13019686,
+          "id": "rs201376990",
+          "allele_string": "C/A/T"
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13019686,
+      "id": ".",
+      "seq_region_name": "chr21",
+      "allele_string": "C/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1,
+          "distance": 2994,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ]
+    },
+    {
+      "input": "chr21 13019862 . C T 222.205 PASS DP=133;VDB=0.0606511;SGB=-0.693146;RPBZ=0.338948;MQBZ=0;MQSBZ=0;BQBZ=-2.53372;SCBZ=-0.465285;MQ0F=0;AC=1;AN=2;DP4=31,28,17,26;MQ=60",
+      "start": 13019862,
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13019862,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13019862,
+          "frequencies": {
+            "T": {
+              "gnomadg_mid": 0.5399,
+              "gnomadg_asj": 0.5179,
+              "gnomadg_nfe": 0.5066,
+              "gnomadg_fin": 0.4979,
+              "gnomadg_eas": 0.5722,
+              "gnomadg_afr": 0.6262,
+              "gnomadg_sas": 0.5455,
+              "gnomadg": 0.5452,
+              "gnomadg_ami": 0.5083,
+              "gnomadg_amr": 0.5201,
+              "gnomadg_remaining": 0.5338
+            }
+          },
+          "allele_string": "C/A/T",
+          "end": 13019862,
+          "id": "rs652047",
+          "seq_region_name": "21"
+        }
+      ],
+      "allele_string": "C/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "strand": -1,
+          "distance": 3170
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13019921,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "C/A/T",
+          "seq_region_name": "21",
+          "end": 13019921,
+          "id": "rs651650",
+          "frequencies": {
+            "T": {
+              "gnomadg_amr": 0.4975,
+              "gnomadg_remaining": 0.5006,
+              "gnomadg": 0.5078,
+              "gnomadg_ami": 0.425,
+              "gnomadg_eas": 0.5263,
+              "gnomadg_nfe": 0.459,
+              "gnomadg_fin": 0.4124,
+              "gnomadg_sas": 0.5046,
+              "gnomadg_afr": 0.597,
+              "gnomadg_mid": 0.5078,
+              "gnomadg_asj": 0.5
+            }
+          },
+          "start": 13019921,
+          "strand": 1
+        }
+      ],
+      "input": "chr21 13019921 . C T 222.241 PASS DP=123;VDB=0.976936;SGB=-0.693145;RPBZ=-0.167263;MQBZ=0;MQSBZ=0;BQBZ=-1.32382;SCBZ=-0.469397;MQ0F=0;AC=1;AN=2;DP4=23,33,15,25;MQ=60",
+      "start": 13019921,
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 3229,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/T",
+      "seq_region_name": "chr21"
+    },
+    {
+      "input": "chr21 13019954 . C T 222.367 PASS DP=118;VDB=0.921904;SGB=-0.693145;RPBZ=-0.657862;MQBZ=0;MQSBZ=0;BQBZ=1.03828;SCBZ=-1.45536;MQ0F=0;AC=1;AN=2;DP4=18,32,18,22;MQ=60",
+      "start": 13019954,
+      "end": 13019954,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "id": "rs8127310",
+          "end": 13019954,
+          "allele_string": "C/G/T",
+          "frequencies": {
+            "T": {
+              "gnomadg_fin": 0.4988,
+              "gnomadg_nfe": 0.5047,
+              "gnomadg_eas": 0.5265,
+              "gnomadg_afr": 0.6044,
+              "gnomadg_sas": 0.5118,
+              "gnomadg_asj": 0.5141,
+              "gnomadg_mid": 0.5355,
+              "gnomadg_amr": 0.5155,
+              "gnomadg_remaining": 0.5277,
+              "gnomadg": 0.5344,
+              "gnomadg_ami": 0.5089
+            }
+          },
+          "strand": 1,
+          "start": 13019954
+        }
+      ],
+      "strand": 1,
+      "allele_string": "C/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "distance": 3262,
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 3348,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "A",
+          "biotype": "lncRNA"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/A",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13020040,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "start": 13020040,
+          "strand": 1,
+          "frequencies": {
+            "A": {
+              "gnomadg_ami": 0.5088,
+              "gnomadg": 0.538,
+              "gnomadg_remaining": 0.5299,
+              "gnomadg_amr": 0.5162,
+              "gnomadg_mid": 0.534,
+              "gnomadg_asj": 0.5139,
+              "gnomadg_sas": 0.5128,
+              "gnomadg_afr": 0.6166,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_fin": 0.501,
+              "gnomadg_eas": 0.5273
+            }
+          },
+          "id": "rs4047179",
+          "end": 13020040,
+          "seq_region_name": "21",
+          "allele_string": "T/A"
+        }
+      ],
+      "input": "chr21 13020040 . T A 222.388 PASS DP=101;VDB=0.134991;SGB=-0.693141;RPBZ=-1.30693;MQBZ=0;MQSBZ=0;BQBZ=0.527852;SCBZ=0.191955;MQ0F=0;AC=1;AN=2;DP4=12,22,14,23;MQ=60",
+      "start": 13020040
+    },
+    {
+      "start": 13020183,
+      "input": "chr21 13020183 . A G 222.377 PASS DP=71;VDB=0.389824;SGB=-0.692831;RPBZ=2.3325;MQBZ=-1.09924;MQSBZ=-0.687184;BQBZ=0.280955;SCBZ=0.218886;MQ0F=0;AC=1;AN=2;DP4=13,16,4,20;MQ=59",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "end": 13020183,
+          "id": "rs57372039",
+          "allele_string": "A/G/T",
+          "frequencies": {
+            "G": {
+              "gnomadg_amr": 0.5162,
+              "gnomadg_remaining": 0.528,
+              "gnomadg": 0.5348,
+              "gnomadg_ami": 0.5088,
+              "gnomadg_fin": 0.5013,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_eas": 0.5262,
+              "gnomadg_sas": 0.5139,
+              "gnomadg_afr": 0.6046,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_mid": 0.534
+            }
+          },
+          "strand": 1,
+          "start": 13020183
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13020183,
+      "seq_region_name": "chr21",
+      "allele_string": "A/G",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "strand": -1,
+          "distance": 3491
+        }
+      ]
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "strand": -1,
+          "distance": 3505,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "G/T",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg": 0.5346,
+              "gnomadg_remaining": 0.528,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_eas": 0.5266,
+              "sas": 0.4959,
+              "amr": 0.4769,
+              "gnomadg_sas": 0.513,
+              "gnomadg_afr": 0.6041,
+              "af": 0.5202,
+              "gnomadg_ami": 0.5088,
+              "afr": 0.6331,
+              "gnomadg_amr": 0.5157,
+              "eur": 0.4374,
+              "gnomadg_mid": 0.534,
+              "eas": 0.5079,
+              "gnomadg_fin": 0.5013,
+              "gnomadg_nfe": 0.505
+            }
+          },
+          "start": 13020197,
+          "strand": 1,
+          "seq_region_name": "21",
+          "end": 13020197,
+          "id": "rs12483449",
+          "allele_string": "G/T"
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13020197,
+      "id": ".",
+      "start": 13020197,
+      "input": "chr21 13020197 . G T 222.39 PASS DP=67;VDB=0.486462;SGB=-0.692914;RPBZ=1.32816;MQBZ=-1.03923;MQSBZ=-0.57735;BQBZ=-0.345012;SCBZ=-0.785806;MQ0F=0;AC=1;AN=2;DP4=8,19,5,20;MQ=59"
+    },
+    {
+      "start": 13020198,
+      "input": "chr21 13020198 . C T 222.224 PASS DP=67;VDB=0.416233;SGB=-0.692717;RPBZ=2.30534;MQBZ=-1.23359;MQSBZ=-0.643921;BQBZ=0.70886;SCBZ=-1.10007;MQ0F=0;AC=1;AN=2;DP4=13,22,4,19;MQ=59",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "seq_region_name": "21",
+          "end": 13020198,
+          "id": "rs12481833",
+          "allele_string": "C/G/T",
+          "frequencies": {
+            "T": {
+              "gnomadg_fin": 0.4559,
+              "gnomadg_nfe": 0.4862,
+              "eas": 0.5079,
+              "gnomadg_mid": 0.5035,
+              "eur": 0.4374,
+              "gnomadg_amr": 0.5084,
+              "afr": 0.6331,
+              "gnomadg_ami": 0.4584,
+              "af": 0.5202,
+              "gnomadg_afr": 0.5982,
+              "gnomadg_sas": 0.5125,
+              "amr": 0.4769,
+              "sas": 0.4959,
+              "gnomadg_eas": 0.5266,
+              "gnomadg_asj": 0.5072,
+              "gnomadg_remaining": 0.5145,
+              "gnomadg": 0.5218
+            }
+          },
+          "start": 13020198,
+          "strand": 1
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13020198,
+      "seq_region_name": "chr21",
+      "allele_string": "C/T",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 3506,
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565"
+        }
+      ]
+    },
+    {
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "G": {
+              "gnomadg_mid": 0.5342,
+              "eas": 0.4454,
+              "gnomadg_fin": 0.4983,
+              "gnomadg_nfe": 0.5048,
+              "af": 0.474,
+              "gnomadg_ami": 0.5089,
+              "gnomadg_amr": 0.5159,
+              "afr": 0.6036,
+              "eur": 0.3787,
+              "gnomadg_asj": 0.5139,
+              "gnomadg_eas": 0.5265,
+              "gnomadg_sas": 0.5129,
+              "amr": 0.4337,
+              "gnomadg_afr": 0.6165,
+              "sas": 0.455,
+              "gnomadg": 0.5378,
+              "gnomadg_remaining": 0.5291
+            }
+          },
+          "strand": 1,
+          "start": 13020240,
+          "allele_string": "A/C/G",
+          "seq_region_name": "21",
+          "id": "rs60844204",
+          "end": 13020240
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13020240,
+      "start": 13020240,
+      "input": "chr21 13020240 . A G 209.819 PASS DP=69;VDB=0.145867;SGB=-0.690438;RPBZ=2.40082;MQBZ=-2.04939;MQSBZ=1.96299;BQBZ=0.306888;SCBZ=0.0624734;MQ0F=0;AC=1;AN=2;DP4=14,21,4,13;MQ=59",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 3548,
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "G",
+          "biotype": "lncRNA"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "A/G"
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "distance": 3628,
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "G/A",
+      "colocated_variants": [
+        {
+          "end": 13020320,
+          "id": "rs57889301",
+          "seq_region_name": "21",
+          "allele_string": "G/A/C/T",
+          "start": 13020320,
+          "strand": 1,
+          "frequencies": {
+            "A": {
+              "gnomadg_asj": 0.5136,
+              "gnomadg_mid": 0.534,
+              "gnomadg_eas": 0.5273,
+              "gnomadg_nfe": 0.5049,
+              "gnomadg_fin": 0.5002,
+              "gnomadg_afr": 0.604,
+              "gnomadg_sas": 0.5128,
+              "gnomadg": 0.5346,
+              "gnomadg_ami": 0.5089,
+              "gnomadg_amr": 0.516,
+              "gnomadg_remaining": 0.5268
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "end": 13020320,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "start": 13020320,
+      "input": "chr21 13020320 . G A 193.335 PASS DP=61;VDB=0.139941;SGB=-0.683931;RPBZ=1.12258;MQBZ=-3.7377;MQSBZ=0.599738;BQBZ=-0.737671;SCBZ=-1.12801;MQ0F=0;AC=1;AN=2;DP4=16,17,6,7;MQ=57"
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "C",
+          "biotype": "lncRNA",
+          "strand": -1,
+          "distance": 3727,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "T/C",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "C": {
+              "gnomadg_mid": 0.5385,
+              "eas": 0.1518,
+              "gnomadg_fin": 0.4911,
+              "gnomadg_nfe": 0.5062,
+              "af": 0.1176,
+              "gnomadg_ami": 0.5097,
+              "afr": 0.1278,
+              "gnomadg_amr": 0.5189,
+              "eur": 0.0557,
+              "gnomadg_asj": 0.5177,
+              "gnomadg_eas": 0.5699,
+              "sas": 0.1472,
+              "gnomadg_sas": 0.5438,
+              "amr": 0.0965,
+              "gnomadg_afr": 0.6238,
+              "gnomadg": 0.544,
+              "gnomadg_remaining": 0.5355
+            }
+          },
+          "strand": 1,
+          "start": 13020419,
+          "seq_region_name": "21",
+          "end": 13020419,
+          "id": "rs142570921",
+          "allele_string": "T/C"
+        }
+      ],
+      "strand": 1,
+      "end": 13020419,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "start": 13020419,
+      "input": "chr21 13020419 . T C 36.4215 PASS DP=53;VDB=0.0163937;SGB=-0.616816;RPBZ=-0.949046;MQBZ=-5.14242;MQSBZ=0.922067;BQBZ=-2.31369;SCBZ=1.81549;MQ0F=0;AC=1;AN=2;DP4=17,11,4,2;MQ=56"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 3728,
+          "strand": -1,
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "G/A",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "end": 13020420,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "A": {
+              "gnomadg_remaining": 0.37,
+              "gnomadg": 0.3629,
+              "gnomadg_eas": 0.4898,
+              "amr": 0.0965,
+              "gnomadg_sas": 0.451,
+              "gnomadg_afr": 0.3062,
+              "sas": 0.1472,
+              "gnomadg_asj": 0.4165,
+              "gnomadg_amr": 0.4217,
+              "afr": 0.1278,
+              "eur": 0.0557,
+              "af": 0.1176,
+              "gnomadg_ami": 0.3425,
+              "gnomadg_nfe": 0.3703,
+              "gnomadg_fin": 0.3072,
+              "gnomadg_mid": 0.4057,
+              "eas": 0.1518
+            }
+          },
+          "strand": 1,
+          "start": 13020420,
+          "allele_string": "G/A/C/T",
+          "seq_region_name": "21",
+          "id": "rs71209559",
+          "end": 13020420
+        }
+      ],
+      "input": "chr21 13020420 . G A 35.507 PASS DP=53;VDB=0.0663189;SGB=-0.616816;RPBZ=-0.193281;MQBZ=-4.02864;MQSBZ=1.94313;BQBZ=-1.72763;SCBZ=1.1786;MQ0F=0;AC=1;AN=2;DP4=13,13,4,2;MQ=55",
+      "start": 13020420
+    },
+    {
+      "start": 13020442,
+      "input": "chr21 13020442 . G A 49.0207 PASS DP=48;VDB=0.00873499;SGB=-0.616816;RPBZ=0.100071;MQBZ=-4.49795;MQSBZ=1.32467;BQBZ=-0.556547;SCBZ=1.70082;MQ0F=0;AC=1;AN=2;DP4=10,15,4,2;MQ=56",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "id": "rs57752579",
+          "end": 13020442,
+          "seq_region_name": "21",
+          "allele_string": "G/A/C/T",
+          "strand": 1,
+          "start": 13020442,
+          "frequencies": {
+            "A": {
+              "gnomadg_mid": 0.5333,
+              "eas": 0.2103,
+              "gnomadg_fin": 0.4892,
+              "gnomadg_nfe": 0.5033,
+              "af": 0.2602,
+              "gnomadg_ami": 0.5025,
+              "afr": 0.4357,
+              "gnomadg_amr": 0.5152,
+              "eur": 0.171,
+              "gnomadg_asj": 0.514,
+              "gnomadg_eas": 0.5262,
+              "sas": 0.228,
+              "gnomadg_afr": 0.6012,
+              "gnomadg_sas": 0.5117,
+              "amr": 0.1729,
+              "gnomadg": 0.5335,
+              "gnomadg_remaining": 0.5281
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "end": 13020442,
+      "most_severe_consequence": "upstream_gene_variant",
+      "seq_region_name": "chr21",
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "strand": -1,
+          "distance": 3750,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": ".",
+      "end": 13020948,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "start": 13020948,
+          "strand": 1,
+          "frequencies": {
+            "T": {
+              "gnomadg_amr": 0.5158,
+              "gnomadg_remaining": 0.5295,
+              "gnomadg": 0.5348,
+              "gnomadg_ami": 0.5084,
+              "gnomadg_eas": 0.5269,
+              "gnomadg_nfe": 0.5044,
+              "gnomadg_fin": 0.4939,
+              "gnomadg_afr": 0.6039,
+              "gnomadg_sas": 0.5121,
+              "gnomadg_mid": 0.5352,
+              "gnomadg_asj": 0.5138
+            }
+          },
+          "allele_string": "C/T",
+          "id": "rs461650",
+          "end": 13020948,
+          "seq_region_name": "21"
+        }
+      ],
+      "input": "chr21 13020948 . C T 221.675 PASS DP=108;VDB=0.525682;SGB=-0.693054;RPBZ=-1.23661;MQBZ=0;MQSBZ=0;BQBZ=-1.05697;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=26,34,13,15;MQ=60",
+      "start": 13020948,
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1,
+          "distance": 4256
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/T",
+      "seq_region_name": "chr21"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 4315,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "A/T",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13021007,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg_ami": 0.5096,
+              "af": 0.4022,
+              "eur": 0.1938,
+              "gnomadg_amr": 0.5212,
+              "afr": 0.7352,
+              "eas": 0.3948,
+              "gnomadg_mid": 0.542,
+              "gnomadg_fin": 0.467,
+              "gnomadg_nfe": 0.4978,
+              "gnomadg": 0.597,
+              "gnomadg_remaining": 0.5492,
+              "gnomadg_asj": 0.5111,
+              "gnomadg_afr": 0.7916,
+              "gnomadg_sas": 0.5457,
+              "amr": 0.2104,
+              "sas": 0.3098,
+              "gnomadg_eas": 0.5708
+            }
+          },
+          "strand": 1,
+          "start": 13021007,
+          "seq_region_name": "21",
+          "id": "rs8175164",
+          "end": 13021007,
+          "allele_string": "A/C/T"
+        }
+      ],
+      "input": "chr21 13021007 . A T 221.905 PASS DP=109;VDB=0.159812;SGB=-0.693097;RPBZ=-0.84527;MQBZ=0;MQSBZ=0;BQBZ=0.540083;SCBZ=0.460316;MQ0F=0;AC=1;AN=2;DP4=27,31,18,12;MQ=60",
+      "start": 13021007
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1,
+          "distance": 4320,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "A/T",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13021012,
+          "frequencies": {
+            "T": {
+              "gnomadg_nfe": 0.4944,
+              "gnomadg_fin": 0.4677,
+              "gnomadg_eas": 0.5623,
+              "gnomadg_sas": 0.5216,
+              "gnomadg_afr": 0.6146,
+              "gnomadg_mid": 0.5282,
+              "gnomadg_asj": 0.5098,
+              "gnomadg_amr": 0.5092,
+              "gnomadg_remaining": 0.5196,
+              "gnomadg": 0.5353,
+              "gnomadg_ami": 0.5095
+            }
+          },
+          "allele_string": "A/T",
+          "id": "rs76451638",
+          "end": 13021012,
+          "seq_region_name": "21"
+        }
+      ],
+      "id": ".",
+      "end": 13021012,
+      "most_severe_consequence": "upstream_gene_variant",
+      "start": 13021012,
+      "input": "chr21 13021012 . A T 221.968 PASS DP=104;VDB=0.155872;SGB=-0.693097;RPBZ=-0.815652;MQBZ=0;MQSBZ=0;BQBZ=-0.128962;SCBZ=0.433821;MQ0F=0;AC=1;AN=2;DP4=24,32,18,12;MQ=60"
+    },
+    {
+      "allele_string": "T/A",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 4376,
+          "variant_allele": "A",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13021068 . T A 222.316 PASS DP=106;VDB=0.49052;SGB=-0.693139;RPBZ=-0.477919;MQBZ=0;MQSBZ=0;BQBZ=-0.636051;SCBZ=1.14261;MQ0F=0;AC=1;AN=2;DP4=21,26,24,12;MQ=60",
+      "start": 13021068,
+      "end": 13021068,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "start": 13021068,
+          "strand": 1,
+          "frequencies": {
+            "A": {
+              "gnomadg_remaining": 0.5279,
+              "gnomadg_amr": 0.5161,
+              "gnomadg_ami": 0.5089,
+              "gnomadg": 0.5345,
+              "gnomadg_sas": 0.5128,
+              "gnomadg_afr": 0.6038,
+              "gnomadg_fin": 0.4999,
+              "gnomadg_nfe": 0.5049,
+              "gnomadg_eas": 0.5265,
+              "gnomadg_asj": 0.5139,
+              "gnomadg_mid": 0.5345
+            }
+          },
+          "end": 13021068,
+          "id": "rs457237",
+          "seq_region_name": "21",
+          "allele_string": "T/A/G"
+        }
+      ],
+      "strand": 1
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "G",
+          "biotype": "lncRNA",
+          "distance": 4380,
+          "strand": -1
+        }
+      ],
+      "start": 13021072,
+      "input": "chr21 13021072 . T G 222.279 PASS DP=108;VDB=0.490519;SGB=-0.693139;RPBZ=0.135708;MQBZ=0;MQSBZ=0;BQBZ=-0.412756;SCBZ=1.17851;MQ0F=0;AC=1;AN=2;DP4=19,31,24,12;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "id": "rs457238",
+          "end": 13021072,
+          "seq_region_name": "21",
+          "allele_string": "T/G",
+          "strand": 1,
+          "start": 13021072,
+          "frequencies": {
+            "G": {
+              "gnomadg_mid": 0.5374,
+              "gnomadg_asj": 0.5174,
+              "gnomadg_afr": 0.6171,
+              "gnomadg_sas": 0.5276,
+              "gnomadg_nfe": 0.5061,
+              "gnomadg_fin": 0.5015,
+              "gnomadg_eas": 0.5657,
+              "gnomadg_ami": 0.5088,
+              "gnomadg": 0.5409,
+              "gnomadg_remaining": 0.5324,
+              "gnomadg_amr": 0.5179
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13021072
+    },
+    {
+      "input": "chr21 13021129 . C A 222.02 PASS DP=106;VDB=0.327019;SGB=-0.693054;RPBZ=-0.68764;MQBZ=0;MQSBZ=0;BQBZ=-0.670226;SCBZ=0.399431;MQ0F=0;AC=1;AN=2;DP4=22,28,19,9;MQ=60",
+      "start": 13021129,
+      "id": ".",
+      "end": 13021129,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "C/A/G",
+          "id": "rs58301023",
+          "end": 13021129,
+          "seq_region_name": "21",
+          "strand": 1,
+          "start": 13021129,
+          "frequencies": {
+            "A": {
+              "gnomadg_asj": 0.5184,
+              "gnomadg_mid": 0.5374,
+              "gnomadg_fin": 0.5031,
+              "gnomadg_nfe": 0.5072,
+              "gnomadg_eas": 0.5713,
+              "gnomadg_afr": 0.6262,
+              "gnomadg_sas": 0.5447,
+              "gnomadg": 0.5449,
+              "gnomadg_ami": 0.5099,
+              "gnomadg_amr": 0.5202,
+              "gnomadg_remaining": 0.5351
+            }
+          }
+        }
+      ],
+      "allele_string": "C/A",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "distance": 4437,
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "biotype": "lncRNA",
+          "variant_allele": "-",
+          "distance": 4453,
+          "strand": -1
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "ATA/-",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "AATA/A/AATAATA",
+          "id": "rs140923358",
+          "end": 13021147,
+          "seq_region_name": "21",
+          "start": 13021144,
+          "strand": 1,
+          "frequencies": {
+            "-": {
+              "gnomadg_asj": 0.5173,
+              "gnomadg_eas": 0.5652,
+              "sas": 0.4131,
+              "gnomadg_sas": 0.5272,
+              "gnomadg_afr": 0.617,
+              "amr": 0.3732,
+              "gnomadg": 0.5408,
+              "gnomadg_remaining": 0.5318,
+              "gnomadg_mid": 0.5377,
+              "eas": 0.4613,
+              "gnomadg_fin": 0.5031,
+              "gnomadg_nfe": 0.5062,
+              "af": 0.4479,
+              "gnomadg_ami": 0.5012,
+              "afr": 0.5658,
+              "gnomadg_amr": 0.5177,
+              "eur": 0.3648
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13021147,
+      "start": 13021145,
+      "input": "chr21 13021143 . AAATA AA 222.204 PASS INDEL;IDV=36;IMF=0.356436;DP=101;VDB=0.0434102;SGB=-0.69312;RPBZ=-1.33327;MQBZ=0;MQSBZ=0;BQBZ=-0.670226;SCBZ=1.64731;MQ0F=0;AC=1;AN=2;DP4=25,28,18,14;MQ=60"
+    },
+    {
+      "input": "chr21 13021187 . A G 222.14 PASS DP=106;VDB=0.387474;SGB=-0.69312;RPBZ=0;MQBZ=0;MQSBZ=0;BQBZ=-0.859222;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=23,27,17,15;MQ=60",
+      "start": 13021187,
+      "id": ".",
+      "end": 13021187,
+      "most_severe_consequence": "upstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "A/C/G",
+          "end": 13021187,
+          "id": "rs28505767",
+          "seq_region_name": "21",
+          "strand": 1,
+          "start": 13021187,
+          "frequencies": {
+            "G": {
+              "gnomadg_remaining": 0.512,
+              "gnomadg_amr": 0.5081,
+              "gnomadg_ami": 0.4517,
+              "gnomadg": 0.5217,
+              "gnomadg_sas": 0.5114,
+              "gnomadg_afr": 0.5979,
+              "gnomadg_eas": 0.5267,
+              "gnomadg_nfe": 0.4841,
+              "gnomadg_fin": 0.4507,
+              "gnomadg_mid": 0.5109,
+              "gnomadg_asj": 0.5071
+            }
+          }
+        }
+      ],
+      "allele_string": "A/G",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "distance": 4495,
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38"
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 4499,
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "C",
+          "biotype": "lncRNA"
+        }
+      ],
+      "start": 13021191,
+      "input": "chr21 13021191 . T C 222.145 PASS DP=105;VDB=0.291105;SGB=-0.69311;RPBZ=-0.383926;MQBZ=0;MQSBZ=0;BQBZ=-0.134112;SCBZ=-0.787401;MQ0F=0;AC=1;AN=2;DP4=24,26,15,16;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "end": 13021191,
+          "id": "rs28685051",
+          "seq_region_name": "21",
+          "allele_string": "T/A/C",
+          "strand": 1,
+          "start": 13021191,
+          "frequencies": {
+            "C": {
+              "gnomadg_remaining": 0.5126,
+              "gnomadg_amr": 0.508,
+              "gnomadg_ami": 0.451,
+              "gnomadg": 0.5218,
+              "gnomadg_sas": 0.5114,
+              "gnomadg_afr": 0.5979,
+              "gnomadg_fin": 0.4498,
+              "gnomadg_nfe": 0.4838,
+              "gnomadg_eas": 0.5268,
+              "gnomadg_asj": 0.5072,
+              "gnomadg_mid": 0.5109
+            }
+          }
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13021191
+    },
+    {
+      "end": 13021266,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "G": {
+              "gnomadg_amr": 0.5048,
+              "gnomadg_remaining": 0.5129,
+              "gnomadg": 0.5321,
+              "gnomadg_ami": 0.4982,
+              "gnomadg_eas": 0.5624,
+              "gnomadg_nfe": 0.4845,
+              "gnomadg_fin": 0.4658,
+              "gnomadg_sas": 0.5187,
+              "gnomadg_afr": 0.6109,
+              "gnomadg_asj": 0.5043,
+              "gnomadg_mid": 0.5347
+            }
+          },
+          "strand": 1,
+          "start": 13021266,
+          "seq_region_name": "21",
+          "end": 13021266,
+          "id": "rs2821577",
+          "allele_string": "C/G/T"
+        }
+      ],
+      "strand": 1,
+      "input": "chr21 13021266 . C G 222.148 PASS DP=101;VDB=0.48566;SGB=-0.693097;RPBZ=-0.0684869;MQBZ=0;MQSBZ=0;BQBZ=0.683592;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=25,26,12,18;MQ=60",
+      "start": 13021266,
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 4574,
+          "strand": -1,
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "variant_allele": "G",
+          "biotype": "lncRNA"
+        },
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 4934,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/G",
+      "seq_region_name": "chr21"
+    },
+    {
+      "allele_string": "T/G",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "distance": 4653,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        },
+        {
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "variant_allele": "G",
+          "biotype": "lncRNA",
+          "strand": -1,
+          "distance": 4855,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ]
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13021345 . T G 222.081 PASS DP=103;VDB=0.238458;SGB=-0.693132;RPBZ=0.455016;MQBZ=0;MQSBZ=0;BQBZ=-2.73066;SCBZ=-0.808608;MQ0F=0;AC=1;AN=2;DP4=28,24,15,19;MQ=60",
+      "start": 13021345,
+      "id": ".",
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13021345,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "T/A/C/G",
+          "id": "rs4107573",
+          "end": 13021345,
+          "seq_region_name": "21",
+          "strand": 1,
+          "start": 13021345,
+          "frequencies": {
+            "G": {
+              "gnomadg_sas": 0.4755,
+              "gnomadg_afr": 0.5879,
+              "gnomadg_nfe": 0.4671,
+              "gnomadg_eas": 0.5086,
+              "gnomadg_fin": 0.4457,
+              "gnomadg_asj": 0.4933,
+              "gnomadg_mid": 0.5208,
+              "gnomadg_remaining": 0.4953,
+              "gnomadg_amr": 0.4924,
+              "gnomadg_ami": 0.4802,
+              "gnomadg": 0.5127
+            }
+          }
+        }
+      ]
+    },
+    {
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1,
+          "distance": 4742
+        },
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "variant_allele": "T",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886",
+          "distance": 4766,
+          "strand": -1
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "C/T",
+      "seq_region_name": "chr21",
+      "end": 13021434,
+      "most_severe_consequence": "upstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "allele_string": "C/A/G/T",
+          "end": 13021434,
+          "id": "rs4107571",
+          "seq_region_name": "21",
+          "start": 13021434,
+          "strand": 1,
+          "frequencies": {
+            "T": {
+              "gnomadg_asj": 0.5179,
+              "gnomadg_mid": 0.5377,
+              "gnomadg_nfe": 0.5057,
+              "gnomadg_eas": 0.5672,
+              "gnomadg_fin": 0.4978,
+              "gnomadg_sas": 0.5281,
+              "gnomadg_afr": 0.6169,
+              "gnomadg": 0.5413,
+              "gnomadg_ami": 0.5068,
+              "gnomadg_amr": 0.518,
+              "gnomadg_remaining": 0.532
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "input": "chr21 13021434 . C T 222.251 PASS DP=111;VDB=0.356023;SGB=-0.693145;RPBZ=-0.260073;MQBZ=0;MQSBZ=0;BQBZ=-1.62047;SCBZ=1.15109;MQ0F=0;AC=1;AN=2;DP4=30,23,19,21;MQ=60",
+      "start": 13021434
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "transcript_id": "ENST00000457565",
+          "gene_id": "ENSG00000229306",
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "distance": 4773,
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ]
+        },
+        {
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886",
+          "distance": 4735,
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ]
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "G/A",
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13021465,
+          "frequencies": {
+            "A": {
+              "gnomadg_mid": 0.5347,
+              "gnomadg_asj": 0.514,
+              "gnomadg_sas": 0.5134,
+              "gnomadg_afr": 0.6042,
+              "gnomadg_fin": 0.4988,
+              "gnomadg_nfe": 0.5049,
+              "gnomadg_eas": 0.5276,
+              "gnomadg_ami": 0.5078,
+              "gnomadg": 0.535,
+              "gnomadg_remaining": 0.5287,
+              "gnomadg_amr": 0.5165
+            }
+          },
+          "id": "rs3865597",
+          "end": 13021465,
+          "seq_region_name": "21",
+          "allele_string": "G/A"
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13021465,
+      "id": ".",
+      "start": 13021465,
+      "input": "chr21 13021465 . G A 222.178 PASS DP=119;VDB=0.422772;SGB=-0.693145;RPBZ=0.00361529;MQBZ=0;MQSBZ=0;BQBZ=-1.74151;SCBZ=1.20416;MQ0F=0;AC=1;AN=2;DP4=32,26,21,19;MQ=60"
+    },
+    {
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "T": {
+              "gnomadg_afr": 0.604,
+              "gnomadg_sas": 0.5124,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_fin": 0.5004,
+              "gnomadg_eas": 0.5266,
+              "gnomadg_mid": 0.5347,
+              "gnomadg_asj": 0.5139,
+              "gnomadg_remaining": 0.5272,
+              "gnomadg_amr": 0.5159,
+              "gnomadg_ami": 0.5077,
+              "gnomadg": 0.5346
+            }
+          },
+          "strand": 1,
+          "start": 13021607,
+          "seq_region_name": "21",
+          "end": 13021607,
+          "id": "rs375799",
+          "allele_string": "C/A/T"
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "upstream_gene_variant",
+      "end": 13021607,
+      "id": ".",
+      "start": 13021607,
+      "input": "chr21 13021607 . C T 222.299 PASS DP=124;VDB=0.0326308;SGB=-0.693145;RPBZ=-0.251899;MQBZ=0;MQSBZ=0;BQBZ=-0.987205;SCBZ=0.224531;MQ0F=0;AC=1;AN=2;DP4=26,29,26,15;MQ=60",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "strand": -1,
+          "distance": 4915
+        },
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 4593,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "T",
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "C/T"
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "upstream_gene_variant"
+          ],
+          "gene_id": "ENSG00000229306",
+          "transcript_id": "ENST00000457565",
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "strand": -1,
+          "distance": 4960
+        },
+        {
+          "strand": -1,
+          "distance": 4548,
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "start": 13021652,
+      "input": "chr21 13021652 . T G 222.293 PASS DP=132;VDB=0.790501;SGB=-0.693147;RPBZ=1.04856;MQBZ=0;MQSBZ=0;BQBZ=-1.27265;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=32,31,28,19;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13021652,
+          "frequencies": {
+            "G": {
+              "gnomadg_fin": 0.5016,
+              "gnomadg_nfe": 0.5049,
+              "gnomadg_eas": 0.526,
+              "gnomadg_sas": 0.5125,
+              "gnomadg_afr": 0.6038,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_mid": 0.534,
+              "gnomadg_amr": 0.5157,
+              "gnomadg_remaining": 0.5275,
+              "gnomadg": 0.5345,
+              "gnomadg_ami": 0.5088
+            }
+          },
+          "allele_string": "T/A/G",
+          "end": 13021652,
+          "id": "rs376526",
+          "seq_region_name": "21"
+        }
+      ],
+      "id": ".",
+      "end": 13021652,
+      "most_severe_consequence": "upstream_gene_variant"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 4489,
+          "strand": -1,
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886",
+          "variant_allele": "C",
+          "biotype": "lncRNA"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/C",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "end": 13021711,
+      "most_severe_consequence": "downstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "T/A/C/G",
+          "seq_region_name": "21",
+          "id": "rs376832",
+          "end": 13021711,
+          "frequencies": {
+            "C": {
+              "gnomadg_nfe": 0.5059,
+              "gnomadg_eas": 0.5644,
+              "gnomadg_fin": 0.499,
+              "gnomadg_sas": 0.528,
+              "gnomadg_afr": 0.618,
+              "gnomadg_asj": 0.5177,
+              "gnomadg_mid": 0.5345,
+              "gnomadg_amr": 0.5184,
+              "gnomadg_remaining": 0.5326,
+              "gnomadg": 0.5415,
+              "gnomadg_ami": 0.5079
+            }
+          },
+          "strand": 1,
+          "start": 13021711
+        }
+      ],
+      "input": "chr21 13021711 . T C 222.358 PASS DP=133;VDB=0.979115;SGB=-0.693147;RPBZ=-0.475394;MQBZ=0;MQSBZ=0;BQBZ=-0.146857;SCBZ=1.08309;MQ0F=0;AC=1;AN=2;DP4=31,30,28,24;MQ=60",
+      "start": 13021711
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 4394,
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "variant_allele": "C",
+          "biotype": "lncRNA"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "A/C",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13021806,
+          "frequencies": {
+            "C": {
+              "gnomadg_asj": 0.4381,
+              "gnomadg_mid": 0.4885,
+              "gnomadg_fin": 0.3531,
+              "gnomadg_nfe": 0.3989,
+              "gnomadg_eas": 0.4761,
+              "gnomadg_afr": 0.5591,
+              "gnomadg_sas": 0.4348,
+              "gnomadg": 0.465,
+              "gnomadg_ami": 0.4189,
+              "gnomadg_amr": 0.448,
+              "gnomadg_remaining": 0.4525
+            }
+          },
+          "end": 13021806,
+          "id": "rs461410",
+          "seq_region_name": "21",
+          "allele_string": "A/C/T"
+        }
+      ],
+      "id": ".",
+      "end": 13021806,
+      "most_severe_consequence": "downstream_gene_variant",
+      "start": 13021806,
+      "input": "chr21 13021806 . A C 222.164 PASS DP=129;VDB=0.126414;SGB=-0.693145;RPBZ=0.0477926;MQBZ=0;MQSBZ=0;BQBZ=-1.42466;SCBZ=-0.244843;MQ0F=0;AC=1;AN=2;DP4=25,36,21,20;MQ=60"
+    },
+    {
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 4318,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "-",
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "AACAAACAAA/-",
+      "seq_region_name": "chr21",
+      "id": ".",
+      "most_severe_consequence": "downstream_gene_variant",
+      "end": 13021882,
+      "strand": 1,
+      "input": "chr21 13021859 . aaaaaacaaacaaaaacaaacaaa aaaaaacaaacaaa 222.39 PASS INDEL;IDV=48;IMF=0.366412;DP=131;VDB=0.486462;SGB=-0.693147;RPBZ=-2.83585;MQBZ=0;MQSBZ=0;BQBZ=-1.39904;SCBZ=-1.72682;MQ0F=0;AC=1;AN=2;DP4=28,38,25,23;MQ=60",
+      "start": 13021873
+    },
+    {
+      "start": 13022004,
+      "input": "chr21 13022004 . A C 222.403 PASS DP=130;VDB=0.555724;SGB=-0.693147;RPBZ=-1.80843;MQBZ=0;MQSBZ=0;BQBZ=-0.582448;SCBZ=0.592777;MQ0F=0;AC=1;AN=2;DP4=29,29,28,28;MQ=60",
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13022004,
+          "frequencies": {
+            "C": {
+              "sas": 0.3333,
+              "gnomadg_sas": 0.5273,
+              "amr": 0.2565,
+              "gnomadg_afr": 0.6179,
+              "gnomadg_eas": 0.5664,
+              "gnomadg_asj": 0.5164,
+              "gnomadg_remaining": 0.5319,
+              "gnomadg": 0.541,
+              "gnomadg_nfe": 0.5051,
+              "gnomadg_fin": 0.4979,
+              "eas": 0.4593,
+              "gnomadg_mid": 0.5385,
+              "eur": 0.2714,
+              "afr": 0.4909,
+              "gnomadg_amr": 0.5178,
+              "gnomadg_ami": 0.5091,
+              "af": 0.3772
+            }
+          },
+          "end": 13022004,
+          "id": "rs450541",
+          "seq_region_name": "21",
+          "allele_string": "A/C/T"
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "downstream_gene_variant",
+      "end": 13022004,
+      "id": ".",
+      "seq_region_name": "chr21",
+      "allele_string": "A/C",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886",
+          "variant_allele": "C",
+          "biotype": "lncRNA",
+          "distance": 4196,
+          "strand": -1
+        }
+      ]
+    },
+    {
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 4168,
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "biotype": "lncRNA",
+          "variant_allele": "G"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "A/G",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "start": 13022032,
+          "strand": 1,
+          "frequencies": {
+            "G": {
+              "gnomadg_remaining": 0.08557,
+              "gnomadg_amr": 0.06885,
+              "gnomadg_ami": 0.04707,
+              "gnomadg": 0.07807,
+              "gnomadg_sas": 0.06452,
+              "gnomadg_afr": 0.1039,
+              "gnomadg_eas": 0.009048,
+              "gnomadg_nfe": 0.07338,
+              "gnomadg_fin": 0.07062,
+              "gnomadg_mid": 0.09921,
+              "gnomadg_asj": 0.05961
+            }
+          },
+          "allele_string": "A/G",
+          "id": "rs10432905",
+          "end": 13022032,
+          "seq_region_name": "21"
+        }
+      ],
+      "id": ".",
+      "end": 13022032,
+      "most_severe_consequence": "downstream_gene_variant",
+      "start": 13022032,
+      "input": "chr21 13022032 . A G 221.531 PASS DP=136;VDB=0.262197;SGB=-0.693132;RPBZ=-1.24436;MQBZ=0;MQSBZ=0;BQBZ=-0.430654;SCBZ=-0.920256;MQ0F=0;AC=1;AN=2;DP4=43,38,19,15;MQ=60"
+    },
+    {
+      "start": 13022165,
+      "input": "chr21 13022165 . G A 222.369 PASS DP=143;VDB=0.660233;SGB=-0.693147;RPBZ=-0.241525;MQBZ=0;MQSBZ=0;BQBZ=0.0234541;SCBZ=0.383626;MQ0F=0;AC=1;AN=2;DP4=27,25,39,25;MQ=60",
+      "colocated_variants": [
+        {
+          "end": 13022165,
+          "id": "rs438218",
+          "seq_region_name": "21",
+          "allele_string": "G/A",
+          "strand": 1,
+          "start": 13022165,
+          "frequencies": {
+            "A": {
+              "gnomadg_afr": 0.604,
+              "gnomadg_sas": 0.5127,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_eas": 0.5266,
+              "gnomadg_fin": 0.5016,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_mid": 0.534,
+              "gnomadg_remaining": 0.5275,
+              "gnomadg_amr": 0.5158,
+              "gnomadg_ami": 0.5088,
+              "gnomadg": 0.5345
+            }
+          }
+        }
+      ],
+      "strand": 1,
+      "end": 13022165,
+      "most_severe_consequence": "downstream_gene_variant",
+      "id": ".",
+      "seq_region_name": "chr21",
+      "allele_string": "G/A",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 4035,
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014"
+        }
+      ]
+    },
+    {
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "A": {
+              "gnomadg_asj": 0.5136,
+              "gnomadg_mid": 0.5342,
+              "gnomadg_nfe": 0.5049,
+              "gnomadg_fin": 0.5009,
+              "gnomadg_eas": 0.5085,
+              "gnomadg_sas": 0.512,
+              "gnomadg_afr": 0.6032,
+              "gnomadg": 0.5335,
+              "gnomadg_ami": 0.5088,
+              "gnomadg_amr": 0.5122,
+              "gnomadg_remaining": 0.5274
+            }
+          },
+          "start": 13022220,
+          "strand": 1,
+          "allele_string": "T/A/C",
+          "seq_region_name": "21",
+          "id": "rs522433",
+          "end": 13022220
+        }
+      ],
+      "id": ".",
+      "most_severe_consequence": "downstream_gene_variant",
+      "end": 13022220,
+      "start": 13022220,
+      "input": "chr21 13022220 . T A 222.395 PASS DP=157;VDB=0.94437;SGB=-0.693147;RPBZ=-0.816688;MQBZ=0;MQSBZ=0;BQBZ=0.163683;SCBZ=-1.48117;MQ0F=0;AC=1;AN=2;DP4=27,30,38,24;MQ=60",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 3980,
+          "strand": -1,
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886"
+        }
+      ],
+      "seq_region_name": "chr21",
+      "allele_string": "T/A"
+    },
+    {
+      "allele_string": "T/G",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 3884,
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13022316 . T G 222.377 PASS DP=151;VDB=0.14601;SGB=-0.693147;RPBZ=0.599816;MQBZ=0;MQSBZ=0;BQBZ=1.37778;SCBZ=-0.696798;MQ0F=0;AC=1;AN=2;DP4=31,24,37,27;MQ=60",
+      "start": 13022316,
+      "id": ".",
+      "most_severe_consequence": "downstream_gene_variant",
+      "end": 13022316,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "allele_string": "T/G",
+          "seq_region_name": "21",
+          "end": 13022316,
+          "id": "rs4452241",
+          "frequencies": {
+            "G": {
+              "gnomadg": 0.5344,
+              "gnomadg_ami": 0.5077,
+              "gnomadg_amr": 0.5158,
+              "gnomadg_remaining": 0.5274,
+              "gnomadg_mid": 0.534,
+              "gnomadg_asj": 0.5138,
+              "gnomadg_eas": 0.5266,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_fin": 0.5014,
+              "gnomadg_afr": 0.6037,
+              "gnomadg_sas": 0.5125
+            }
+          },
+          "strand": 1,
+          "start": 13022316
+        }
+      ]
+    },
+    {
+      "start": 13022367,
+      "input": "chr21 13022367 . T G 222.399 PASS DP=161;VDB=0.542835;SGB=-0.693147;RPBZ=2.27904;MQBZ=0;MQSBZ=0;BQBZ=-0.747036;SCBZ=-0.686763;MQ0F=0;AC=1;AN=2;DP4=33,25,33,33;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13022367,
+          "frequencies": {
+            "G": {
+              "gnomadg": 0.5086,
+              "gnomadg_remaining": 0.5065,
+              "gnomadg_asj": 0.5057,
+              "gnomadg_eas": 0.5215,
+              "sas": 0.5061,
+              "amr": 0.4899,
+              "gnomadg_sas": 0.5107,
+              "gnomadg_afr": 0.5652,
+              "af": 0.5186,
+              "gnomadg_ami": 0.4574,
+              "afr": 0.5893,
+              "gnomadg_amr": 0.5039,
+              "eur": 0.4493,
+              "gnomadg_mid": 0.5071,
+              "eas": 0.5268,
+              "gnomadg_nfe": 0.4822,
+              "gnomadg_fin": 0.4488
+            }
+          },
+          "allele_string": "T/A/C/G",
+          "end": 13022367,
+          "id": "rs9305874",
+          "seq_region_name": "21"
+        }
+      ],
+      "id": ".",
+      "end": 13022367,
+      "most_severe_consequence": "downstream_gene_variant",
+      "seq_region_name": "chr21",
+      "allele_string": "T/G",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "variant_allele": "G",
+          "biotype": "lncRNA",
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886",
+          "distance": 3833,
+          "strand": -1,
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": ".",
+      "most_severe_consequence": "downstream_gene_variant",
+      "end": 13022401,
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "C": {
+              "gnomadg_asj": 0.5173,
+              "gnomadg_eas": 0.5655,
+              "sas": 0.5307,
+              "gnomadg_sas": 0.5274,
+              "gnomadg_afr": 0.6178,
+              "amr": 0.513,
+              "gnomadg": 0.541,
+              "gnomadg_remaining": 0.5321,
+              "gnomadg_mid": 0.5306,
+              "eas": 0.5754,
+              "gnomadg_nfe": 0.5062,
+              "gnomadg_fin": 0.5031,
+              "af": 0.5631,
+              "gnomadg_ami": 0.5088,
+              "afr": 0.6513,
+              "gnomadg_amr": 0.518,
+              "eur": 0.501
+            }
+          },
+          "start": 13022401,
+          "strand": 1,
+          "allele_string": "T/C/G",
+          "seq_region_name": "21",
+          "id": "rs4286351",
+          "end": 13022401
+        }
+      ],
+      "input": "chr21 13022401 . T C 222.405 PASS DP=171;VDB=0.82409;SGB=-0.693147;RPBZ=1.16499;MQBZ=0;MQSBZ=0;BQBZ=-2.31323;SCBZ=-0.0818215;MQ0F=0;AC=1;AN=2;DP4=36,30,34,36;MQ=60",
+      "start": 13022401,
+      "transcript_consequences": [
+        {
+          "strand": -1,
+          "distance": 3799,
+          "biotype": "lncRNA",
+          "variant_allele": "C",
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "allele_string": "T/C",
+      "seq_region_name": "chr21"
+    },
+    {
+      "start": 13022831,
+      "input": "chr21 13022831 . T C 222.406 PASS DP=165;VDB=0.954938;SGB=-0.693147;RPBZ=0.454061;MQBZ=0;MQSBZ=0;BQBZ=-0.411848;SCBZ=1.41973;MQ0F=0;AC=1;AN=2;DP4=40,25,37,28;MQ=60",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "C": {
+              "gnomadg_amr": 0.5035,
+              "gnomadg_remaining": 0.5051,
+              "gnomadg": 0.5085,
+              "gnomadg_ami": 0.4559,
+              "gnomadg_nfe": 0.4813,
+              "gnomadg_fin": 0.4458,
+              "gnomadg_eas": 0.5216,
+              "gnomadg_afr": 0.5655,
+              "gnomadg_sas": 0.5105,
+              "gnomadg_mid": 0.5071,
+              "gnomadg_asj": 0.5055
+            }
+          },
+          "strand": 1,
+          "start": 13022831,
+          "seq_region_name": "21",
+          "end": 13022831,
+          "id": "rs7275435",
+          "allele_string": "T/A/C"
+        }
+      ],
+      "id": ".",
+      "end": 13022831,
+      "most_severe_consequence": "downstream_gene_variant",
+      "seq_region_name": "chr21",
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 3369,
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "biotype": "lncRNA",
+          "variant_allele": "C"
+        }
+      ]
+    },
+    {
+      "allele_string": "A/G",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 3303,
+          "biotype": "lncRNA",
+          "variant_allele": "G",
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13022897 . A G 222.367 PASS DP=144;VDB=0.429808;SGB=-0.693147;RPBZ=0.125514;MQBZ=0;MQSBZ=0;BQBZ=-2.12436;SCBZ=1.82333;MQ0F=0;AC=1;AN=2;DP4=34,27,27,29;MQ=60",
+      "start": 13022897,
+      "id": ".",
+      "end": 13022897,
+      "most_severe_consequence": "downstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "frequencies": {
+            "G": {
+              "gnomadg": 0.5409,
+              "gnomadg_ami": 0.5088,
+              "gnomadg_amr": 0.5179,
+              "gnomadg_remaining": 0.5322,
+              "gnomadg_mid": 0.5374,
+              "gnomadg_asj": 0.5176,
+              "gnomadg_eas": 0.5656,
+              "gnomadg_nfe": 0.5062,
+              "gnomadg_fin": 0.503,
+              "gnomadg_sas": 0.5276,
+              "gnomadg_afr": 0.6173
+            }
+          },
+          "strand": 1,
+          "start": 13022897,
+          "allele_string": "A/G",
+          "seq_region_name": "21",
+          "end": 13022897,
+          "id": "rs458354"
+        }
+      ]
+    },
+    {
+      "allele_string": "-/T",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "distance": 3231,
+          "strand": -1,
+          "transcript_id": "ENST00000845014",
+          "gene_id": "ENSG00000309886",
+          "variant_allele": "T",
+          "biotype": "lncRNA"
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13022968 . Attttttttt ATttttttttt 222.34 PASS INDEL;IDV=67;IMF=0.437909;DP=153;VDB=0.145005;SGB=-0.693147;RPBZ=-2.72548;MQBZ=0;MQSBZ=0;BQBZ=-2.12436;SCBZ=1.29745;MQ0F=0;AC=1;AN=2;DP4=34,31,25,28;MQ=60",
+      "start": 13022969,
+      "end": 13022968,
+      "most_severe_consequence": "downstream_gene_variant",
+      "id": ".",
+      "colocated_variants": [
+        {
+          "allele_string": "TTTTTTTTT/TTTTTTTT/TTTTTTTTTT/TTTTTTTTTTT/TTTTTTTTTTTT",
+          "id": "rs71278085",
+          "end": 13022977,
+          "seq_region_name": "21",
+          "start": 13022969,
+          "strand": 1,
+          "frequencies": {
+            "T": {
+              "gnomadg": 0.5023,
+              "gnomadg_remaining": 0.5,
+              "gnomadg_asj": 0.4994,
+              "sas": 0.4479,
+              "amr": 0.3401,
+              "gnomadg_sas": 0.5301,
+              "gnomadg_afr": 0.5948,
+              "gnomadg_eas": 0.5678,
+              "gnomadg_ami": 0.4311,
+              "af": 0.4171,
+              "eur": 0.2793,
+              "afr": 0.528,
+              "gnomadg_amr": 0.4986,
+              "eas": 0.4325,
+              "gnomadg_mid": 0.5071,
+              "gnomadg_fin": 0.3643,
+              "gnomadg_nfe": 0.4493
+            }
+          }
+        }
+      ],
+      "strand": 1
+    },
+    {
+      "allele_string": "T/C",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "impact": "MODIFIER",
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014",
+          "biotype": "lncRNA",
+          "variant_allele": "C",
+          "strand": -1,
+          "distance": 2941
+        }
+      ],
+      "assembly_name": "GRCh38",
+      "input": "chr21 13023259 . T C 222.284 PASS DP=112;VDB=0.140113;SGB=-0.693141;RPBZ=1.10344;MQBZ=0;MQSBZ=0;BQBZ=0.3313;SCBZ=2.05701;MQ0F=0;AC=1;AN=2;DP4=25,26,17,20;MQ=60",
+      "start": 13023259,
+      "id": ".",
+      "end": 13023259,
+      "most_severe_consequence": "downstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13023259,
+          "frequencies": {
+            "C": {
+              "gnomadg_nfe": 0.505,
+              "gnomadg_eas": 0.5264,
+              "gnomadg_fin": 0.502,
+              "gnomadg_sas": 0.5128,
+              "gnomadg_afr": 0.604,
+              "gnomadg_mid": 0.534,
+              "gnomadg_asj": 0.5144,
+              "gnomadg_amr": 0.5158,
+              "gnomadg_remaining": 0.527,
+              "gnomadg": 0.5345,
+              "gnomadg_ami": 0.5088
+            }
+          },
+          "allele_string": "T/A/C",
+          "end": 13023259,
+          "id": "rs7275996",
+          "seq_region_name": "21"
+        }
+      ]
+    },
+    {
+      "seq_region_name": "chr21",
+      "allele_string": "T/C",
+      "assembly_name": "GRCh38",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 2915,
+          "variant_allele": "C",
+          "biotype": "lncRNA",
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014"
+        }
+      ],
+      "start": 13023285,
+      "input": "chr21 13023285 . T C 222.376 PASS DP=119;VDB=0.352886;SGB=-0.693147;RPBZ=-0.604172;MQBZ=0;MQSBZ=0;BQBZ=-0.414807;SCBZ=1.17599;MQ0F=0;AC=1;AN=2;DP4=28,24,22,23;MQ=60",
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13023285,
+          "frequencies": {
+            "C": {
+              "gnomadg": 0.5344,
+              "gnomadg_ami": 0.5088,
+              "gnomadg_amr": 0.5156,
+              "gnomadg_remaining": 0.527,
+              "gnomadg_mid": 0.534,
+              "gnomadg_asj": 0.5141,
+              "gnomadg_nfe": 0.505,
+              "gnomadg_eas": 0.5266,
+              "gnomadg_fin": 0.5017,
+              "gnomadg_afr": 0.6037,
+              "gnomadg_sas": 0.5124
+            }
+          },
+          "id": "rs7276005",
+          "end": 13023285,
+          "seq_region_name": "21",
+          "allele_string": "T/A/C/G"
+        }
+      ],
+      "strand": 1,
+      "most_severe_consequence": "downstream_gene_variant",
+      "end": 13023285,
+      "id": "."
+    },
+    {
+      "input": "chr21 13023300 . G A 222.286 PASS DP=126;VDB=0.30567;SGB=-0.693145;RPBZ=-0.293609;MQBZ=0;MQSBZ=0;BQBZ=-2.27118;SCBZ=1.99057;MQ0F=0;AC=1;AN=2;DP4=26,27,20,21;MQ=60",
+      "start": 13023300,
+      "id": ".",
+      "end": 13023300,
+      "most_severe_consequence": "downstream_gene_variant",
+      "strand": 1,
+      "colocated_variants": [
+        {
+          "strand": 1,
+          "start": 13023300,
+          "frequencies": {
+            "A": {
+              "gnomadg_asj": 0.5141,
+              "gnomadg_mid": 0.534,
+              "gnomadg_fin": 0.502,
+              "gnomadg_nfe": 0.5052,
+              "gnomadg_eas": 0.527,
+              "gnomadg_afr": 0.6043,
+              "gnomadg_sas": 0.513,
+              "gnomadg": 0.5347,
+              "gnomadg_ami": 0.5088,
+              "gnomadg_amr": 0.5163,
+              "gnomadg_remaining": 0.5274
+            }
+          },
+          "allele_string": "G/A/T",
+          "id": "rs7279058",
+          "end": 13023300,
+          "seq_region_name": "21"
+        }
+      ],
+      "allele_string": "G/A",
+      "seq_region_name": "chr21",
+      "transcript_consequences": [
+        {
+          "consequence_terms": [
+            "downstream_gene_variant"
+          ],
+          "impact": "MODIFIER",
+          "strand": -1,
+          "distance": 2900,
+          "biotype": "lncRNA",
+          "variant_allele": "A",
+          "gene_id": "ENSG00000309886",
+          "transcript_id": "ENST00000845014"
+        }
+      ],
+      "assembly_name": "GRCh38"
+    }
+  ]
+}

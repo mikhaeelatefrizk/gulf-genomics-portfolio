@@ -1,0 +1,9 @@
+{
+  "assembly": "GRCh38",
+  "endpoint": "https://rest.ensembl.org/vep/human/region",
+  "status": "ok",
+  "http_status": 200,
+  "variant_count": 100,
+  "release": null,
+  "annotations_received": 100
+}

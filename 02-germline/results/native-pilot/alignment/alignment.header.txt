@@ -1,0 +1,6 @@
+@HD	VN:1.6	SO:coordinate
+@SQ	SN:chr21	LN:46709983
+@RG	ID:HG002.pilot	SM:HG002	PL:ILLUMINA	LB:HG002.lib	PU:HG002.unit
+@PG	ID:bwa	PN:bwa	VN:0.7.17-r1188	CL:bwa mem -t 2 -R @RG\tID:HG002.pilot\tSM:HG002\tPL:ILLUMINA\tLB:HG002.lib\tPU:HG002.unit reference.fa HG002.R1.fastq.gz HG002.R2.fastq.gz
+@PG	ID:samtools	PN:samtools	PP:bwa	VN:1.19.2	CL:samtools sort -@ 2 -o aligned.bam -
+@PG	ID:samtools.1	PN:samtools	PP:samtools	VN:1.19.2	CL:samtools view -H aligned.bam

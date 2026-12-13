@@ -1,0 +1,9 @@
+metric	value
+sample	HG002
+raw_records	291
+filtered_records	291
+pass_records	274
+pass_records_scored_by_rtg	274
+min_qual	30
+min_dp	10
+min_gq	20

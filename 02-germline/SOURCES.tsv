@@ -1,0 +1,10 @@
+date	name	url	version_or_build	role	license_or_access
+2026-12-13	NIST GIAB overview	https://www.nist.gov/programs-projects/genome-bottle	updated 2026-11-04	benchmark/data provenance	NIST public government page; GIAB data access terms apply
+2026-12-13	GIAB HG002 v5.0q GRCh38 small variants	https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/	v5.0q; GRCh38	truth VCF + benchmark BED	public NCBI FTP; cite NIST/GIAB release README
+2026-12-13	GIAB HG002 indexed BAM	https://s3.amazonaws.com/giab/data/AshkenazimTrio/HG002_NA24385_son/NIST_Illumina_2x250bps/novoalign_bams/HG002.GRCh38.2x250.bam	GRCh38; Illumina 2x250	primary indexed alignment; mate-aware range extraction	public NCBI FTP; sample redistribution described by GIAB
+2026-12-13	UCSC hg38 chr21 FASTA	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr21.fa.gz	hg38/GRCh38	pilot reference	UCSC public download; UCSC terms apply
+2026-12-13	UCSC hg38 whole assembly FASTA	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz	hg38/GRCh38	optional whole-assembly BWA/RTG reference; not executed here	UCSC public download; UCSC terms apply
+2026-12-13	RTG Tools	https://github.com/RealTimeGenomics/rtg-tools/releases/tag/3.13	3.13; core c27844a5bb	VCF benchmarking	RTG Tools license in release; citation in RTG output
+2026-12-13	Ensembl REST VEP	https://rest.ensembl.org/vep/human/region	live GRCh38 REST; release header not reported in run	pilot annotation	Ensembl REST terms; output is external-service annotation
+2026-12-13	1000 Genomes Phase 3 chr22 VCF	https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chr22.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz	GRCh37; phase3 v5b	regional PCA genotype source	IGSR/1000 Genomes data reuse policy
+2026-12-13	1000 Genomes panel	https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/integrated_call_samples_v3.20130502.ALL.panel	phase3 panel	population/superpopulation labels	IGSR/1000 Genomes data reuse policy

@@ -1,0 +1,81 @@
+2026-12-13 13:41:14 serial = 27182818284
+2026-12-13 13:41:14 email = anon
+2026-12-13 13:41:14 RTG version = RTG Tools 3.13 / Core c27844a5bb (2025-05-27)
+2026-12-13 13:41:14 file.encoding = UTF-8
+2026-12-13 13:41:14 file.separator = /
+2026-12-13 13:41:14 host.name = 65ddc3664806
+2026-12-13 13:41:14 java.class.path = RTG.jar
+2026-12-13 13:41:14 java.class.version = 65.0
+2026-12-13 13:41:14 java.home = /usr/lib/jvm/java-21-openjdk-arm64
+2026-12-13 13:41:14 java.io.tmpdir = /tmp
+2026-12-13 13:41:14 java.library.path = /usr/java/packages/lib:/usr/lib/aarch64-linux-gnu/jni:/lib/aarch64-linux-gnu:/usr/lib/aarch64-linux-gnu:/usr/lib/jni:/lib:/usr/lib
+2026-12-13 13:41:14 java.runtime.name = OpenJDK Runtime Environment
+2026-12-13 13:41:14 java.runtime.version = 21.0.13.1+2-1-24.04.1-Ubuntu
+2026-12-13 13:41:14 java.specification.name = Java Platform API Specification
+2026-12-13 13:41:14 java.specification.vendor = Oracle Corporation
+2026-12-13 13:41:14 java.specification.version = 21
+2026-12-13 13:41:14 java.vendor = Ubuntu
+2026-12-13 13:41:14 java.vendor.url = https://ubuntu.com/
+2026-12-13 13:41:14 java.vendor.url.bug = https://bugs.launchpad.net/ubuntu/+source/openjdk-21
+2026-12-13 13:41:14 java.version = 21.0.13.1
+2026-12-13 13:41:14 java.version.date = 2026-11-17
+2026-12-13 13:41:14 java.vm.compressedOopsMode = 32-bit
+2026-12-13 13:41:14 java.vm.info = mixed mode, sharing
+2026-12-13 13:41:14 java.vm.name = OpenJDK 64-Bit Server VM
+2026-12-13 13:41:14 java.vm.specification.name = Java Virtual Machine Specification
+2026-12-13 13:41:14 java.vm.specification.vendor = Oracle Corporation
+2026-12-13 13:41:14 java.vm.specification.version = 21
+2026-12-13 13:41:14 java.vm.vendor = Ubuntu
+2026-12-13 13:41:14 java.vm.version = 21.0.13.1+2-1-24.04.1-Ubuntu
+2026-12-13 13:41:14 jdk.debug = release
+2026-12-13 13:41:14 lang.version = 21.0.13.1
+2026-12-13 13:41:14 line.separator = 
+
+2026-12-13 13:41:14 nashorn.option.no.deprecation.warning = true
+2026-12-13 13:41:14 native.encoding = UTF-8
+2026-12-13 13:41:14 os.arch = aarch64
+2026-12-13 13:41:14 os.freememory = 23033548800
+2026-12-13 13:41:14 os.name = Linux
+2026-12-13 13:41:14 os.totalmemory = 25599549440
+2026-12-13 13:41:14 os.version = 6.18.38+
+2026-12-13 13:41:14 path.separator = :
+2026-12-13 13:41:14 polyglot.js.nashorn-compat = true
+2026-12-13 13:41:14 processor.arch = aarch64
+2026-12-13 13:41:14 processor.count = 6
+2026-12-13 13:41:14 runtime.freememory = 389137600
+2026-12-13 13:41:14 runtime.maxmemory = 2147483648
+2026-12-13 13:41:14 runtime.totalMemory = 402653184
+2026-12-13 13:41:14 stderr.encoding = UTF-8
+2026-12-13 13:41:14 stdout.encoding = UTF-8
+2026-12-13 13:41:14 sun.arch.data.model = 64
+2026-12-13 13:41:14 sun.boot.library.path = /usr/lib/jvm/java-21-openjdk-arm64/lib
+2026-12-13 13:41:14 sun.cpu.endian = little
+2026-12-13 13:41:14 sun.io.unicode.encoding = UnicodeLittle
+2026-12-13 13:41:14 sun.java.command = RTG.jar vcfeval --threads=2 --sample=HG002,HG002 --all-records -b truth.filtered.vcf.gz -c calls.pass.vcf.gz -t reference.sdf -e HG002_GRCh38_v5.0q_smvar.benchmark.bed -o rtg-vcfeval
+2026-12-13 13:41:14 sun.java.launcher = SUN_STANDARD
+2026-12-13 13:41:14 sun.jnu.encoding = UTF-8
+2026-12-13 13:41:14 sun.management.compiler = HotSpot 64-Bit Tiered Compilers
+2026-12-13 13:41:14 user.dir = /home/ubuntu/genomics-portfolio/02-germline/work/81/d38608bc271d0036571b4c690106d4
+2026-12-13 13:41:14 user.home = /home/ubuntu
+2026-12-13 13:41:14 user.language = en
+2026-12-13 13:41:14 user.name = ubuntu
+2026-12-13 13:41:14 user.timezone = UTC
+2026-12-13 13:41:14 vendor = Ubuntu
+2026-12-13 13:41:14 gzipfix.enabled = false
+2026-12-13 13:41:14 Command line arguments: rtg vcfeval --threads=2 --sample=HG002,HG002 --all-records -b truth.filtered.vcf.gz -c calls.pass.vcf.gz -t reference.sdf -e HG002_GRCh38_v5.0q_smvar.benchmark.bed -o rtg-vcfeval
+2026-12-13 13:41:14 Run Id: 669726f7-261a-4456-a4d2-eaec0cd62074
+2026-12-13 13:41:14 Referenced SDF-ID: 8560af3d-ca03-4518-a64d-76f50abd0b56 Type: DNA Sequences: 1 Max-Length: 46709983 Min-Length: 46709983 Arm: UNKNOWN
+2026-12-13 13:41:15 Variant orientors per pass: [unphased (2 haplotypes):unphased (2 haplotypes)]
+2026-12-13 13:41:15 Reference chr21 baseline contains 32 variants.
+2026-12-13 13:41:15 Reference chr21 calls contains 274 variants.
+2026-12-13 13:41:15 Reference chr21 had maximum path complexity of 15 at chr21:13012240-13012613
+2026-12-13 13:41:15 Fraction of calls outside evaluation regions: 0.0073 (2/274)
+2026-12-13 13:41:15 Representation bias correction factor for SNP 18/18.0 = 1.0
+2026-12-13 13:41:15 Representation bias correction factor for NON_SNP 4/4.0 = 1.0
+2026-12-13 13:41:15 Selected score threshold using: maximized F-measure
+2026-12-13 13:41:15 Threshold  True-pos-baseline  True-pos-call  False-pos  False-neg  Precision  Sensitivity  F-measure
+----------------------------------------------------------------------------------------------------
+   73.000                 22             22        247         10     0.0818       0.6875     0.1462
+     None                 22             22        250         10     0.0809       0.6875     0.1447
+
+2026-12-13 13:41:15 Finished successfully in 1 s.

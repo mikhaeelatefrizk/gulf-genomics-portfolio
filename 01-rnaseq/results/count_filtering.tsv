@@ -1,0 +1,2 @@
+filter_rule	genes_input	genes_retained
+rowSums(counts >= 10) >= 33	61552	18179

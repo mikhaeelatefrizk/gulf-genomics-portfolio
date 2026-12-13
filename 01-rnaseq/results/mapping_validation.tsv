@@ -1,0 +1,3 @@
+candidate	n	sex_marker_correct	sex_marker_accuracy	n_genes	published_DE_spearman	published_DE_pearson	published_DE_sign_agreement	decision
+conventional_header_shift	72	70	0.972222222222222	18950	0.765187949867468	0.778981384530735	0.772981530343008	selected: independent sex-marker and published-DE agreement
+wrap_header_to_last	72	34	0.472222222222222	18950	-0.230726093229473	-0.252845490726837	0.42490765171504	rejected: prior unsupported wrap

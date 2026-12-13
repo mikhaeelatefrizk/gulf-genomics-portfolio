@@ -1,0 +1,4 @@
+model,threshold,accepted,total,coverage,error_fraction_of_accepted
+prior,0.95,0,4552,0.0,
+uncalibrated,0.95,4494,4552,0.9872583479789103,0.0008900756564308443
+temperature_scaled,0.95,4504,4552,0.9894551845342706,0.000888099467140302

@@ -1,0 +1,29 @@
+PLINK v2.00a6 64-bit (23 Nov 2023)
+Options in effect:
+  --extract prune.prune.in
+  --out structure
+  --pca 5
+  --pfile qc
+  --threads 2
+
+Hostname: 65ddc3664806
+Working directory: /home/ubuntu/portfolio-work/02-germline/pca/wide
+Start time: Sun Dec 13 14:09:29 2026
+
+Random number seed: 1797170969
+24413 MiB RAM detected, ~20948 available; reserving 12206 MiB for main
+workspace.
+Using up to 2 compute threads.
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+qc.psam.
+41376 variants loaded from qc.pvar.
+Note: No phenotype data present.
+--extract: 1483 variants remaining.
+Calculating allele frequencies... done.
+1483 variants remaining after main filters.
+Constructing GRM: done.
+Extracting eigenvalues and eigenvectors... done.
+--pca: Eigenvectors written to structure.eigenvec , and eigenvalues written to
+structure.eigenval .
+
+End time: Sun Dec 13 14:09:41 2026

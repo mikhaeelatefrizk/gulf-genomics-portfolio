@@ -1,0 +1,2 @@
+formula	n_samples	n_genes_input	n_subtype_A	n_subtype_B	rank	columns	full_rank	biological_replicates_unique
+~material_type + Sex + subtype	69	61552	36	33	4	4	TRUE	TRUE

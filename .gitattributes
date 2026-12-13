@@ -1,0 +1,6 @@
+# Preserve release bytes across Windows, Linux, and macOS for SHA256 verification.
+* -text
+*.png binary
+*.jpg binary
+*.pdf binary
+*.gz binary

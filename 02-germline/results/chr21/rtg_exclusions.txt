@@ -1,0 +1,6 @@
+Evaluation too complex (50002 unresolved paths, 99528 iterations) at reference region chr21:31784631-31784761. Variants in this region will not be included in results.
+Evaluation too complex (50002 unresolved paths, 50040 iterations) at reference region chr21:33323319-33323486. Variants in this region will not be included in results.
+Evaluation too complex (50002 unresolved paths, 49887 iterations) at reference region chr21:37756918-37757213. Variants in this region will not be included in results.
+Evaluation too complex (50002 unresolved paths, 68899 iterations) at reference region chr21:41806116-41806236. Variants in this region will not be included in results.
+Evaluation too complex (50002 unresolved paths, 62575 iterations) at reference region chr21:46034465-46035026. Variants in this region will not be included in results.
+There were 149 problematic baseline variants skipped during loading (see vcfeval.log for details).

@@ -1,0 +1,49 @@
+# Local environments, credentials and run caches
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.nextflow/
+.nextflow.log*
+work/
+node_modules/
+# Large raw experimental inputs: fetch from the original source instead
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.cram
+*.bai
+*.crai
+*.h5ad
+*.h5
+*.pgen
+*.bedGraph
+*.sra
+# Local/private imports
+private/
+restricted/
+credentials.json
+
+source_cache/
+.work/
+03-gulf-pgx/2024_fig4_cyp2c19_biorender.jpg
+03-gulf-pgx/qatar_2022_supplement_long.csv
+03-gulf-pgx/emirati_clopidogrel_2024_supplement_cells.csv
+# Prior ad hoc experiment, superseded by native-pilot and chr21.
+02-germline/logs/
+02-germline/results/confident*
+02-germline/results/HG002*
+02-germline/results/checksums.sha256
+02-germline/results/rtg-vcfeval*

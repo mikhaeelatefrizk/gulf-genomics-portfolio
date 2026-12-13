@@ -1,0 +1,7 @@
+bcftools	1.19-1build2
+bwa	0.7.17-7
+fastqc	0.12.1+dfsg-3
+openjdk-21-jre-headless:arm64	21.0.13.1+2-1~24.04.1
+plink2	2.00~a5.8-231123+dfsg-1
+python3	3.12.3-0ubuntu2.1
+samtools	1.19.2-1build2
