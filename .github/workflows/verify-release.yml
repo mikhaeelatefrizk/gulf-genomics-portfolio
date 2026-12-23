@@ -19,3 +19,5 @@ jobs:
         run: python3 -B -m unittest discover -s tools -p 'test_*.py' -v
       - name: Check file integrity, Git coverage and local links
         run: python3 -B tools/verify_release.py --tracked
+      - name: Reconcile reported numbers against archived summaries
+        run: python3 -B tools/review_snapshot.py
