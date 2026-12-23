@@ -1,5 +1,7 @@
 # GSE242992 spinal ependymoma bulk RNA-seq: corrected subtype A versus B analysis
 
+> **AI-assisted portfolio under review.** Manus generated the original code, ran the analyses and drafted the text. Independent reproduction by the owner and human scientific review remain unconfirmed. [Provenance and citation](../README.md#citing-a-work-sample)
+
 The supplementary workbook starts its sample headers one column before its numeric data. Assigning headers by visible position rather than testing the expression vectors changes the biological interpretation. The selected mapping is the conventional one-cell Excel header shift: `SP-EPN 249` is assigned to the first numeric workbook vector, and the trailing `Column1` placeholder is not used as a sample label.
 
 Three checks support the selection; comparison to the paper is within-cohort, not external validation. The 72 workbook numeric vectors match the 72 GEO count columns one-to-one after gene-symbol/Ensembl reconciliation. Sex-marker calls agree with recorded sex for 70 of 72 samples under the selected shift, versus 34 of 72 under the prior wrap. The selected shift gives an unadjusted A-minus-B profile that agrees with the published DEG table (Spearman 0.765; 77.3% sign agreement), whereas the prior wrap gives Spearman −0.231 and 42.5% sign agreement. The prior results are superseded and are not retained as credible.

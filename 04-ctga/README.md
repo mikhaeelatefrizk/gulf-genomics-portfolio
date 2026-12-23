@@ -1,5 +1,7 @@
 # Emirati CTGA source audit and a two-variant ClinVar demonstration
 
+> **AI-assisted portfolio under review.** Manus generated the original code, ran the analyses and drafted the text. Independent reproduction by the owner and human scientific review remain unconfirmed. [Provenance and citation](../README.md#citing-a-work-sample)
+
 As of **2026-12-13**, the 2023 UAE paper supports the historical claim that **235 of 1,365 Emirati CTGA variants (17.2%) were absent from both dbSNP and ClinVar as of 2022-12-29**. I did not find an openly redistributable file containing those 235 records, and I did not submit CTGA searches or copy CTGA records. The current CAGS page is a public search interface, not a documented bulk download with redistribution terms.
 
 This track delivers a small annotation implementation for **user-supplied GRCh38 VCF data** and a two-record audit using independent public ClinVar records. The demo is explicitly **NOT an analysis of the CTGA 235**.

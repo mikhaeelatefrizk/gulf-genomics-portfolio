@@ -1,5 +1,7 @@
 # HG002 chromosome 21: read alignment, small-variant benchmarking and population PCA
 
+> **AI-assisted portfolio under review.** Manus generated the original code, ran the analyses and drafted the text. Independent reproduction by the owner and human scientific review remain unconfirmed. [Provenance and citation](../README.md#citing-a-work-sample)
+
 Two experiments answer different questions. The first measures a caller on the **full chromosome** using the public whole-genome alignments. The second exercises the **read-to-annotation Nextflow workflow** on a deliberately small region. Their precision values must not be interchanged.
 
 | Real-data experiment | Call set and comparison | Fixed-filter result |

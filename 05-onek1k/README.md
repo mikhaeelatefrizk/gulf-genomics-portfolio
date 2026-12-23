@@ -1,5 +1,7 @@
 # OneK1K: does temperature scaling help on new donors?
 
+> **AI-assisted portfolio under review.** Manus generated the original code, ran the analyses and drafted the text. Independent reproduction by the owner and human scientific review remain unconfirmed. [Provenance and citation](../README.md#citing-a-work-sample)
+
 This directory contains a proposed, resource-bounded calibration benchmark run on a real OneK1K processed matrix. It is not a completion of a prior protocol because no research statement or locked protocol was supplied. The run used the public CELLxGENE Census representation of OneK1K, kept donor identities separated across train, calibration, and test, and wrote only aggregate outputs.
 
 ## Primary result: the pilot improvement did not replicate

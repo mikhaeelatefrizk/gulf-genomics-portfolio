@@ -1,7 +1,8 @@
-"""Regression tests for the offline verifier. Fixtures contain synthetic text only."""
+"""Synthetic integrity fixtures and a check of public document disclosures."""
 import hashlib
 import io
 import os
+import re
 import stat
 import subprocess
 import tempfile
@@ -12,6 +13,33 @@ from types import SimpleNamespace
 from unittest import mock
 
 from verify_release import ROOT, verify
+
+
+class PublicationNoticeTests(unittest.TestCase):
+    def test_standalone_pages_keep_provenance_above_the_body(self):
+        # A refreshed file digest alone cannot catch removal of an AI disclosure.
+        index = (ROOT / 'README.md').read_text(encoding='utf-8')
+        self.assertIn('## Citing a work sample', index.splitlines())
+        self.assertIn('Manus generated the original code', index.splitlines()[2])
+        linked = set(re.findall(r'\]\(([0-9]{2}-[^/\s]+/README\.md)\)', index))
+        listed = {line[66:] for line in (ROOT / 'SHA256SUMS').read_text(encoding='utf-8').splitlines()}
+        samples = {path for path in listed if re.fullmatch(r'[0-9]{2}-[^/]+/README\.md', path)}
+        self.assertEqual(linked, samples)
+        self.assertEqual(len(samples), 5)
+        self.assertIn('UAE-INTERVIEW.md', listed)
+        for name in sorted(samples | {'UAE-INTERVIEW.md'}):
+            with self.subTest(document=name):
+                lines = (ROOT / name).read_text(encoding='utf-8').splitlines()
+                target = '../README.md' if name in samples else 'README.md'
+                self.assertTrue(lines[0].startswith('# '))
+                self.assertEqual(lines[1:4], [
+                    '',
+                    '> **AI-assisted portfolio under review.** Manus generated the original code, '
+                    'ran the analyses and drafted the text. Independent reproduction by the owner '
+                    'and human scientific review remain unconfirmed. '
+                    f'[Provenance and citation]({target}#citing-a-work-sample)',
+                    '',
+                ])
 
 
 class VerifyReleaseTests(unittest.TestCase):

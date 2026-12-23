@@ -54,6 +54,29 @@ python3 -m unittest discover -s tools -p 'test_*.py' -v
 
 `--tracked` compares the file list with the Git index and flags tracked paths excluded by [the repository’s ignore rules](.gitignore). The integrity tests use synthetic fixtures. The reporting tests also use temporary copies of archived summaries. Neither command downloads data, queries external services or runs the analyses. A passing check cannot establish the origin of the files, the accuracy of a result or the availability of external references.
 
+## Citing a work sample
+
+When citing a portfolio artifact, identify the exact file and revision. Keep
+the AI disclosure with any excerpt. The underlying studies and data providers
+need their own citations. The working manuscript has no confirmed publication
+or DOI in this repository.
+
+1. In a clean checkout, record the full commit from `git rev-parse HEAD`.
+   For an archive without Git history, use its recorded revision if known.
+   Otherwise record the SHA-256 of the copy of `SHA256SUMS` you received
+   and say the commit is unknown.
+2. Copy the exact path and file digest from [SHA256SUMS](SHA256SUMS).
+   For a known revision, link to
+   `https://github.com/mikhaeelatefrizk/gulf-genomics-portfolio/blob/<commit>/<path>`.
+   A branch link can change.
+3. Include the sample title, the description “AI-assisted portfolio under
+   review”, the revision or archive identifier, the file path and digest,
+   and the date you accessed it. A matching digest establishes byte agreement
+   with that inventory. It cannot establish authorship or independent review.
+
+The release tests check that the five sample introductions and interview guide
+display the provenance notice directly under the title and link to this section.
+
 ## Reviewing or updating this snapshot
 
 - **Authorship.** Each work sample links to its own inputs, methods and limitations. Before making a first-person claim, record the commit, the work you personally reproduced, which sources you checked and any differences you found. Keep AI assistance explicit.
