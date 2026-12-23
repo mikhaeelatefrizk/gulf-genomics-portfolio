@@ -1,5 +1,7 @@
 # What can an Emirati cohort tell a pharmacy service before it orders a PGx test?
 
+> **AI-assisted portfolio under review.** Manus generated the original code, ran the analyses and drafted the text. Independent reproduction by the owner and human scientific review remain unconfirmed. [Provenance and citation](README.md#citing-a-work-sample)
+
 Start the interview with clopidogrel. The useful question for a service is how often an eligible drug initiator might carry a phenotype that calls for review. It is not how many residents should change treatment. Use the [Gulf pharmacogenomics analysis](03-gulf-pgx/README.md) to walk the interviewer from a published numerator to that distinction.
 
 ## Why Abu Dhabi is a relevant setting

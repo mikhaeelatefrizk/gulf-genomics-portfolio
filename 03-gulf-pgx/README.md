@@ -1,5 +1,7 @@
 # Gulf pharmacogenomics: from a published count to a pharmacy review
 
+> **AI-assisted portfolio under review.** Manus generated the original code, ran the analyses and drafted the text. Independent reproduction by the owner and human scientific review remain unconfirmed. [Provenance and citation](../README.md#citing-a-work-sample)
+
 Start with the [working manuscript](Gulf_PGX_working_preprint.md). The same Emirati study gives two readings for CYP2C19 intermediate and poor metabolizers: **119/298 = 39.93%** from the abstract’s count, versus **37.3%** from Figure 4. No single estimate is presented as settled. In Qatar the relevant count is identifiable: **1,310/6,045**, or **216.7 per 1,000**. Neither result tells us how many prescriptions changed.
 
 ![Qatari genotype and phenotype flags and the unresolved Emirati source readings](figure_rates_per_1000.png)
