@@ -16,6 +16,27 @@
 | [CTGA source audit and ClinVar demo](04-ctga/README.md) | The [manual review queue](04-ctga/demo_review_queue.tsv) contains two independent ClinVar CFTR examples. **Zero CTGA records used.** | The paper describes a historical set of 235 UAE variants. Redistribution remains unverified. No clinical classifications were assigned. |
 | [OneK1K donor-held-out calibration](05-onek1k/README.md) | The [follow-up](05-onek1k/validation/primary.json) on **100 different donors and 4,552 cells** reports a paired log-loss change of +0.000353 (95% donor-bootstrap interval −0.000467 to +0.001415). | The [prespecified test](05-onek1k/VALIDATION_DESIGN.md) did not confirm the pilot improvement. It used four coarse labels from a single cohort. External validity remains open. |
 
+## Trace a reported number
+
+Run the [offline review](tools/review_snapshot.py) from the repository root. It first checks the snapshot and local links. Then it compares selected README numbers with the archived summaries. Python 3.9 or later is enough. Use `python` in place of `python3` on Windows if needed.
+
+```sh
+python3 -B tools/review_snapshot.py
+python3 -B tools/review_snapshot.py --json
+```
+
+Each JSON record identifies a README line, source files and their SHA-256 digests, the reported quantities and the limits of the comparison. Save the output alongside your review with the Git commit or archive identifier. The report includes the manifest digest for matching copies. The command returns a nonzero exit code and writes no report if a check fails.
+
+| Question | What the review checks |
+|---|---|
+| Do both readings survive? | The abstract count and rounded figure percentages stay separate. The figure count stays unknown. The Qatar calculation uses the same denominator for both rows. |
+| Do the totals agree? | The selected mapping, input, exclusions, included samples and directional subtotals reconcile. |
+| Which benchmark is quoted? | Each unthresholded row is checked separately against its own counts. Population counts come from a different summary. |
+| Was the demo kept unclassified? | Two distinct queue entries still show no classification or assigned codes. |
+| Is the follow-up reported accurately? | The change agrees with the two pooled losses. The published interval spans zero and the README retains the negative finding. |
+
+The check uses archived summaries and selected phrases in this README. It does not repeat the original analyses, verify source extraction, authenticate authorship, establish participant independence or review clinical claims. A deliberate change to wording or a new result may require updating the comparison and its tests. Keep the unresolved items in the [publication checklist](PUBLICATION.md) visible during review.
+
 ## Check the files offline
 
 Run these checks from the repository root with Python 3.9 or later. On Windows, use `python` if `python3` is unavailable. The verifier needs only the standard library.
@@ -31,7 +52,7 @@ python3 tools/verify_release.py --tracked
 python3 -m unittest discover -s tools -p 'test_*.py' -v
 ```
 
-`--tracked` compares the file list with the Git index and flags tracked paths excluded by [the repository’s ignore rules](.gitignore). The tests use synthetic fixtures. Neither command downloads data, queries external services or runs the analyses. A passing check cannot establish the origin of the files, the accuracy of a result or the availability of external references.
+`--tracked` compares the file list with the Git index and flags tracked paths excluded by [the repository’s ignore rules](.gitignore). The integrity tests use synthetic fixtures. The reporting tests also use temporary copies of archived summaries. Neither command downloads data, queries external services or runs the analyses. A passing check cannot establish the origin of the files, the accuracy of a result or the availability of external references.
 
 ## Reviewing or updating this snapshot
 
