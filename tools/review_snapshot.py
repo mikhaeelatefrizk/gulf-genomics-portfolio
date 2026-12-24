@@ -4,15 +4,36 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import io
 import json
 import math
+import os
 import re
+import subprocess
 import sys
 from contextlib import redirect_stdout
 from pathlib import Path
+from urllib.parse import quote
 
 from verify_release import MANIFEST, ROOT, sha256, verify
+
+
+REPOSITORY = 'https://github.com/mikhaeelatefrizk/gulf-genomics-portfolio'
+# Which visible inline link should lead to each archived input? The generic
+# inventory check alone cannot catch two existing links being interchanged.
+SOURCE_LABELS = {
+    '03-gulf-pgx/emirati_2024_conflicting_readings.csv': 'both readings',
+    '03-gulf-pgx/qatar_2022_table1_focused.csv': 'Qatar table',
+    '01-rnaseq/results/mapping_validation.tsv': 'checking the mapping',
+    '01-rnaseq/results/run_summary.tsv': 'DESeq2 summary',
+    '02-germline/results/chr21/rtg_summary.txt': 'HG002 chromosome 21 benchmark',
+    '02-germline/results/native-pilot/benchmark/rtg-vcfeval.summary.txt': 'interval workflow',
+    '02-germline/results/autosomal-pca/summary.tsv': 'PLINK2 analysis',
+    '04-ctga/demo_review_queue.tsv': 'manual review queue',
+    '05-onek1k/validation/primary.json': 'follow-up',
+    '05-onek1k/validation/pooled_metrics.csv': 'pooled metrics',
+}
 
 
 def require(condition, message):
@@ -38,6 +59,17 @@ def read_table(text, delimiter):
     rows = list(reader)
     require(rows and all(None not in r and None not in r.values() for r in rows), 'ragged or empty table')
     return rows
+
+
+def check_source_links(text, number, sources):
+    """Check the simple, single-line inline links used on the eight claim lines."""
+    visible = re.sub(r'<!--.*?-->|`+[^`]*`+', '', text)
+    links = re.findall(r'(?<![!\\])\[([^\]]+)\]\(([^)]+)\)', visible)
+    for path in sources:
+        label = SOURCE_LABELS[path]
+        matches = [(name, dest) for name, dest in links if name == label or dest == path]
+        require(matches == [(label, path)],
+                f'README line {number}: expected exactly one [{label}]({path}) source link')
 
 
 def benchmark(text):
@@ -80,6 +112,7 @@ def audit(root: Path):
         lines = [i for i, line in enumerate(summary, 1) if line.startswith(marker)]
         require(len(lines) == 1, f'{key}: summary missing or repeated')
         text = summary[lines[0]-1]
+        check_source_links(text, lines[0], inputs)
         for fragment in fragments:
             require(fragment in text, f'{key}: README line {lines[0]} must include {fragment!r}')
         records.append(dict(id=key, readme_line=lines[0], files=dict(inputs),
@@ -182,15 +215,78 @@ def audit(root: Path):
                 records=records)
 
 
+def checked_revision(root, files):
+    """Check actual committed bytes too. Refuse a pin if local edits differ."""
+    require((root / '.git').exists(), 'No Git checkout here. Omit --pin for an archive citation.')
+
+    def git(*args):
+        return subprocess.check_output(
+            ['git', '--no-replace-objects', '-c', 'protocol.allow=never', *args], cwd=root,
+            env=dict(os.environ, GIT_NO_LAZY_FETCH='1', GIT_TERMINAL_PROMPT='0'),
+            stderr=subprocess.DEVNULL, timeout=15)
+
+    try:
+        revision = git('rev-parse', '--verify', 'HEAD^{commit}').decode('ascii').strip()
+        require(re.fullmatch('[0-9a-f]{40}', revision), 'Expected a full GitHub commit ID')
+        for path, digest in files.items():
+            blob = git('cat-file', 'blob', f'{revision}:{path}')
+            require(hashlib.sha256(blob).hexdigest() == digest,
+                    f'{path} differs from HEAD. Omit --pin for an archive citation.')
+    except (OSError, subprocess.SubprocessError) as error:
+        raise ValueError('Cannot read local Git objects. Omit --pin for an archive citation.') from error
+    return revision
+
+
+def citation(root, result, key, pin):
+    records = {r['id']: r for r in result['records']}
+    require(key in records, 'Choose a claim ID from ' + ', '.join(records))
+    row = records[key]
+    files = {MANIFEST: result['manifest_sha256'], 'README.md': sha256(root / 'README.md'),
+             **row['files']}
+    revision = checked_revision(root, files) if pin else None
+    lines = [
+        '# Gulf genomics portfolio | Mikhaeel Atef Rizk', '',
+        '**AI-assisted portfolio under review.** Manus generated the original code, ran the '
+        'analyses and drafted the text. Independent reproduction by the owner and human '
+        'scientific review remain unconfirmed.', '',
+        f"Claim `{key}` on README line {row['readme_line']}.",
+        ('Local Git revision `' + revision + '`. Online availability was not checked.'
+         if revision else 'Git revision unknown. Identify this copy by the SHA256SUMS digest.'),
+        '', '## Source files and SHA-256 digests', '',
+    ]
+    labels = {MANIFEST: 'Inventory', 'README.md': 'Portfolio index', **SOURCE_LABELS}
+    for path, digest in files.items():
+        label = labels[path]
+        if revision:
+            url = f'{REPOSITORY}/blob/{revision}/{quote(path)}'
+            if path == 'README.md':
+                url += f"?plain=1#L{row['readme_line']}"
+            label = f'[{label}]({url})'
+        lines.append(f'- {label} | `{path}` | `{digest}`')
+    lines.extend(['', '## Reported values', '', '```json',
+                  json.dumps(row['reported'], indent=2, sort_keys=True), '```',
+                  '', row['scope'], '', 'These checks reconcile archived summaries only. '
+                  'Cite the original studies separately and record your access date.'])
+    return '\n'.join(lines)
+
+
 def main(root=ROOT):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--json', action='store_true', help='emit a machine-readable report on success')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--json', action='store_true', help='emit a machine-readable report on success')
+    mode.add_argument('--cite', metavar='ID', help='emit a Markdown citation for one checked claim')
+    parser.add_argument('--pin', action='store_true', help='check HEAD bytes and add commit links to --cite')
     args = parser.parse_args()
+    if args.pin and args.cite is None:
+        parser.error('--pin requires --cite ID')
     with redirect_stdout(io.StringIO()):
         if verify(root):
             return 1
     try:
         result = audit(root)
+        if args.cite is not None:
+            print(citation(root, result, args.cite, args.pin))
+            return 0
     except (OSError, ValueError, KeyError, TypeError, csv.Error, OverflowError) as error:
         print(f'Snapshot review failed: {error}', file=sys.stderr)
         return 1
