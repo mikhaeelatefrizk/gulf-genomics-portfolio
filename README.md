@@ -14,11 +14,11 @@
 | [Spinal ependymoma RNA-seq](01-rnaseq/README.md) | After [checking the mapping](01-rnaseq/results/mapping_validation.tsv) of 72 count columns, the [DESeq2 summary](01-rnaseq/results/run_summary.tsv) reports **694 genes** in 69 subtype-labelled tumors, with 248 higher in A and 446 higher in B. | Thresholds were BH-adjusted *p* < 0.05 and absolute log2 fold change ≥ 1. The analysis began with counts and did not independently validate biomarkers. |
 | [GIAB benchmark and population PCA](02-germline/README.md) | The [HG002 chromosome 21 benchmark](02-germline/results/chr21/rtg_summary.txt) reports **97.02% precision and 89.69% sensitivity** in scorable GIAB confident regions, using the original alignments. | The separate [interval workflow](02-germline/results/native-pilot/benchmark/rtg-vcfeval.summary.txt) had **8.09% precision**. The [PLINK2 analysis](02-germline/results/autosomal-pca/summary.tsv) covered 2,504 people and 1,483 LD-pruned SNPs across 22 autosomes. |
 | [CTGA source audit and ClinVar demo](04-ctga/README.md) | The [manual review queue](04-ctga/demo_review_queue.tsv) contains two independent ClinVar CFTR examples. **Zero CTGA records used.** | The paper describes a historical set of 235 UAE variants. Redistribution remains unverified. No clinical classifications were assigned. |
-| [OneK1K donor-held-out calibration](05-onek1k/README.md) | The [follow-up](05-onek1k/validation/primary.json) on **100 different donors and 4,552 cells** reports a paired log-loss change of +0.000353 (95% donor-bootstrap interval −0.000467 to +0.001415). | The [prespecified test](05-onek1k/VALIDATION_DESIGN.md) did not confirm the pilot improvement. It used four coarse labels from a single cohort. External validity remains open. |
+| [OneK1K donor-held-out calibration](05-onek1k/README.md) | The [follow-up](05-onek1k/validation/primary.json) on **100 different donors and 4,552 cells** reports a paired log-loss change of +0.000353 (95% donor-bootstrap interval −0.000467 to +0.001415). Compare the two [pooled metrics](05-onek1k/validation/pooled_metrics.csv) rows to check the change. | The [prespecified test](05-onek1k/VALIDATION_DESIGN.md) did not confirm the pilot improvement. It used four coarse labels from a single cohort. External validity remains open. |
 
 ## Trace a reported number
 
-Run the [offline review](tools/review_snapshot.py) from the repository root. It first checks the snapshot and local links. Then it compares selected README numbers with the archived summaries. Python 3.9 or later is enough. Use `python` in place of `python3` on Windows if needed.
+Run the [offline review](tools/review_snapshot.py) from the repository root. It first checks the snapshot and local links. Then it compares selected README numbers with the archived summaries and checks that each source link on the claim line points to the file used in that check. Python 3.9 or later is enough. Use `python` in place of `python3` on Windows if needed.
 
 ```sh
 python3 -B tools/review_snapshot.py
@@ -26,6 +26,12 @@ python3 -B tools/review_snapshot.py --json
 ```
 
 Each JSON record identifies a README line, source files and their SHA-256 digests, the reported quantities and the limits of the comparison. Save the output alongside your review with the Git commit or archive identifier. The report includes the manifest digest for matching copies. The command returns a nonzero exit code and writes no report if a check fails.
+
+To [cite one claim](#citing-a-work-sample), use the ID printed beside its
+README line. For example, `follow_up` includes both the follow-up summary and
+the pooled metrics that the checker used. Two links to valid files can still
+point to the wrong sources. The checker expects each named inline link once
+on the relevant claim line, including when several claims share a line.
 
 | Question | What the review checks |
 |---|---|
@@ -60,6 +66,23 @@ When citing a portfolio artifact, identify the exact file and revision. Keep
 the AI disclosure with any excerpt. The underlying studies and data providers
 need their own citations. The working manuscript has no confirmed publication
 or DOI in this repository.
+
+Use the first command for an extracted archive or the second in a Git checkout.
+Both print a Markdown citation with the scope, reported values, disclosure,
+README line and file digests. Record your access date separately.
+
+```sh
+python3 -B tools/review_snapshot.py --cite follow_up
+python3 -B tools/review_snapshot.py --cite follow_up --pin
+```
+
+The archive citation marks the revision unknown. With `--pin`, the checker
+compares the manifest, README and cited files with their actual bytes at
+local `HEAD` before printing commit-specific links. A mismatch stops the
+export. This offline check cannot tell whether a local commit is public.
+Confirm that the links work on GitHub before sharing.
+
+To prepare the same information by hand, follow these steps.
 
 1. In a clean checkout, record the full commit from `git rev-parse HEAD`.
    For an archive without Git history, use its recorded revision if known.
